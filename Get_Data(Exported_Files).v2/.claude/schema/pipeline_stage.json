@@ -1,0 +1,34 @@
+{
+  "name": "Pipeline Stage (Ontraport)",
+  "what_it_holds": "An Ontraport pipeline stage that rule C17 maps.",
+  "source_of_the_list": "rule C17 rows 3–12 (core/stage_map.py)",
+  "checked_columns": [
+    {
+      "file": "Pipelines",
+      "column": "Pipeline Stage",
+      "mode": "strict"
+    },
+    {
+      "file": "Contacts",
+      "column": "Pipeline Stage",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "Leads Pipeline · Stage (via C17)"
+  ],
+  "values": [
+    "Inbound lead (Not booked)",
+    "Lead call (Booked In)",
+    "Inquiry Qualified",
+    "Assessment",
+    "Practice test",
+    "Trial hour",
+    "Gameplan meeting",
+    "Enrolled",
+    "Did not proceed",
+    "Delayed enrollment"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

@@ -1,0 +1,31 @@
+"TC McLean — Ontraport → Monday.com Field Mapping (Phase 1: Leads, Students, Families)",,
+,,
+Scope,"Every client-approved Ontraport field is mapped: Contacts 152, Pipelines 132, Students 460 (744 total). Population counts and value evidence come from the full record exports (2,432 contacts, 1,204 pipelines, 2,376 students).",✅MSS 10/21/26
+Principle,Preserve McLean's client-approved data; adopt St. Johns structure/logic only where it improves the design; add no field that requires data McLean doesn't have.,✅MSS 10/21/26
+,,
+Target architecture,,
+Leads Pipeline,Item = Guardian/Family lead (from Ontraport Contact + merged Pipeline records). Subitems = students at lead stage. Groups = funnel stage.,✅MSS 10/21/26
+Student Database,"Item = Student (from Ontraport Student). Only ever-enrolled students (Current/Past/Graduate ≈ 1,207) get items; lead-only students stay as Leads subitems (St. Johns pattern).",✅MSS 10/21/26
+Family Database,Item = Enrolled family (subset of Contacts). Created at enrollment; guardian contact data lives on the Leads item and is mirrored here.,✅MSS 10/21/26
+Test Scores (new board),"One item per student, connected to the Student Database; every approved test field kept as its own column (165 columns — see tab 5). The 3 'Current SAT/ACT/PSAT Test Date' fields stay on the Student board.",✅MSS 10/21/26 (is that sheet 5 versus 8?)
+College Planning (new board),"One item per student, connected to the Student Database; every approved college field kept as its own column (40 columns — see tab 6; 'Value 1-5' renamed 'Scholarship Value 1-5' per client). Graduation Year stays on the Student record.",✅MSS 10/21/26 (is that sheet 5 versus 8?)
+,,
+Sheets,,
+1-3. Mapping sheets,"Field-by-field treatment for Contacts, Pipelines, Students. Action column is color-coded (green=keep, yellow=merge/combine, blue=move/convert/split, purple=to Updates, grey=not migrated).",✅MSS 10/21/26
+4. New Fields,Only the genuinely new fields introduced to implement St. Johns logic.,✅MSS 10/21/26
+5-6. Final board structures,Test Scores + College Planning (every approved field as its own column).,✅MSS 10/21/26
+7. Open Questions,Items requiring client confirmation before build.,✅MSS 10/21/26 - Is more required from me on that sheet? Answers to my comments?
+,,
+Legend — Target Board,"LP=Leads Pipeline · SUB=Student subitem on Leads · SD=Student Database · FD=Family Database · TS=Test Scores · CP=College Planning · Updates=Monday item updates · Legacy note=migrated into a shared legacy text/update, no dedicated column · Not migrated=empty/constant/system field (evidence given).",✅MSS 10/21/26
+Counting note,"'Merged' fields are not deleted data — their values are consolidated into the named target column. Only fields with zero or constant values are dropped outright, each with evidence.",✅MSS 10/21/26
+,,
+,,
+,,
+Colour Legend — row highlights in mapping tabs 1-3,,
+,KEEP — the field migrates as its own Monday column (default).,✅MSS 10/21/26
+,MERGE — the field's values can be consolidated into the named target column (nothing deleted).,✅MSS 10/21/26
+,DO NOT MIGRATE — empty/constant/system field; evidence given in the row. Values remain in the crosswalk file.,✅MSS 10/21/26
+,"⚠ REVIEW (orange) — keeping or merging, but the client must confirm: write Keep / Merge / Discard / Discard-but-Legacy-Note in the 'Client Decision' column.",✅MSS 10/21/26
+,🔴 REVIEW (red) — we propose NOT migrating; client must confirm or overrule in the 'Client Decision' column. Also listed under 'Pending client review' on the final board sheets.,✅MSS 10/21/26
+Legacy note (no column),"LEGACY NOTE (red in 'Target Board') — the field's values are folded into the new 'Legacy Note' Long Text field on its board (Leads or Student Database), each value prefixed with its original field name.",✅MSS 10/21/26
+,Updations to be made based on Michelle's comments,

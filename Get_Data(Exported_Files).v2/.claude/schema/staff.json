@@ -1,0 +1,35 @@
+{
+  "name": "Staff (owner / academic coach)",
+  "what_it_holds": "A staff member's name (People columns, mapped later).",
+  "source_of_the_list": "names found in the export (not a guide list)",
+  "checked_columns": [
+    {
+      "file": "Students",
+      "column": "Owner",
+      "mode": "strict"
+    },
+    {
+      "file": "Pipelines",
+      "column": "Owner",
+      "mode": "strict"
+    },
+    {
+      "file": "Students",
+      "column": "Academic Coach",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "People columns (EMPTY in TEST — People pass)"
+  ],
+  "values": [
+    "Administrator",
+    "Grace T",
+    "Jan G",
+    "Karry Wang",
+    "Katherine Carroll",
+    "Michelle Scott"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

@@ -1,0 +1,48 @@
+TC McLean — Ontraport → Monday.com: MIGRATION GUIDE FOR THE DEVELOPER,
+"Everything you need is in this file. Read this tab, then follow tab 2 STEPS from top to bottom. Contact: Bilal Raza. Version 12/09/26 rev 9 — what changed is listed in tab 10 CHANGE LOG.",
+Topic,What you need to know
+YOUR JOB,
+What,"Move the data from 3 Ontraport Excel exports (Contacts, Pipelines, Students) into 5 Monday boards, using scripts and the Monday API."
+Boards,Leads Pipeline (with student subitems) · Student Database · Family Database · Test Scores · College Planning.
+Exactly how,"Every Monday column, its type, labels, source and rule is in tabs B1–B5. Every Ontraport column and where it goes is in tab 6. Do exactly what they say."
+Load as it is,Load the data as it is in the export. Change values ONLY where a rule in this file says so. Automations are not part of this job.
+THE 5 BOARDS,
+Leads Pipeline (B1),"1 item = 1 FAMILY. Every Ontraport Contact (except 2 ""Partner"" contacts). The family's Pipelines are merged INTO this item (there is no pipeline board)."
+  ↳ subitems (B1b),"1 subitem = 1 STUDENT. Every Ontraport Student, under their family."
+Student Database (B2),1 item = 1 student who EVER enrolled (Student Status = Current Student / Past Student / Graduate).
+Family Database (B3),1 item = 1 family with at least 1 item on the Student Database.
+Test Scores (B4),"1 item = 1 student with any test data. After go-live, staff add new items from the student's 'Test Scores' link."
+College Planning (B5),"1 item = 1 student with any college data. After go-live, staff add new items from the student's 'College Planning' link."
+How they connect,"Leads ⇄ Family Database ⇄ Student Database ⇄ Test Scores / College Planning, and Student Database ⇄ the student's own subitem. Facts live on ONE board; other boards SHOW them with mirror columns."
+RULES YOU MUST NEVER BREAK,
+1. Nothing is lost,"Every non-blank value goes to a column, the Legacy Note, an Update, or the Historical Consents file. Only the columns in tab 7 ""Not migrated"" are skipped."
+2. Exact names,"Board names, column names and labels exactly as written here. Same order. Do not add or rename."
+3. No new labels,Never let Monday create labels during the load (create_labels_if_missing = false). A value that is not a label → rule C12.
+4. Scripts only,Never edit data by hand. The whole run must be repeatable on a new export.
+5. TEST first,Load into a private TEST workspace first. LIVE only when Bilal says so.
+6. TEST is private,"Real family data: no guests, no shareable links, no integrations, no automations on TEST boards. Do NOT put staff in People columns in TEST (Monday notifies the person): test the People pass on your own Monday user only (rule C13)."
+7. Log everything,"Every conflict, unknown value and API error goes into the log (tab 8)."
+8. When unsure,"Do not guess. Log it, skip that one value, continue, and tell Bilal."
+TABS,
+2 STEPS,The job in order. Tick each step.
+3 DATA FACTS,How the Ontraport data looks and what the strange names mean. Read before writing code.
+4 COMMON RULES,"Rules used by many columns (dates, phones, notes, IDs, Stage map…). Columns refer to them as C1, C2…"
+5 LOAD,"Monday API: order, links, value formats, limits."
+B1 … B5,"One row = one Monday column, in board order. Column 10 'View(s)' = the saved views that show the column; the views themselves (order, filter, sort) are under 'VIEWS' at the bottom of each B tab."
+6 FIELD MAP,Every Ontraport export column → where it goes.
+7 LEGACY & SKIP,What goes in the Legacy Note + columns that are not migrated.
+8 OUTPUT & CHECKS,Files you must produce + checks after each load.
+9 FROM BILAL,"Things Bilal still has to give you, and what to do until then."
+10 CHANGE LOG,What changed in this version (12/09/26) and why. Read it if you already started on an earlier version.
+11 OPTION LISTS,"The full label lists for School (Harrison's list) and State, and the map from old Ontraport school names to the new labels."
+'HOW' COLUMN IN B1–B5,
+COPY,Copy the value (after the format rules C1–C11).
+MAP,Translate the value to a label as the rule says.
+MERGE,"Several sources → one value, as the rule says."
+CALCULATE,Script works out the value as the rule says.
+GENERATE,Script creates a new ID.
+LINK,Connect Boards column. Script writes the linked item ID (tab 5).
+MIRROR,Set up only. Never write a value.
+FORMULA,Set up only. Never write a value.
+UPDATES,Not a column. Old notes posted as Updates (rule C16).
+EMPTY,Create the column. Load nothing.

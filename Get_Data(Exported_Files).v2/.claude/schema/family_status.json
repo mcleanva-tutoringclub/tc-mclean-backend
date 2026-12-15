@@ -1,0 +1,28 @@
+{
+  "name": "Family Status (Ontraport)",
+  "what_it_holds": "The Ontraport family status that rules C17 / C18 use.",
+  "source_of_the_list": "rule C17 rows 2, 15–18 + C18 Partner (core/stage_map.py)",
+  "checked_columns": [
+    {
+      "file": "Contacts",
+      "column": "Family Status",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "Leads Pipeline · Stage (via C17)",
+    "Family Database · Family Status"
+  ],
+  "values": [
+    "Lead",
+    "Inquiry",
+    "Current",
+    "Past",
+    "Lost",
+    "Do Not Pursue",
+    "Event Visitor",
+    "Partner"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

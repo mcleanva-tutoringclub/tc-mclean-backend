@@ -1,0 +1,156 @@
+B2 — Student Database,,,,,,,,,
+"Item = 1 student with Student Status = Current Student, Past Student or Graduate (1,215 in the October export).   One row = one Monday column, left → right.",,,,,,,,,
+#,Monday column (exact name),Type,How,Labels (exact),Settings,Source — export column(s) (file),What to do,What this field is,View(s) — saved views that show this column
+1,Item Name (Student),Item name,COPY,,Built-in item name column (rename its title).,First Name (Students); Last Name (Students),Students 'First Name' + ' ' + 'Last Name'.,"One item per child who EVER enrolled (Student Status = Current Student, Past Student or Graduate).",All views
+2,First Name,Text,COPY,,,First Name (Students),Copy.,,All Students · Active Students · Watchlist
+3,Last Name,Text,COPY,,,Last Name (Students),Copy.,,All Students · Active Students · Watchlist
+4,Student ID,Text,GENERATE,"S-000001, S-000002, …",,,Generate (rule C14).,New permanent student number.,All Students · Active Students · Watchlist
+5,Account ID,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Account ID',Leads item 'Account ID',Load nothing.,,All Students · Active Students · Watchlist
+6,Status,Status,MAP,Active; Paused; Inactive; Graduate,Labels exactly as column 5.,Student Status (Students),Students 'Student Status': Current Student → Active · Past Student → Inactive · Graduate → Graduate. Put the item in the group with the same name.,Groups on this board = Status.,All Students · Active Students · Watchlist
+7,Nickname Preferred Name / Phonetic,Text,COPY,,,Preferred Name / Phonetic (Students),Copy Students 'Preferred Name / Phonetic'.,,All Students · Active Students · Watchlist
+8,Grade Level,Status,MAP,Pre-Kindergarten; Kindergarten; 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; College Freshman; College Sophomore; College Junior; College Senior; College Graduate; Other,Labels exactly as column 5.,Grade Level (Students),Copy Students 'Grade Level' (numbers → labels '1'…'12'). No match → leave blank + Legacy Note line + log (rule C12).,,All Students · Active Students · Watchlist
+9,Graduation Year,Date,COPY,,,Graduation Year (Please select June 1) (Students),Copy Students 'Graduation Year (Please select June 1)' as a date (it is always June 1 of the year).,High-school graduation year.,All Students · Active Students · Watchlist · Test Prep
+10,Birthday,Date,COPY,,,DOB (Students),Copy Students 'DOB'.,,All Students · Active Students · Watchlist
+11,Age,Formula,FORMULA,,"Formula: ROUNDDOWN(DAYS(TODAY(), {Birthday}) / 365.25, 0)",,Load nothing.,,All Students · Active Students · Watchlist
+12,Pronouns,Text,COPY,,,Pronouns (Students),Copy.,,All Students · Active Students · Watchlist
+13,Gender,Status,MAP,Female; Male; Non-binary,Labels exactly as column 5.,Gender (Students),Copy the value as the label (C12).,,All Students · Active Students · Watchlist
+14,Student Email,Email,COPY,,,Email (Students),Copy Students 'Email'. Trim + lower-case.,The child's own email.,All Students · Active Students · Watchlist
+15,Student Email Opt-In,Status,MAP,Single Opt-in; Transactional and personal only; Unconfirmed,Labels exactly as column 5.,Bulk Email Status (Students),Copy Students 'Bulk Email Status'.,,All Students · Active Students · Watchlist
+16,Student Phone,Phone,COPY,,Default country: US.,SMS Number (Students),Copy Students 'SMS Number'. Phone format: rule C3.,,All Students · Active Students · Watchlist
+17,Student SMS Opt-In,Status,MAP,Opt-In; Unsubscribed,Labels exactly as column 5.,Bulk SMS Status (Students),Copy Students 'Bulk SMS Status'.,,All Students · Active Students · Watchlist
+18,Success Coach,Mirror,MIRROR,,Mirror: through 'Family Database' show 'Success Coach',Family Database 'Success Coach',Load nothing.,,All Students · Active Students · Watchlist
+19,Watchlist,Status,MAP,Yes; No; Later,Labels exactly as column 5.,Priority Student (Students); High Priority (Students),'Yes' if Students 'Priority Student' = 'Yes' or 'High Priority' = 'Y'. Otherwise blank.,Attention flag for students who need extra care.,All Students · Active Students · Watchlist
+20,Director,Mirror,MIRROR,,Mirror: through 'Family Database' show 'Director',Family Database 'Director',Load nothing.,,All Students · Active Students · Watchlist
+21,Family Status,Mirror,MIRROR,,Mirror: through 'Family Database' show 'Family Status',Family Database item 'Family Status',Load nothing.,,All Students · Active Students · Watchlist
+22,School,Dropdown,MAP,Harrison's school list + 'Other' (tab 9 #3). Until you have it: every distinct 'School Name' in the export + 'Other'.,Labels exactly as column 5. One choice.,School Name; School - Other (Students),Students 'School Name'. If it is 'Other' and 'School - Other' matches a school label exactly (ignore case) → use that school. No match → leave blank + Legacy Note line + log (rule C12).,,All Students · Active Students · Watchlist
+23,School - Other,Text,COPY,,,School - Other (Students),Copy.,,All Students · Active Students · Watchlist
+24,School District,Dropdown,MAP,APS; FCPS; FCCPS; ACPS; DCPS; MCPS; PWCS; Private; N/A; Other,Labels exactly as column 5. One choice.,School District (Students),Copy Students 'School District'. No match → leave blank + Legacy Note line + log (rule C12).,After go-live it is filled automatically from the School.,All Students · Active Students · Watchlist
+25,Teacher Name,Text,COPY,,,Teacher Name (Students),Copy.,,All Students · Active Students · Watchlist
+26,Principal Name,Text,COPY,,,Principal Name (Students),Copy.,,All Students · Active Students · Watchlist
+27,School Phone,Phone,COPY,,Default country: US.,School Phone (Students),Copy. Phone format: rule C3.,,All Students · Active Students · Watchlist
+28,Special Placement,Status,MAP,Yes; No,Labels exactly as column 5.,10a. Is student currently in any special placement in school? (Students),Copy (Yes/No).,,All Students · Active Students · Watchlist
+29,Special Placement Details,Text,COPY,,,10b. Description of placement (Students),Copy. Skip answers that are only 'No' / 'no'.,,All Students · Active Students · Watchlist
+30,IEP / 504,Status,MAP,None; IEP; 504 Plan; In the works; Unsure,Labels exactly as column 5.,IEP or 504 Plan? (Students),Copy the value as the label (C12).,,All Students · Active Students · Watchlist
+31,IEP / 504 Accommodations,Long Text,COPY,,,IEP / 504 Accommodations (Students),Copy.,,All Students · Active Students · Watchlist
+32,Extra Time Details,Text,COPY,,,For Test Prep Students: Does your student receive extended time? Please enter details of the extended time here. (Students),Copy.,,Test Prep
+33,Academic Goal Level,Status,MAP,"Proficient (grade level, average); Advanced; Top of the class",Labels exactly as column 5.,Where would you like your student to be academically? (Students),Copy the value as the label (C12).,,All Students · Active Students · Watchlist
+34,Needs Improvement,Dropdown,MAP,Motivation; Organizational skills; Self-image or self-esteem; Test-taking skills; Study skills,Labels exactly as column 5. Several choices allowed.,In which of the following areas do you feel your student needs improvement? (Students),"Split (C11), then match each part to a label (C12).",,All Students · Active Students · Watchlist
+35,Self-Motivation,Status,MAP,High; Average; Below average; Very low,Labels exactly as column 5.,How would you describe your student's self-motivation? (Students),Copy the value as the label (C12).,,All Students · Active Students · Watchlist
+36,Family Goals for Student,Long Text,COPY,,,Family goals (Students),Copy.,,All Students · Active Students · Watchlist
+37,Attitude Towards School,Status,MAP,Very positive; Somewhat positive; Somewhat negative; Very negative,Labels exactly as column 5.,How you best describe your student's attitude towards school? (Students),Copy the value as the label (C12).,,All Students · Active Students · Watchlist
+38,School Concerns,Dropdown,MAP,Doesn't turn in homework; Lack of attention; Behavioral problems; Shy or withdrawn,Labels exactly as column 5. Several choices allowed.,Have any of the following ever been a concern in school for your student? (Students),"Split (C11), then match each part to a label (C12).",,All Students · Active Students · Watchlist
+39,Organizational Session Interest,Status,MAP,Yes; No,Labels exactly as column 5.,Would your student benefit from an organizational session? (Students),"'Yes, I'm interested…' → Yes · 'No, I'm not interested' → No.",,All Students · Active Students · Watchlist
+40,Learner Type,Dropdown,MAP,Auditory; Kinesthetic; Visual,Labels exactly as column 5. Several choices allowed.,9. Type of learner (Students),"Split on ',' and select each (Auditory / Kinesthetic / Visual).",,All Students · Active Students · Watchlist
+41,Estimated Hours to Goal,Text,COPY,,,Total Hours to Goal (Students),Copy.,,All Students · Active Students · Watchlist
+42,Goal Level / Target Score,Text,COPY,,,Goal Level / Score (to reach) (Students),Copy.,,All Students · Active Students · Watchlist
+43,Current Program,Text,COPY,,,Current Program (Students),Copy.,,All Students · Active Students · Watchlist
+44,Pre-Enrollment Evaluation 1 Type,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 1 Type',Leads subitem 'Evaluation 1 Type',Load nothing.,,All Students · Active Students · Watchlist
+45,Pre-Enrollment Evaluation 1 Date,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 1 Date',Leads subitem 'Evaluation 1 Date',Load nothing.,,All Students · Active Students · Watchlist
+46,Pre-Enrollment Evaluation 1 Duration,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 1 Duration',Leads subitem 'Evaluation 1 Duration',Load nothing.,,All Students · Active Students · Watchlist
+47,Pre-Enrollment Evaluation 2 Type,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 2 Type',Leads subitem 'Evaluation 2 Type',Load nothing.,,All Students · Active Students · Watchlist
+48,Pre-Enrollment Evaluation 2 Date,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 2 Date',Leads subitem 'Evaluation 2 Date',Load nothing.,,All Students · Active Students · Watchlist
+49,Pre-Enrollment Evaluation 2 Duration,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Evaluation 2 Duration',Leads subitem 'Evaluation 2 Duration',Load nothing.,,All Students · Active Students · Watchlist
+50,Post-Enrollment Evaluations,Long Text,EMPTY,,,,Load nothing.,Typed by staff after go-live.,All Students · Active Students · Watchlist
+51,Preferred Location,Mirror,MIRROR,,Mirror: through 'Leads Student Row' show 'Preferred Location',Preferred Class Location; Preferred Class Location (OLD) (Students) via the Leads subitem,Load nothing.,,All Students · Active Students · Watchlist
+52,Vision / Speech / Hearing Issue,Text,MERGE,,,"""1a. Any vision, speech or hearing problems?"" (Students); 1b. Explanation (Students)","If '1a' = 'Yes': the '1b. Explanation' text, or 'Yes' if there is no explanation. If '1a' is not 'Yes' but there is an explanation: the explanation (skip bare 'No' / 'no'). Else blank.","Ontraport stores 'No' for both 'no' and 'not answered', so no 'No' is loaded.",Health & Learning
+53,Glasses in Tutoring,Text,MERGE,,,2a. Should student wear glasses in tutoring? (Students); 2b. Explanation (Students),"Same rule as Vision, using 2a / 2b.",,Health & Learning
+54,Allergies,Text,MERGE,,,3a. Any allergies? (Students); 3b. Explanation (Students),"Same rule, using 3a / 3b.",,Health & Learning
+55,Early Childhood Health Issues,Text,MERGE,,,4a. Any early childhood health problems? (Students); 4b. Explanation (Students),"Same rule, using 4a / 4b.",,Health & Learning
+56,Current Health Issues,Text,MERGE,,,5a. Any current health problems? (Students); 5b. Explanation (Students),"Same rule, using 5a / 5b.",,Health & Learning
+57,Medication,Text,MERGE,,,6a. Currently on any medication? (Students); 6b. Explanation (Students),"Same rule, using 6a / 6b.",,Health & Learning
+58,Had Psych / Neuro Evaluation,Status,MAP,Yes; No,Labels exactly as column 5.,7a. Has student ever had psychological or neurological evaluation? (Students),Copy '7a' (Yes / No).,,Health & Learning
+59,Evaluation When,Text,COPY,,,7b. When (Students),Copy.,,Health & Learning
+60,Evaluation By,Text,COPY,,,7c. By whom? (Students),Copy.,,Health & Learning
+61,Evaluation Reason,Text,COPY,,,7d. Please explain why your student had a psychological or neurological evaluation. (Students),Copy.,,Health & Learning
+62,Learning Differences,Dropdown,MAP,ADD/ADHD (Combined); ADD/ADHD (Hyperactive); ADD/ADHD (Inattentive); Auditory Processing; Dysgraphia; Dyslexia; Executive Functioning; Fine Motor Coordination; Perceptual Reasoning; Processing Speed; Verbal Comprehension; Vision Tracking; Visual Processing; Working Memory; Other,Labels exactly as column 5. Several choices allowed.,"""8a. If yes to #7, what learning differences did it uncover?"" (Students)",Split '8a' (rule C11) and select each.,,Health & Learning
+63,Learning Differences - Other,Text,COPY,,,8b. Other (Students),Copy.,,Health & Learning
+64,Anxiety,Status,MAP,Yes; No,Labels exactly as column 5.,Student Has Anxiety? (Students),Copy 'Student Has Anxiety?'.,,Health & Learning
+65,Depression,Status,MAP,Yes; No,Labels exactly as column 5.,Student Has Depression? (Students),Copy 'Student Has Depression?'.,,Health & Learning
+66,Photo Permission,Status,MERGE,Photo with name; Photo without name; Don't use photo,Labels exactly as column 5.,"[1] ""By checking this box, I certify that I give my permission for my child’s/children’s image, with first name, to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean."" (Students) ; [2] ""By checking this box, I certify that I give my permission for my child’s/children’s image, without name, to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean."" (Students) ; [3] ""By checking this box, I certify that I do not give permission for my child’s/children’s image to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean."" (Students) ; Image Consent (Students) ; Family Image Consent (Students) ; Image Consent (Contacts)","Use the student's 3 photo checkboxes: [1] 'with first name', [2] 'without name', [3] 'do not give permission' (full headers in column 7):
+• only 'with first name' = Yes → Photo with name
+• only 'without name' = Yes → Photo without name
+• 'do not give permission' = Yes → Don't use photo
+• more than one box = Yes → the SAFEST ticked one: Don't use photo, else Photo without name
+• no box = Yes → Students 'Image Consent', else Students 'Family Image Consent', else Contacts 'Image Consent' (already labels), else blank.
+Add every student with all three boxes = Yes to the photo review list (tab 8).",Per-student permission to use the child's photo in marketing.,All Students · Active Students · Watchlist
+67,Enrolled Date,Date,COPY,,,Enrolled (Students),Copy Students 'Enrolled'.,Date the student enrolled.,All Students · Active Students · Watchlist
+68,Most Recent Last Day,Date,CALCULATE,,,Last Day; End Date 2; End Date 3; End Date 4; End Date 5; End Date 6; End Date 7 (Students),"The latest of 'Last Day', 'End Date 2' … 'End Date 7'.",End of the most recent enrollment period.,All Students · Active Students · Watchlist
+69,Most Recent Reason Left,Dropdown,CALCULATE,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left; Reason Left 2; Reason Left 3; Reason Left 4; Reason Left 5; Reason Left 6; Reason Left 7 (Students),"The Reason Left of the latest filled period (Reason Left 7 → 2 → 'Reason Left'), split (rule C11).",,All Students · Active Students · Watchlist
+70,Number of Enrollments,Formula,FORMULA,,"Formula: IF({Start Date 1}<>"""",1,0) + IF({Start Date 2}<>"""",1,0) + IF({Start Date 3}<>"""",1,0) + IF({Start Date 4}<>"""",1,0) + IF({Start Date 5}<>"""",1,0) + IF({Start Date 6}<>"""",1,0) + IF({Start Date 7}<>"""",1,0)",,Load nothing.,,All Students · Active Students · Watchlist
+71,Total Days Enrolled,Formula,FORMULA,,"Formula: IF({Start Date 1}<>"""", DAYS(IF({End Date 1}<>"""", {End Date 1}, TODAY()), {Start Date 1}), 0) + IF({Start Date 2}<>"""", DAYS(IF({End Date 2}<>"""", {End Date 2}, TODAY()), {Start Date 2}), 0) + IF({Start Date 3}<>"""", DAYS(IF({End Date 3}<>"""", {End Date 3}, TODAY()), {Start Date 3}), 0) + IF({Start Date 4}<>"""", DAYS(IF({End Date 4}<>"""", {End Date 4}, TODAY()), {Start Date 4}), 0) + IF({Start Date 5}<>"""", DAYS(IF({End Date 5}<>"""", {End Date 5}, TODAY()), {Start Date 5}), 0) + IF({Start Date 6}<>"""", DAYS(IF({End Date 6}<>"""", {End Date 6}, TODAY()), {Start Date 6}), 0) + IF({Start Date 7}<>"""", DAYS(IF({End Date 7}<>"""", {End Date 7}, TODAY()), {Start Date 7}), 0)",,Load nothing.,,All Students · Active Students · Watchlist
+72,Start Date 1,Date,COPY,,,First Day (Students),Copy Students 'First Day'.,A student can enrol several times. Period 1 = first enrollment.,Enrollment History
+73,End Date 1,Date,COPY,,,Last Day (Students),Copy Students 'Last Day'.,End of the FIRST enrollment period.,Enrollment History
+74,Reason Left 1,Dropdown,MERGE,"Activities schedule conflicts; Cost (financial situation changed); Cost (too expensive); Communication breakdown (Families: e.g., parents not disclosing enough or giving us logins); Communication breakdown (TC: e.g., delayed replies); End of the school year; End of the summer (summer break tutoring only); Finished original game plan and no longer need us; Finished test prep; Graduated HS; Moved out of area; Not satisfied with services; Now doing great in school and no longer need us; Signed up for trial and unable to connect for enrollment; Slow progress; Student no longer wants to come; Transportation conflicts; Want 1:1 tutoring only; Other",Labels exactly as column 5. Several choices allowed.,Reason Left (Students); Reason Student Left (Students),Split Students 'Reason Left' (rule C11). Then 'Reason Student Left': any reason in it that is not already in one of Reason Left 1–7 → add it to the student's most recent filled Reason Left (or to Reason Left 1 if none).,'Reason Student Left' is the same pick-list stored twice in Ontraport.,Enrollment History
+75,Reason Left Notes,Text,COPY,,,More Information (Students),Copy Students 'More Information'.,,Enrollment History
+76,Start Date 2,Date,COPY,,,Start Date 2 (Students),Copy. Date only (C4).,,Enrollment History
+77,Start Date 3,Date,COPY,,,Start Date 3 (Students),Copy. Date only (C4).,,Enrollment History
+78,Start Date 4,Date,COPY,,,Start Date 4 (Students),Copy. Date only (C4).,,Enrollment History
+79,Start Date 5,Date,COPY,,,Start Date 5 (Students),Copy. Date only (C4).,,Enrollment History
+80,Start Date 6,Date,COPY,,,Start Date 6 (Students),Copy. Date only (C4).,,Enrollment History
+81,Start Date 7,Date,COPY,,,Start Date 7 (Students),Copy. Date only (C4).,,Enrollment History
+82,End Date 2,Date,COPY,,,End Date 2 (Students),Copy. Date only (C4).,,Enrollment History
+83,End Date 3,Date,COPY,,,End Date 3 (Students),Copy. Date only (C4).,,Enrollment History
+84,End Date 4,Date,COPY,,,End Date 4 (Students),Copy. Date only (C4).,,Enrollment History
+85,End Date 5,Date,COPY,,,End Date 5 (Students),Copy. Date only (C4).,,Enrollment History
+86,End Date 6,Date,COPY,,,End Date 6 (Students),Copy. Date only (C4).,,Enrollment History
+87,End Date 7,Date,COPY,,,End Date 7 (Students),Copy. Date only (C4).,,Enrollment History
+88,Reason Left 2,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 2 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+89,Reason Left 3,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 3 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+90,Reason Left 4,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 4 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+91,Reason Left 5,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 5 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+92,Reason Left 6,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 6 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+93,Reason Left 7,Dropdown,MAP,Same labels as Reason Left 1,Labels exactly as column 5. Several choices allowed.,Reason Left 7 (Students),"Split (C11), then match each part to a label (C12).",,Enrollment History
+94,Upcoming SAT Date,Date,COPY,,,Current SAT Test Date (Students),Copy Students 'Current SAT Test Date'.,The next official test the student is registered for.,Test Prep
+95,Upcoming ACT Date,Date,COPY,,,Current ACT Test Date (Students),Copy Students 'Current ACT Test Date'.,,Test Prep
+96,Upcoming PSAT Date,Date,COPY,,,Current PSAT Test Date (Students),Copy Students 'Current PSAT Test Date'.,,Test Prep
+97,Test Scores,Connect Boards,LINK,,Connect to 'Test Scores'. Two-way (pair K5).,,Link written from the Test Scores side (tab 5).,,Test Prep
+98,Latest SAT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest SAT Score','Latest SAT Score' on Test Scores,Load nothing.,,Test Prep
+99,Latest SAT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest SAT Date','Latest SAT Date' on Test Scores,Load nothing.,,Test Prep
+100,Best SAT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best SAT Score','Best SAT Score' on Test Scores,Load nothing.,,Test Prep
+101,Best SAT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best SAT Date','Best SAT Date' on Test Scores,Load nothing.,,Test Prep
+102,Latest ACT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest ACT Score','Latest ACT Score' on Test Scores,Load nothing.,,Test Prep
+103,Latest ACT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest ACT Date','Latest ACT Date' on Test Scores,Load nothing.,,Test Prep
+104,Best ACT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best ACT Score','Best ACT Score' on Test Scores,Load nothing.,,Test Prep
+105,Best ACT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best ACT Date','Best ACT Date' on Test Scores,Load nothing.,,Test Prep
+106,Latest PSAT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest PSAT Score','Latest PSAT Score' on Test Scores,Load nothing.,,Test Prep
+107,Latest PSAT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Latest PSAT Date','Latest PSAT Date' on Test Scores,Load nothing.,,Test Prep
+108,Best PSAT Score,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best PSAT Score','Best PSAT Score' on Test Scores,Load nothing.,,Test Prep
+109,Best PSAT Date,Mirror,MIRROR,,Mirror: through 'Test Scores' show 'Best PSAT Date','Best PSAT Date' on Test Scores,Load nothing.,,Test Prep
+110,College Planning,Connect Boards,LINK,,Connect to 'College Planning'. Two-way (pair K6).,,Link written from the College Planning side (tab 5).,,College Planning
+111,College Offer Accepted,Mirror,MIRROR,,Mirror: through 'College Planning' show 'College Offer Accepted','College Offer Accepted' on College Planning,Load nothing.,,College Planning
+112,Major or Field of Study,Mirror,MIRROR,,Mirror: through 'College Planning' show 'Major or Field of Study','Major or Field of Study' on College Planning,Load nothing.,,College Planning
+113,Year Starting College,Mirror,MIRROR,,Mirror: through 'College Planning' show 'Year Starting College','Year Starting College' on College Planning,Load nothing.,,College Planning
+114,Guardian Name(s),Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Item Name (Guardian Name)' · Lock (view-only),'Item Name (Guardian Name)' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+115,Primary Mobile Phone,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Primary Mobile Phone' · Lock (view-only),'Primary Mobile Phone' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+116,Primary Email,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Primary Email' · Lock (view-only),'Primary Email' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+117,Secondary Contact Deceased,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Secondary Contact Deceased' · Lock (view-only),'Secondary Contact Deceased' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+118,Emergency Contact Name,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Emergency Contact Name' · Lock (view-only),'Emergency Contact Name' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+119,Emergency Contact Phone,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Emergency Contact Phone' · Lock (view-only),'Emergency Contact Phone' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+120,Doctor,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Doctor' · Lock (view-only),'Doctor' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+121,Doctor's Phone,Mirror,MIRROR,,Mirror: through 'Leads Pipeline' show 'Doctor's Phone' · Lock (view-only),'Doctor's Phone' on Leads Pipeline,Load nothing.,,All Students · Active Students · Watchlist
+122,Leads Pipeline,Connect Boards,LINK,,Connect to 'Leads Pipeline'. One-way (K3).,Primary Contact (Students),Link to the family's Leads item = the Leads item made from the Contacts row whose 'Contact ID' = the number before ':' in Students 'Primary Contact' (rule C7).,,All Students · Active Students · Watchlist
+123,Family Database,Connect Boards,LINK,,Connect to 'Family Database'. Two-way (pair K2).,Primary Contact (Students),Link to the family's Family Database item = the Family Database item made from the Contacts row whose 'Contact ID' = the number before ':' in Students 'Primary Contact' (rule C7).,,All Students · Active Students · Watchlist
+124,Leads Student Row,Connect Boards,LINK,,Connect to the Leads Pipeline SUBITEMS board. Two-way (pair K4).,,Link to this student's own subitem.,,All Students · Active Students · Watchlist
+125,Notes,Text,COPY,,,Notes (Students),"Copy Students 'Notes' (rule C22 if longer than 2,000 characters).",,All Students · Active Students · Watchlist
+126,Updates (historical notes),Updates (no column),UPDATES,,,All Notes (Students); Note Author (Students); Note Created Date (Students); Note Date Modified (Students); Note Type (Students); Last Note (Students); TCM Imported Notes (Students),Post as Updates — rule C16. Sources: the Students note fields.,,"— (Updates panel, not a column)"
+127,Legacy Note (Student),Long Text,LEGACY NOTE,,Hidden.,See LEGACY NOTE section,Write the lines listed in tab 7 for Student Database (rule C15).,,Legacy Info
+128,Student Info Form (link) (Legacy),Link,COPY,,Hidden.,Student Information Form (Students); SYS | Unformatted Student Info (Students),"Students 'Student Information Form'; if blank, 'SYS | Unformatted Student Info'.",Old Ontraport form link.,Legacy Info
+129,Enrollment Consents Form (link) (Legacy),Link,COPY,,Hidden.,Enrollment Consents & Acknowledgements (Students); SYS | Unformatted Prefill URL (Students),"Students 'Enrollment Consents & Acknowledgements'; if blank, 'SYS | Unformatted Prefill URL'.",Old Ontraport form link.,Legacy Info
+130,Legacy Student Record ID,Text,COPY,,Hidden.,ID (Students),Copy Students 'ID'.,"Ontraport student record ID (Students 'ID'). Used for all student matching (K4, K5, K6).",Legacy Info
+131,Legacy Unique ID,Text,COPY,,Hidden.,Unique ID (Students),Copy Students 'Unique ID'.,,Legacy Info
+132,Legacy Student #,Text,MERGE,,Hidden.,ST. (Students); Student Number (Students),"Students 'ST.'; if blank, 'Student Number' (they are the same number).",Old MCL student count.,Legacy Info
+133,Student Tags,Dropdown,MAP,Every distinct tag in the export.,Labels exactly as column 5. Several choices allowed. Hidden.,Student Tags (Students),Split Students 'Student Tags' (rule C11) and select every tag.,,Legacy Info
+,,,,,,,,,
+BOARD SETUP,,,,,,,,,
+,Groups = Status labels: Active · Paused · Inactive · Graduate.,,,,,,,,
+,Hidden columns: every column whose Settings say 'Hidden'. Show them only in a saved view called 'Legacy Info'.,,,,,,,,
+,"VIEWS — create them in this order, all as Table views. In each view show ONLY the item name and the columns whose column 10 'View(s)' names that view (hide all others), in board order. Board groups (Status) stay as they are in every view.",,,,,,,,
+,1. All Students — the DEFAULT view: rename the board's Main Table to 'All Students'. No filter.,,,,,,,,
+,2. Active Students — Filter: Status is 'Active'.,,,,,,,,
+,3. Watchlist — Filter: Watchlist is 'Yes'. (New Fields tab row 10: 19 students at migration.),,,,,,,,
+,4. Health & Learning — No filter.,,,,,,,,
+,5. Enrollment History — No filter. (Open Questions #11.),,,,,,,,
+,"6. Test Prep — No filter. Graduation Year, upcoming test dates, the 'Test Scores' link and the latest/best score mirrors. (New Fields tab row 14.)",,,,,,,,
+,7. College Planning — No filter. The 'College Planning' link and the 3 college mirrors.,,,,,,,,
+,8. Legacy Info — No filter. Shows the hidden legacy columns.,,,,,,,,
+,LOCKED COLUMNS: for every column whose Settings say 'Lock (view-only)': column menu → Settings → Column permissions → restrict EDITING to board owners only (viewing stays open to everyone). Do it on TEST too. (Open Questions #13.),,,,,,,,

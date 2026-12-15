@@ -1,0 +1,40 @@
+LOAD — Monday API,,,
+Endpoint https://api.monday.com/v2 (GraphQL). Header 'Authorization: <token>'. Use the same 'API-Version' header value for every call.,,,
+#,Topic,Do exactly this,Detail
+LOAD ORDER,,,
+L1,Leads items,"create_item on 'Leads Pipeline' for every family (+ 'Family unknown' items). Group = its Stage. Write every column except LINK, MIRROR and FORMULA columns. Save Contacts 'Contact ID' → item ID in the crosswalk ('Family unknown' items: save the orphan's Pipelines 'ID' or Students 'ID').","create_item(board_id, group_id, item_name, column_values, create_labels_if_missing: false)"
+L2,Subitems,create_subitem under the family's Leads item for every student. Save Students 'ID' → subitem ID.,"create_subitem(parent_item_id, item_name, column_values)"
+L3,Student Database,create_item for every ever-enrolled student. Group = its Status.,
+L4,Family Database,create_item for every family that has at least one Student Database item. Write its Family Status (B3) and put it in the group with the same name.,
+L5,"Test Scores, College Planning",create_item per student with test data / college data.,
+L6,Links,Write the Connect Boards values (table below). Write each pair from ONE side only — Monday fills the other side.,"change_multiple_column_values(board_id, item_id, column_values)"
+L7,Updates,"Post the notes (rule C16), oldest first.","create_update(item_id, body) — body is HTML: line break → <br>."
+L8,People pass,"Last, and in LIVE only when Bilal says go: fill the People columns from people_map.csv (rule C13). It only writes People columns on items that already exist.","change_multiple_column_values(board_id, item_id, column_values) — people value as in VALUE FORMATS below."
+LINKS (Connect Boards). A two-way link = ONE connection with a column on each board. Set it on one side; Monday fills the other side by itself.,,,
+K1,Family Database ⇄ Leads Pipeline,"Family Database has a Connect Boards column called 'Leads Pipeline'; Leads Pipeline has one called 'Family Database'. They are the two ends of ONE two-way connection (create it once, from either board, and name the column on each side as shown). For each Family Database item, write its family's Leads item ID into 'Leads Pipeline'. Monday then shows the Family Database item in that Leads item's 'Family Database' column automatically.",Match on Contacts 'Contact ID': the Family Database item and the Leads item were made from the same Contacts row.
+K2,Student Database ⇄ Family Database,"Student Database column 'Family Database' + Family Database column 'Students Database' = one two-way connection. For each Student Database item, write its family's Family Database item ID. Monday fills 'Students Database' on the family item (a family can show several students).","Match on the student's FAMILY NUMBER (number before ':' in Students 'Primary Contact', C7) = the family's Contacts 'Contact ID'."
+K3,Student Database → Leads Pipeline,"Student Database column 'Leads Pipeline' = one-way connection to the Leads board (no column on the Leads side). For each Student Database item, write its family's Leads item ID.","Match on the student's FAMILY NUMBER (number before ':' in Students 'Primary Contact', C7) = the family's Contacts 'Contact ID'."
+K4,Student Database ⇄ Leads subitem,"Subitem column 'Student Database' + Student Database column 'Leads Student Row' = one connection. Create the Connect Boards column at SUBITEM level (open any item's subitems → '+' → Connect Boards → board 'Student Database') and turn on the two-way option if Monday offers it, naming the Student Database side 'Leads Student Row'. For each subitem of an ever-enrolled student, write the Student Database item ID of the SAME student into the subitem's 'Student Database' column; Monday fills 'Leads Student Row'.","Match on Students 'ID' (the same Students row made both items). If Monday offers no two-way option for subitems, or the load fails: tab 9 #6."
+K5,Test Scores ⇄ Student Database,"Test Scores column 'Student' + Student Database column 'Test Scores' = one two-way connection. For each Test Scores item, write the same student's Student Database item ID.","Match on Students 'ID' (the same Students row made both items). Student never enrolled → no link, log NO_STUDENT_DB."
+K6,College Planning ⇄ Student Database,"College Planning column 'Student' + Student Database column 'College Planning' = one two-way connection. For each College Planning item, write the same student's Student Database item ID.","Match on Students 'ID' (the same Students row made both items). Student never enrolled → no link, log NO_STUDENT_DB."
+"VALUE FORMATS (column_values JSON, keyed by column ID)",,,
+,text,"""Some text""",
+,long_text,"{""text"": ""line 1\nline 2""}",
+,numbers,"""123.5""",
+,status,"{""label"": ""Active""}  (or {""index"": 1} — the index saved in step 4)",
+,dropdown,"{""ids"": [3, 7]}  — the label IDs saved in step 4. Do not send dropdown label TEXT: many labels contain commas (e.g. ""AI Search (ChatGPT, Gemini, etc.)"") and Monday can split label text on commas.",
+,date,"{""date"": ""2024-03-14""}",
+,email,"{""email"": ""jane@mail.com"", ""text"": ""jane@mail.com""}",
+,phone,"{""phone"": ""+17035551234"", ""countryShortName"": ""US""}",
+,checkbox,"{""checked"": ""true""}",
+,link,"{""url"": ""https://…"", ""text"": ""Form link""}",
+,people,"{""personsAndTeams"": [{""id"": 12345678, ""kind"": ""person""}]}",
+,board_relation,"{""item_ids"": [1122334455]}  (must use change_multiple_column_values)",
+,"mirror, formula",Never written.,
+,blank value,Leave the column out.,
+LIMITS & SAFETY (Monday Pro plan),,,
+,Limits,"10,000 API calls per day (reset midnight UTC) · 2,500 requests per minute · 100 at the same time · 10,000,000 complexity points per minute · 5,000,000 complexity points per single request.",
+,Batch,Put up to ~25 mutations in one request using GraphQL aliases (c1: create_item(…) c2: …). One request = one call.,
+,Retry,"Limit errors (COMPLEXITY_BUDGET_EXHAUSTED, 'Minute limit rate exceeded', 'Concurrency limit exceeded', DAILY_LIMIT_EXCEEDED): wait 'retry_in_seconds', then retry. REQUEST_MAX_COMPLEXITY_EXCEEDED (one request too big): split that batch in half and send again, down to 1 mutation; never drop it. Other errors: log API_ERROR and continue (check 1 in tab 8 then shows what is missing; fix and re-run, the crosswalk skips what exists).",
+,Resume,"Before creating anything, check the crosswalk. Already created → skip. Every step must be safe to run again.",
+,IDs,Never hardcode board / group / column IDs. Read them from Monday after building (step 4).,

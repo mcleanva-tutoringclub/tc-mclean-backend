@@ -1,0 +1,22 @@
+Plan: 103 Leads items · 138 subitems · 61 Student DB · 40 Family DB · 6 Test Scores · 8 College Planning
+  API_ERROR: [{"message": "item_name cannot be empty. Item names must be at least 1 character long.", "locations": [{"line": 1, "column": 67}], "path": ["m"], "extensions": {"code": "InvalidItemNameException", "status_code": 200, "error_data": {"item_name": ""}}}]
+  API_ERROR: [{"message": "item_name cannot be empty. Item names must be at least 1 character long.", "locations": [{"line": 1, "column": 67}], "path": ["m"], "extensions": {"code": "InvalidItemNameException", "status_code": 200, "error_data": {"item_name": ""}}}]
+  API_ERROR: [{"message": "item_name cannot be empty. Item names must be at least 1 character long.", "locations": [{"line": 1, "column": 67}], "path": ["m"], "extensions": {"code": "InvalidItemNameException", "status_code": 200, "error_data": {"item_name": ""}}}]
+  API_ERROR: [{"message": "item_name cannot be empty. Item names must be at least 1 character long.", "locations": [{"line": 1, "column": 67}], "path": ["m"], "extensions": {"code": "InvalidItemNameException", "status_code": 200, "error_data": {"item_name": ""}}}]
+L1 Leads items done
+L2 subitems done
+L3 Student Database done
+L4 Family Database done
+L5 Test Scores / College Planning done
+L6 links done (108)
+L7 Updates done (203)
+API calls: {'create': 356, 'links': 5, 'updates': 9}
+
+Sample → D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\output\sample_coverage.csv
+  Contacts rows: 95 · Pipelines rows: 101 · Students rows: 138
+  Stage groups: {'Enrolled': 29, 'Dead': 16, 'Aged Prospect': 13, 'Lead': 8, 'Needs Review': 8, 'Event Visitor': 6, 'Evaluation Scheduled': 5, 'Maybe Later': 5, 'Results Meeting Completed – Decision Pending': 5, 'Results Meeting Scheduled': 5, 'Inquiry Completed': 2, 'Evaluation Completed – Results Meeting Not Yet Scheduled': 1}
+  C17 rows: {1: 8, 2: 6, 3: 15, 4: 5, 5: 10, 6: 7, 7: 7, 8: 1, 9: 8, 10: 3, 11: 1, 12: 5, 13: 2, 14: 1, 15: 13, 16: 6, 18: 5} | row 19: 13
+  Student Status: {'Gameplan': 21, 'Past Student': 40, 'Lead': 17, 'Lost': 36, 'Current Student': 14, 'Graduate': 7, 'Trial or Assessment': 3}
+  Student DB groups: {'Inactive': 40, 'Active': 14, 'Graduate': 7}
+  Family DB groups: {'Inactive': 29, 'Active': 11}
+  Edge cases: {'NOTES_NOT_SPLIT': 15, 'multi_student': 42, 'multi_pipeline': 22, 'no_pipeline': 23, 'college_planning': 7, 'photo_all_three': 6, 'test_scores': 6, 'secondary_deceased': 2, 'C22_long_text': 2, '3rd_contact': 2, 'C12_unknown_value': 3}

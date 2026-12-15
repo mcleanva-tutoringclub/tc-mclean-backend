@@ -1,0 +1,73 @@
+B5 — College Planning,,,,,,,,,
+"Item = 1 student with any college value (46 in the October export).   One row = one Monday column, left → right.",,,,,,,,,
+#,Monday column (exact name),Type,How,Labels (exact),Settings,Source — export column(s) (file),What to do,What this field is,View(s) — saved views that show this column
+1,Item Name (Student),Item name,COPY,,Built-in item name column (rename its title).,First Name; Last Name (Students),Students 'First Name' + ' ' + 'Last Name'.,"One item per student with ANY of these filled in the Students export: Year Starting College, College Offer Accepted, Major or Field of Study, Enrolled in TC College Planning, Imported College Bound Notes, College Application 1–10, Application Notes 1–10, College 1–5, Scholarship 1–5, Value 1–5 (above 0), Application 1–10. 46 students in the October export.",All · Colleges Applied To · College Offers · Scholarship Offers
+2,Student,Connect Boards,LINK,,Partner of K6.,,Link to the student's Student Database item. If the student never enrolled: leave empty and log NO_STUDENT_DB.,,All · Colleges Applied To · College Offers · Scholarship Offers
+3,Student Status,Mirror,MIRROR,,Mirror: through 'Student' show 'Status',Student Database 'Status',Load nothing.,,All · Colleges Applied To · College Offers · Scholarship Offers
+4,Year Starting College,Date,COPY,,,Year Starting College (Please select August 31) (Students),Copy 'Year Starting College (Please select August 31)' as a date (always Aug 31).,,All · Colleges Applied To · College Offers · Scholarship Offers
+5,College Offer Accepted,Text,COPY,,,College Offer Accepted (Students),Copy.,The college the student chose.,All · Colleges Applied To · College Offers · Scholarship Offers
+6,Major or Field of Study,Text,COPY,,,Major or Field of Study (Students),Copy.,,All · Colleges Applied To · College Offers · Scholarship Offers
+7,Enrolled in TC College Planning,Status,MAP,List Development + any other value found in the export,Labels exactly as column 5.,Enrolled in TC College Planning (Students),Copy (label as in the export).,Which Tutoring Club college service the student uses.,All · Colleges Applied To · College Offers · Scholarship Offers
+8,Imported College Bound Notes,Long Text,COPY,,,Imported College Bound Notes (Students),Copy.,,All · Colleges Applied To · College Offers · Scholarship Offers
+9,College Application 1,Text,COPY,,,College Application 1 (Students),Copy.,,All · Colleges Applied To
+10,Admission Type 1,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 1 (Students),Copy Students 'Application 1'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+11,Application Notes 1,Text,COPY,,,Application Notes 1 (Students),Copy.,,All · Colleges Applied To
+12,College Application 2,Text,COPY,,,College Application 2 (Students),Copy.,,All · Colleges Applied To
+13,Admission Type 2,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 2 (Students),Copy Students 'Application 2'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+14,Application Notes 2,Text,COPY,,,Application Notes 2 (Students),Copy.,,All · Colleges Applied To
+15,College Application 3,Text,COPY,,,College Application 3 (Students),Copy.,,All · Colleges Applied To
+16,Admission Type 3,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 3 (Students),Copy Students 'Application 3'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+17,Application Notes 3,Text,COPY,,,Application Notes 3 (Students),Copy.,,All · Colleges Applied To
+18,College Application 4,Text,COPY,,,College Application 4 (Students),Copy.,,All · Colleges Applied To
+19,Admission Type 4,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 4 (Students),Copy Students 'Application 4'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+20,Application Notes 4,Text,COPY,,,Application Notes 4 (Students),Copy.,,All · Colleges Applied To
+21,College Application 5,Text,COPY,,,College Application 5 (Students),Copy.,,All · Colleges Applied To
+22,Admission Type 5,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 5 (Students),Copy Students 'Application 5'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+23,Application Notes 5,Text,COPY,,,Application Notes 5 (Students),Copy.,,All · Colleges Applied To
+24,College Application 6,Text,COPY,,,College Application 6 (Students),Copy.,,All · Colleges Applied To
+25,Admission Type 6,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 6 (Students),Copy Students 'Application 6'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+26,Application Notes 6,Text,COPY,,,Application Notes 6 (Students),Copy.,,All · Colleges Applied To
+27,College Application 7,Text,COPY,,,College Application 7 (Students),Copy.,,All · Colleges Applied To
+28,Admission Type 7,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 7 (Students),Copy Students 'Application 7'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+29,Application Notes 7,Text,COPY,,,Application Notes 7 (Students),Copy.,,All · Colleges Applied To
+30,College Application 8,Text,COPY,,,College Application 8 (Students),Copy.,,All · Colleges Applied To
+31,Admission Type 8,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 8 (Students),Copy Students 'Application 8'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+32,Application Notes 8,Text,COPY,,,Application Notes 8 (Students),Copy.,,All · Colleges Applied To
+33,College Application 9,Text,COPY,,,College Application 9 (Students),Copy.,,All · Colleges Applied To
+34,Admission Type 9,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 9 (Students),Copy Students 'Application 9'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+35,Application Notes 9,Text,COPY,,,Application Notes 9 (Students),Copy.,,All · Colleges Applied To
+36,College Application 10,Text,COPY,,,College Application 10 (Students),Copy.,,All · Colleges Applied To
+37,Admission Type 10,Dropdown,MAP,Early Action; Early Decision; Regular; Rolling,Labels exactly as column 5. One choice.,Application 10 (Students),Copy Students 'Application 10'.,Early Action / Early Decision / Regular / Rolling for that application.,All · Colleges Applied To
+38,Application Notes 10,Text,COPY,,,Application Notes 10 (Students),Copy.,,All · Colleges Applied To
+39,Additional Applications,Long Text,EMPTY,,,,Load nothing.,"For more than 10 applications / 5 offers, typed by staff.",All · Colleges Applied To
+40,College Offer 1,Text,COPY,,,College 1 (Students),Copy Students 'College 1'.,A college that offered a place.,All · College Offers
+41,College Offer 2,Text,COPY,,,College 2 (Students),Copy Students 'College 2'.,A college that offered a place.,All · College Offers
+42,College Offer 3,Text,COPY,,,College 3 (Students),Copy Students 'College 3'.,A college that offered a place.,All · College Offers
+43,College Offer 4,Text,COPY,,,College 4 (Students),Copy Students 'College 4'.,A college that offered a place.,All · College Offers
+44,College Offer 5,Text,COPY,,,College 5 (Students),Copy Students 'College 5'.,A college that offered a place.,All · College Offers
+45,Additional College Offers,Long Text,EMPTY,,,,Load nothing.,"For more than 10 applications / 5 offers, typed by staff.",All · College Offers
+46,Scholarship 1,Text,COPY,,,Scholarship 1 (Students),Copy.,,All · Scholarship Offers
+47,School 1,Text,EMPTY,,,,Load nothing.,New column; Ontraport had no field for it.,All · Scholarship Offers
+48,Scholarship Value 1,Numbers,COPY,,,Value 1 (Students),Copy Students 'Value 1'. 0 = blank.,,All · Scholarship Offers
+49,Scholarship 2,Text,COPY,,,Scholarship 2 (Students),Copy.,,All · Scholarship Offers
+50,School 2,Text,EMPTY,,,,Load nothing.,New column; Ontraport had no field for it.,All · Scholarship Offers
+51,Scholarship Value 2,Numbers,COPY,,,Value 2 (Students),Copy Students 'Value 2'. 0 = blank.,,All · Scholarship Offers
+52,Scholarship 3,Text,COPY,,,Scholarship 3 (Students),Copy.,,All · Scholarship Offers
+53,School 3,Text,EMPTY,,,,Load nothing.,New column; Ontraport had no field for it.,All · Scholarship Offers
+54,Scholarship Value 3,Numbers,COPY,,,Value 3 (Students),Copy Students 'Value 3'. 0 = blank.,,All · Scholarship Offers
+55,Scholarship 4,Text,COPY,,,Scholarship 4 (Students),Copy.,,All · Scholarship Offers
+56,School 4,Text,EMPTY,,,,Load nothing.,New column; Ontraport had no field for it.,All · Scholarship Offers
+57,Scholarship Value 4,Numbers,COPY,,,Value 4 (Students),Copy Students 'Value 4'. 0 = blank.,,All · Scholarship Offers
+58,Scholarship 5,Text,COPY,,,Scholarship 5 (Students),Copy.,,All · Scholarship Offers
+59,School 5,Text,EMPTY,,,,Load nothing.,New column; Ontraport had no field for it.,All · Scholarship Offers
+60,Scholarship Value 5,Numbers,COPY,,,Value 5 (Students),Copy Students 'Value 5'. 0 = blank.,,All · Scholarship Offers
+61,Additional Scholarship Offers,Long Text,EMPTY,,,,Load nothing.,"For more than 10 applications / 5 offers, typed by staff.",All · Scholarship Offers
+,,,,,,,,,
+BOARD SETUP,,,,,,,,,
+,One group: Students.,,,,,,,,
+,Hidden columns: every column whose Settings say 'Hidden'. Show them only in a saved view called 'Legacy Info'.,,,,,,,,
+,"VIEWS — create them in this order, all as Table views. In each view show ONLY the item name and the columns whose column 10 'View(s)' names that view (hide all others), in board order.",,,,,,,,
+,1. All — the DEFAULT view: rename the board's Main Table to 'All'. No filter. Shows every column.,,,,,,,,
+,"2. Colleges Applied To — No filter. Each application's College Application, Admission Type and Application Notes stay side by side (board order).",,,,,,,,
+,3. College Offers — No filter.,,,,,,,,
+,"4. Scholarship Offers — No filter. Scholarship n, School n, Scholarship Value n stay together (board order).",,,,,,,,

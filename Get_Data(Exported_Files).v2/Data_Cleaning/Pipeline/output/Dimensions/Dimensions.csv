@@ -1,0 +1,6 @@
+Stage,Before (Rows x Columns),After (Rows x Columns),Dropped Rows,Dropped Columns,Notes
+Stage 1: Filtered Columns,1958 x 145,1958 x 132,0,13,Kept columns listed in pipelines.csv | Required: 132 | Found: 132 | Missing (skipped): 0
+Stage 2: Merged Notes,1958 x 132,1550 x 132,408,0,Note-split rows of the same record merged into one row
+Stage 3: Duplicates by Conditions,1550 x 132,1550 x 132,0,0,"96 row(s) flagged as duplicates (detect only, nothing removed)"
+Stage 4: Cleaned Data,1550 x 132,1550 x 132,0,0,126 placeholder(s) flagged (not removed) in 126 cell(s)
+Overall (Raw -> Final),1958 x 145,1550 x 132,408,13,

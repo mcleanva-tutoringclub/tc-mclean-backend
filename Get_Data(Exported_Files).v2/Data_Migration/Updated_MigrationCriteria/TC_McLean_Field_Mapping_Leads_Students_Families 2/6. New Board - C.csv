@@ -1,0 +1,61 @@
+"Per client requirement: EVERY approved Ontraport field keeps its own column on these boards (no consolidation). Layout: ONE ITEM PER STUDENT on each board, connected to the Student Database; the slot fields (…1, …2, …) are separate columns exactly as approved. Ontraport field names are kept verbatim except 'Value 1-5', which the client already renamed 'Scholarship Value 1-5'.",,,,,"If we do this board, will we be able to run boards and metrics on say, who applied to a particular school, what our student acceptance rate is at a particular school (s) also measured against admission type, e.g., early action, early decision, etc.? Just all of the different things to look at? If so, down the road I can also see us tracking the # of college application hours, school list assistance, # of college essay hours, etc.","Some fully, some only partly. In this layout (one row per student, with College Application 1–10 as columns):
+ • Who applied to a particular college: yes. The board search finds every student with that college in any of their application columns.
+ • How many students applied, received offers or got scholarships: yes, through filters and dashboard counts.
+ • Acceptance rate per college, split by admission type: not directly, because the same college can sit in any of the 10 application columns. For now this can be done by exporting the board to Excel.
+ 
+ When you start using college tracking more, we can add proper reporting for this, along with the hours tracking you mention (application, school list and essay hours). We'll note both for a later phase. MSS 11/5/26-that works, thanks!"
+#,Column,Type,Notes,Source (Ontraport field),Client Comments - MSS 10/31/26,"Our Follow-up Reply (Proto, 11/04/26)"
+ ,BOARD: COLLEGE PLANNING — item = Student · connect to Student Database, , , ,,
+1,Item Name,Item name,Student name,Generated,"This is first and last name, correct?","Yes. The item name is the student's first and last name, e.g. ""Alex Smith"". MSS 11/5/26-got it, thanks!"
+2,Student,Connect Boards,Link to Student Database,NEW,"This is first and last name, correct?","This is the link to the student's main record on the Student Database. It shows the student's name as a clickable link, so you can jump between the two records. MSS 11/5/26-got it, thanks!"
+ ,Applications (slots 1-10), , , ,"Should read ""Colleges Applied To"" as the main group like it was in OP. For these groupings, the notes should be with the college application. OP had them next to each other. There was also the field for capturing Early Action, Early Decision, Regular, or Rolling for each application to track effectiveness there, too.  That looks to be missing here.  Maybe an extra text field if they applied to more than 10, which many do?","Thanks. First, a quick note on the grey heading rows in this tab (e.g. ""Applications (slots 1-10)""): they're only here in Excel to make the list easier to read. They won't appear in Monday as headings over columns, because Monday doesn't group columns the way Sheets does. Instead we'll keep these names as saved views, so ""Colleges Applied To"" will be a view that shows just those columns. 
+ 
+ Your other points:
+ • Each application's columns sit together: College Application 1, Admission Type 1, Application Notes 1, then the same for 2, and so on up to 10.
+ • An ""Additional Applications"" text field holds anything beyond 10.
+ • Early Action / Early Decision / Regular / Rolling: you're right that Ontraport has a field for this. There is a separate set called ""Application 1–10"" (next to ""College Application 1–10"" and ""Application Notes 1–10""). It wasn't on the approved field list for the migration, so it isn't in our export yet. We believe this is the admission-type field you mean. So, we'll pull it from Ontraport and bring it in as ""Admission Type 1–10"", a dropdown with Early Action, Early Decision, Regular and Rolling.
+
+MSS 11/5/26-wonderful, thanks!"
+3,College Application 1,Text, ,College Application 1,,
+4,College Application 2,Text, ,College Application 2,,
+5,College Application 3,Text, ,College Application 3,,
+6,College Application 4,Text, ,College Application 4,,
+7,College Application 5,Text, ,College Application 5,,
+8,College Application 6,Text, ,College Application 6,,
+9,College Application 7,Text, ,College Application 7,,
+10,College Application 8,Text, ,College Application 8,,
+11,College Application 9,Text, ,College Application 9,,
+12,College Application 10,Text, ,College Application 10,,
+13,Application Notes 1,Text, ,Application Notes 1,,
+14,Application Notes 2,Text, ,Application Notes 2,,
+15,Application Notes 3,Text, ,Application Notes 3,,
+16,Application Notes 4,Text, ,Application Notes 4,,
+17,Application Notes 5,Text, ,Application Notes 5,,
+18,Application Notes 6,Text, ,Application Notes 6,,
+19,Application Notes 7,Text, ,Application Notes 7,,
+20,Application Notes 8,Text, ,Application Notes 8,,
+21,Application Notes 9,Text, ,Application Notes 9,,
+22,Application Notes 10,Text, ,Application Notes 10,,
+ ,Accepted colleges (slots 1-5), , , ,"This is really more about the offers they received, versus Accepted colleges reads more like who the student accepted. I'd also like both words capitalized. So have it please read ""College Offers"" as the main group like it was in OP. Maybe an extra text field if they got accepted to more than 5?","Agreed. As above, the heading itself only lives in this sheet; in Monday, ""College Offers"" will be the name of the view that shows these columns. We'll also add an ""Additional College Offers"" text field for anything beyond 5. MSS 11/5/26-great, thanks!"
+23,College 1,Text, ,College 1,,
+24,College 2,Text, ,College 2,,
+25,College 3,Text, ,College 3,,
+26,College 4,Text, ,College 4,,
+27,College 5,Text, ,College 5,,
+ ,Scholarships (slots 1-5), , , ,"Should be ""Scholarship Offers"" like it was in OP. These also need to have the field for the college offering the scholarship with the value, all grouped together so we know they go together. OP did it in a row, but in hindsight, I would have switched the order. So let's try, ""Scholarship 1"" ""School 1"" ""Value 1"". And so forth. Maybe an extra text field if they got scholarships of more than 5?","Agreed. In Monday, ""Scholarship Offers"" will be the name of the view for these columns, and each set is kept together in the order you suggested: Scholarship 1, School 1, Value 1, then Scholarship 2, School 2, Value 2, and so on. ""School 1–5"" is new, since Ontraport had no field for the college offering the scholarship. We'll also add an ""Additional Scholarship Offers"" text field. MSS 11/5/26-got it, thanks! I thought it did, but I guess i'm remembering incorrectly. I'm too tired to look it up right now. 10:30pm :o)"
+28,Scholarship 1,Text, ,Scholarship 1,,
+29,Scholarship 2,Text, ,Scholarship 2,,
+30,Scholarship 3,Text, ,Scholarship 3,,
+31,Scholarship 4,Text, ,Scholarship 4,,
+32,Scholarship 5,Text, ,Scholarship 5,,
+33,Scholarship Value 1,Numbers ($),Client-approved rename; 0 = blank,Value 1,,
+34,Scholarship Value 2,Numbers ($),Client-approved rename; 0 = blank,Value 2,,
+35,Scholarship Value 3,Numbers ($),Client-approved rename; 0 = blank,Value 3,,
+36,Scholarship Value 4,Numbers ($),Client-approved rename; 0 = blank,Value 4,,
+37,Scholarship Value 5,Numbers ($),Client-approved rename; 0 = blank,Value 5,,
+ ,College profile, , , ,"This should be at the top like it was in OP, please.","Will do: the college profile columns come first, right after the student's name, as in Ontraport. MSS 11/5/26-great, thanks!"
+38,Year Starting College,Date (year), ,Year Starting College (Please select August 31),,
+39,College Offer Accepted,Text, ,College Offer Accepted,,
+40,Major or Field of Study,Text, ,Major or Field of Study,,
+41,Enrolled in TC College Planning,Status, ,Enrolled in TC College Planning,,
+42,Imported College Bound Notes,Long Text, ,Imported College Bound Notes,,

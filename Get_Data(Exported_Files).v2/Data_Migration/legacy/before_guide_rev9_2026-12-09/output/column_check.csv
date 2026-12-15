@@ -1,0 +1,589 @@
+board,guide_no,column,guide_type,hidden,monday_position,status
+Leads Pipeline,1,Item Name (Guardian Name),Item name,,1,ok
+Leads Pipeline,2,Account ID,Text,,2,ok
+Leads Pipeline,3,Family Status,Mirror,,3,ok
+Leads Pipeline,4,Enrolled Students,Numbers,,4,ok
+Leads Pipeline,5,Stage,Status,,5,ok
+Leads Pipeline,6,Evaluation Type,Dropdown,,6,ok
+Leads Pipeline,7,Lead Temperature,Status,,7,ok
+Leads Pipeline,8,Engagement Status,Status,,8,ok
+Leads Pipeline,9,Director,People,,9,ok
+Leads Pipeline,10,Director (Legacy),Text,yes,10,ok
+Leads Pipeline,11,Inquiry Owner,People,,11,ok
+Leads Pipeline,12,Inquiry Owner (Legacy),Text,yes,12,ok
+Leads Pipeline,13,Form Fill Initials,Dropdown,,13,ok
+Leads Pipeline,14,Next Touch,Status,,14,ok
+Leads Pipeline,15,Next Steps Date,Date,,15,ok
+Leads Pipeline,16,Lead Created Date,Date,,16,ok
+Leads Pipeline,17,Inquiry Date,Date,,17,ok
+Leads Pipeline,18,Evaluation Date(s),Date,,18,ok
+Leads Pipeline,19,Results Mtg Date,Date,,19,ok
+Leads Pipeline,20,Results Mtg Duration,Status,,20,ok
+Leads Pipeline,21,Enrolled Date (Family),Date,,21,ok
+Leads Pipeline,22,Dead Date,Date,,22,ok
+Leads Pipeline,23,Aged Date,Date,,23,ok
+Leads Pipeline,24,Last Touch Date,Date,,24,ok
+Leads Pipeline,25,Days: Lead → Inquiry,Formula,,25,ok
+Leads Pipeline,26,Days: Inquiry → Evaluation,Formula,,26,ok
+Leads Pipeline,27,Days: Lead → Enrolled,Formula,,27,ok
+Leads Pipeline,28,Inquiry Method,Status,,28,ok
+Leads Pipeline,29,Source - How did you first hear about us?,Dropdown,,29,ok
+Leads Pipeline,30,Source - Other Detail,Text,,30,ok
+Leads Pipeline,31,Source Details,Text,,31,ok
+Leads Pipeline,32,Referred By,Text,,32,ok
+Leads Pipeline,33,Source (Family Form),Dropdown,,33,ok
+Leads Pipeline,34,Primary Role,Status,,34,ok
+Leads Pipeline,35,Primary Gender,Status,,35,ok
+Leads Pipeline,36,Primary First Name,Text,,36,ok
+Leads Pipeline,37,Primary Last Name,Text,,37,ok
+Leads Pipeline,38,Primary Preferred Name / Phonetic,Text,,38,ok
+Leads Pipeline,39,Primary Email,Email,,39,ok
+Leads Pipeline,40,Primary Email Opt-In,Status,,40,ok
+Leads Pipeline,41,Primary Email 2,Email,,41,ok
+Leads Pipeline,42,Newsletter Email,Status,,42,ok
+Leads Pipeline,43,Primary Mobile Phone,Phone,,43,ok
+Leads Pipeline,44,Primary SMS Opt-In,Status,,44,ok
+Leads Pipeline,45,Primary Home Phone,Phone,,45,ok
+Leads Pipeline,46,Primary Work Phone,Phone,,46,ok
+Leads Pipeline,47,Primary Work Phone Ext,Text,,47,ok
+Leads Pipeline,48,Primary Employer,Text,,48,ok
+Leads Pipeline,49,Primary Occupation,Text,,49,ok
+Leads Pipeline,50,Primary Address,Text,,50,ok
+Leads Pipeline,51,Primary City,Text,,51,ok
+Leads Pipeline,52,Primary State,Status,,52,ok
+Leads Pipeline,53,Primary Zipcode,Text,,53,ok
+Leads Pipeline,54,Primary Country,Dropdown,,54,ok
+Leads Pipeline,55,Primary Birthday,Date,,55,ok
+Leads Pipeline,56,Wedding Anniversary,Date,,56,ok
+Leads Pipeline,57,Secondary Role,Status,,57,ok
+Leads Pipeline,58,Secondary Gender,Status,,58,ok
+Leads Pipeline,59,Secondary First Name,Text,,59,ok
+Leads Pipeline,60,Secondary Last Name,Text,,60,ok
+Leads Pipeline,61,Secondary Preferred Name / Phonetic,Text,,61,ok
+Leads Pipeline,62,Secondary Email,Email,,62,ok
+Leads Pipeline,63,Secondary Email Opt-In,Status,,63,ok
+Leads Pipeline,64,Secondary Email 2,Email,,64,ok
+Leads Pipeline,65,Secondary Mobile Phone,Phone,,65,ok
+Leads Pipeline,66,Secondary Home Phone,Phone,,66,ok
+Leads Pipeline,67,Secondary Work Phone,Phone,,67,ok
+Leads Pipeline,68,Secondary Work Phone Ext,Text,,68,ok
+Leads Pipeline,69,Secondary Employer,Text,,69,ok
+Leads Pipeline,70,Secondary Occupation,Text,,70,ok
+Leads Pipeline,71,Secondary Address Same as Primary,Checkbox,,71,ok
+Leads Pipeline,72,Secondary Address,Text,,72,ok
+Leads Pipeline,73,Secondary City,Text,,73,ok
+Leads Pipeline,74,Secondary State,Status,,74,ok
+Leads Pipeline,75,Secondary Zipcode,Text,,75,ok
+Leads Pipeline,76,Secondary Country,Dropdown,,76,ok
+Leads Pipeline,77,Secondary Birthday,Date,,77,ok
+Leads Pipeline,78,Secondary Contact Deceased,Checkbox,,78,ok
+Leads Pipeline,79,Au Pair / Nanny Name,Text,,79,ok
+Leads Pipeline,80,Au Pair / Nanny Email,Email,,80,ok
+Leads Pipeline,81,Au Pair / Nanny Mobile Phone,Phone,,81,ok
+Leads Pipeline,82,Other Family Members / Additional Caregivers,Long Text,,82,ok
+Leads Pipeline,83,Emergency Contact Name,Text,,83,ok
+Leads Pipeline,84,Emergency Contact Relationship,Text,,84,ok
+Leads Pipeline,85,Emergency Contact Phone,Phone,,85,ok
+Leads Pipeline,86,Emergency Contact Email,Email,,86,ok
+Leads Pipeline,87,Emergency Contact Address,Text,,87,ok
+Leads Pipeline,88,Doctor,Text,,88,ok
+Leads Pipeline,89,Doctor's Phone,Phone,,89,ok
+Leads Pipeline,90,Medical Care Authorized,Checkbox,,90,ok
+Leads Pipeline,91,Emergency Costs Accepted,Checkbox,,91,ok
+Leads Pipeline,92,Emergency Release Signed Date,Date,,92,ok
+Leads Pipeline,93,Emergency Release Signed By,Text,,93,ok
+Leads Pipeline,94,Weblead Student(s),Text,,94,ok
+Leads Pipeline,95,Weblead Grade Level(s),Text,,95,ok
+Leads Pipeline,96,Weblead School(s),Text,,96,ok
+Leads Pipeline,97,Best Time to Call,Status,,97,ok
+Leads Pipeline,98,Weblead Student Notes,Long Text,,98,ok
+Leads Pipeline,99,All Decision Makers Present?,Status,,99,ok
+Leads Pipeline,100,Meeting Attendees,Dropdown,,100,ok
+Leads Pipeline,101,Missing Decision Makers,Dropdown,,101,ok
+Leads Pipeline,102,Reason Decision Maker(s) Missing,Dropdown,,102,ok
+Leads Pipeline,103,Checked Student's Grades?,Status,,103,ok
+Leads Pipeline,104,Student Present?,Status,,104,ok
+Leads Pipeline,105,Reason Student Missing,Dropdown,,105,ok
+Leads Pipeline,106,Meeting Lead,People,,106,ok
+Leads Pipeline,107,Meeting Lead (Legacy),Text,yes,107,ok
+Leads Pipeline,108,Other Staff Attending,People,,108,ok
+Leads Pipeline,109,Meeting Notes,Long Text,,109,ok
+Leads Pipeline,110,Planned Packages,Dropdown,,110,ok
+Leads Pipeline,111,Highest Package Value,Numbers,,111,ok
+Leads Pipeline,112,Highest Planned Hours,Numbers,,112,ok
+Leads Pipeline,113,Packages Recommended,Dropdown,,113,ok
+Leads Pipeline,114,Highest Value Recommended,Numbers,,114,ok
+Leads Pipeline,115,Highest Hours Recommended,Numbers,,115,ok
+Leads Pipeline,116,Lowest Hours Recommended,Numbers,,116,ok
+Leads Pipeline,117,Recommendation Change Reason,Text,,117,ok
+Leads Pipeline,118,Recommended Frequency,Status,,118,ok
+Leads Pipeline,119,Package Purchased,Dropdown,,119,ok
+Leads Pipeline,120,Purchased Package Value,Numbers,,120,ok
+Leads Pipeline,121,Hours Purchased,Numbers,,121,ok
+Leads Pipeline,122,Finalized Frequency,Status,,122,ok
+Leads Pipeline,123,YTS Lender Denial?,Status,,123,ok
+Leads Pipeline,124,Incentive Offered?,Status,,124,ok
+Leads Pipeline,125,Incentive Type,Status,,125,ok
+Leads Pipeline,126,Incentive Closed Sale?,Status,,126,ok
+Leads Pipeline,127,Incentive Notes,Long Text,,127,ok
+Leads Pipeline,128,Reason Did Not Proceed,Dropdown,,128,ok
+Leads Pipeline,129,Sales Notes,Long Text,,129,ok
+Leads Pipeline,130,Assessment Evaluation Price Quoted,Text,,130,ok
+Leads Pipeline,131,Tuition Price Quoted,Text,,131,ok
+Leads Pipeline,132,Recommended Next Steps,Long Text,,132,ok
+Leads Pipeline,133,Google Drive,Link,,133,ok
+Leads Pipeline,134,Pipeline Tags,Dropdown,yes,134,ok
+Leads Pipeline,136,Legacy Note (Family),Long Text,yes,135,ok
+Leads Pipeline,137,Guardian Info & Emergency Release Form (link) (Legacy),Link,yes,136,ok
+Leads Pipeline,138,Family Info Form (Prefill) (Legacy),Link,yes,137,ok
+Leads Pipeline,139,Legacy Contact ID,Text,yes,138,ok
+Leads Pipeline,140,Legacy Unique ID,Text,yes,139,ok
+Leads Pipeline,141,Legacy Pipeline ID(s),Text,yes,140,ok
+Leads Pipeline,142,Legacy Lead #,Text,yes,141,ok
+Leads Pipeline,143,Legacy Prospect #,Text,yes,142,ok
+Leads Pipeline,144,Subitems (Students),Subitems,,143,ok
+Leads Pipeline,145,Family Database,Connect Boards,,144,ok
+Leads Pipeline — Subitems,1,Subitem Name (Student),Item name,,1,ok
+Leads Pipeline — Subitems,2,Student Stage,Status,,2,ok
+Leads Pipeline — Subitems,3,Grade Level,Status,,3,ok
+Leads Pipeline — Subitems,4,School,Dropdown,,4,ok
+Leads Pipeline — Subitems,5,Student Database,Connect Boards,,20,ok
+Leads Pipeline — Subitems,6,New Forms Needed,Status,,5,ok
+Leads Pipeline — Subitems,7,Student Concerns / Needs,Long Text,,6,ok
+Leads Pipeline — Subitems,8,Subjects Needed,Text,,7,ok
+Leads Pipeline — Subitems,9,Potential Recommendations,Text,,8,ok
+Leads Pipeline — Subitems,10,Desired Start,Dropdown,,9,ok
+Leads Pipeline — Subitems,11,Preferred Location,Status,,10,ok
+Leads Pipeline — Subitems,12,Evaluation 1 Type,Status,,11,ok
+Leads Pipeline — Subitems,13,Evaluation 1 Date,Date,,12,ok
+Leads Pipeline — Subitems,14,Evaluation 1 Duration,Status,,13,ok
+Leads Pipeline — Subitems,15,Evaluation 2 Type,Status,,14,ok
+Leads Pipeline — Subitems,16,Evaluation 2 Date,Date,,15,ok
+Leads Pipeline — Subitems,17,Evaluation 2 Duration,Status,,16,ok
+Leads Pipeline — Subitems,18,Student Status,Mirror,,17,ok
+Leads Pipeline — Subitems,19,Enrolled Date,Mirror,,18,ok
+Leads Pipeline — Subitems,20,Legacy Note (Student),Long Text,yes,19,ok
+Student Database,1,Item Name (Student),Item name,,1,ok
+Student Database,2,First Name,Text,,2,ok
+Student Database,3,Last Name,Text,,3,ok
+Student Database,4,Student ID,Text,,4,ok
+Student Database,5,Account ID,Mirror,,5,ok
+Student Database,6,Status,Status,,6,ok
+Student Database,7,Nickname Preferred Name / Phonetic,Text,,7,ok
+Student Database,8,Grade Level,Status,,8,ok
+Student Database,9,Graduation Year,Date,,9,ok
+Student Database,10,Birthday,Date,,10,ok
+Student Database,11,Age,Formula,,11,ok
+Student Database,12,Pronouns,Text,,12,ok
+Student Database,13,Gender,Status,,13,ok
+Student Database,14,Student Email,Email,,14,ok
+Student Database,15,Student Email Opt-In,Status,,15,ok
+Student Database,16,Student Phone,Phone,,16,ok
+Student Database,17,Student SMS Opt-In,Status,,17,ok
+Student Database,18,Success Coach,Mirror,,18,ok
+Student Database,19,Watchlist,Status,,19,ok
+Student Database,20,Director,Mirror,,20,ok
+Student Database,21,Family Status,Mirror,,21,ok
+Student Database,22,School,Dropdown,,22,ok
+Student Database,23,School - Other,Text,,23,ok
+Student Database,24,School District,Dropdown,,24,ok
+Student Database,25,Teacher Name,Text,,25,ok
+Student Database,26,Principal Name,Text,,26,ok
+Student Database,27,School Phone,Phone,,27,ok
+Student Database,28,Special Placement,Status,,28,ok
+Student Database,29,Special Placement Details,Text,,29,ok
+Student Database,30,IEP / 504,Status,,30,ok
+Student Database,31,IEP / 504 Accommodations,Long Text,,31,ok
+Student Database,32,Extra Time Details,Text,,32,ok
+Student Database,33,Academic Goal Level,Status,,33,ok
+Student Database,34,Needs Improvement,Dropdown,,34,ok
+Student Database,35,Self-Motivation,Status,,35,ok
+Student Database,36,Family Goals for Student,Long Text,,36,ok
+Student Database,37,Attitude Towards School,Status,,37,ok
+Student Database,38,School Concerns,Dropdown,,38,ok
+Student Database,39,Organizational Session Interest,Status,,39,ok
+Student Database,40,Learner Type,Dropdown,,40,ok
+Student Database,41,Estimated Hours to Goal,Text,,41,ok
+Student Database,42,Goal Level / Target Score,Text,,42,ok
+Student Database,43,Current Program,Text,,43,ok
+Student Database,44,Pre-Enrollment Evaluation 1 Type,Mirror,,44,ok
+Student Database,45,Pre-Enrollment Evaluation 1 Date,Mirror,,45,ok
+Student Database,46,Pre-Enrollment Evaluation 1 Duration,Mirror,,46,ok
+Student Database,47,Pre-Enrollment Evaluation 2 Type,Mirror,,47,ok
+Student Database,48,Pre-Enrollment Evaluation 2 Date,Mirror,,48,ok
+Student Database,49,Pre-Enrollment Evaluation 2 Duration,Mirror,,49,ok
+Student Database,50,Post-Enrollment Evaluations,Long Text,,50,ok
+Student Database,51,Preferred Location,Mirror,,51,ok
+Student Database,52,Vision / Speech / Hearing Issue,Text,,52,ok
+Student Database,53,Glasses in Tutoring,Text,,53,ok
+Student Database,54,Allergies,Text,,54,ok
+Student Database,55,Early Childhood Health Issues,Text,,55,ok
+Student Database,56,Current Health Issues,Text,,56,ok
+Student Database,57,Medication,Text,,57,ok
+Student Database,58,Had Psych / Neuro Evaluation,Status,,58,ok
+Student Database,59,Evaluation When,Text,,59,ok
+Student Database,60,Evaluation By,Text,,60,ok
+Student Database,61,Evaluation Reason,Text,,61,ok
+Student Database,62,Learning Differences,Dropdown,,62,ok
+Student Database,63,Learning Differences - Other,Text,,63,ok
+Student Database,64,Anxiety,Status,,64,ok
+Student Database,65,Depression,Status,,65,ok
+Student Database,66,Photo Permission,Status,,66,ok
+Student Database,67,Enrolled Date,Date,,67,ok
+Student Database,68,Most Recent Last Day,Date,,68,ok
+Student Database,69,Most Recent Reason Left,Dropdown,,69,ok
+Student Database,70,Number of Enrollments,Formula,,70,ok
+Student Database,71,Total Days Enrolled,Formula,,71,ok
+Student Database,72,Start Date 1,Date,,72,ok
+Student Database,73,End Date 1,Date,,73,ok
+Student Database,74,Reason Left 1,Dropdown,,74,ok
+Student Database,75,Reason Left Notes,Text,,75,ok
+Student Database,76,Start Date 2,Date,,76,ok
+Student Database,77,Start Date 3,Date,,77,ok
+Student Database,78,Start Date 4,Date,,78,ok
+Student Database,79,Start Date 5,Date,,79,ok
+Student Database,80,Start Date 6,Date,,80,ok
+Student Database,81,Start Date 7,Date,,81,ok
+Student Database,82,End Date 2,Date,,82,ok
+Student Database,83,End Date 3,Date,,83,ok
+Student Database,84,End Date 4,Date,,84,ok
+Student Database,85,End Date 5,Date,,85,ok
+Student Database,86,End Date 6,Date,,86,ok
+Student Database,87,End Date 7,Date,,87,ok
+Student Database,88,Reason Left 2,Dropdown,,88,ok
+Student Database,89,Reason Left 3,Dropdown,,89,ok
+Student Database,90,Reason Left 4,Dropdown,,90,ok
+Student Database,91,Reason Left 5,Dropdown,,91,ok
+Student Database,92,Reason Left 6,Dropdown,,92,ok
+Student Database,93,Reason Left 7,Dropdown,,93,ok
+Student Database,94,Upcoming SAT Date,Date,,94,ok
+Student Database,95,Upcoming ACT Date,Date,,95,ok
+Student Database,96,Upcoming PSAT Date,Date,,96,ok
+Student Database,97,Test Scores,Connect Boards,,108,ok
+Student Database,98,Latest SAT Score,Mirror,,109,ok
+Student Database,99,Latest SAT Date,Mirror,,110,ok
+Student Database,100,Best SAT Score,Mirror,,111,ok
+Student Database,101,Best SAT Date,Mirror,,112,ok
+Student Database,102,Latest ACT Score,Mirror,,113,ok
+Student Database,103,Latest ACT Date,Mirror,,114,ok
+Student Database,104,Best ACT Score,Mirror,,115,ok
+Student Database,105,Best ACT Date,Mirror,,116,ok
+Student Database,106,Latest PSAT Score,Mirror,,117,ok
+Student Database,107,Latest PSAT Date,Mirror,,118,ok
+Student Database,108,Best PSAT Score,Mirror,,119,ok
+Student Database,109,Best PSAT Date,Mirror,,120,ok
+Student Database,110,College Planning,Connect Boards,,121,ok
+Student Database,111,College Offer Accepted,Mirror,,122,ok
+Student Database,112,Major or Field of Study,Mirror,,123,ok
+Student Database,113,Year Starting College,Mirror,,124,ok
+Student Database,114,Guardian Name(s),Mirror,,125,ok
+Student Database,115,Primary Mobile Phone,Mirror,,126,ok
+Student Database,116,Primary Email,Mirror,,127,ok
+Student Database,117,Secondary Contact Deceased,Mirror,,128,ok
+Student Database,118,Emergency Contact Name,Mirror,,129,ok
+Student Database,119,Emergency Contact Phone,Mirror,,130,ok
+Student Database,120,Doctor,Mirror,,131,ok
+Student Database,121,Doctor's Phone,Mirror,,132,ok
+Student Database,122,Leads Pipeline,Connect Boards,,97,ok
+Student Database,123,Family Database,Connect Boards,,98,ok
+Student Database,124,Leads Student Row,Connect Boards,,99,ok
+Student Database,125,Notes,Text,,100,ok
+Student Database,127,Legacy Note (Student),Long Text,yes,101,ok
+Student Database,128,Student Info Form (link) (Legacy),Link,yes,102,ok
+Student Database,129,Enrollment Consents Form (link) (Legacy),Link,yes,103,ok
+Student Database,130,Legacy Student Record ID,Text,yes,104,ok
+Student Database,131,Legacy Unique ID,Text,yes,105,ok
+Student Database,132,Legacy Student #,Text,yes,106,ok
+Student Database,133,Student Tags,Dropdown,yes,107,ok
+Family Database,1,Item Name (Family / Account),Item name,,1,ok
+Family Database,2,Account ID,Text,,3,ok
+Family Database,3,Family Status,Status,,4,ok
+Family Database,4,Family Category,Status,,5,ok
+Family Database,5,Contact Tags,Dropdown,,6,ok
+Family Database,6,Director,People,,7,ok
+Family Database,7,Success Coach,People,,8,ok
+Family Database,8,Enrolled Date (Family),Mirror,,9,ok
+Family Database,9,Acknowledgements Status,Status,,10,ok
+Family Database,10,Acknowledgements Signed Date,Date,,11,ok
+Family Database,11,Acknowledgements PDF,Files,,12,ok
+Family Database,12,Google Drive,Mirror,,13,ok
+Family Database,13,Google Review OK?,Status,,14,ok
+Family Database,14,Review Given Date,Date,,15,ok
+Family Database,15,Primary Role,Mirror,,16,ok
+Family Database,16,Primary First Name,Mirror,,17,ok
+Family Database,17,Primary Last Name,Mirror,,18,ok
+Family Database,18,Primary Email,Mirror,,19,ok
+Family Database,19,Primary Email 2,Mirror,,20,ok
+Family Database,20,Primary Mobile Phone,Mirror,,21,ok
+Family Database,21,Primary Home Phone,Mirror,,22,ok
+Family Database,22,Primary Address,Mirror,,23,ok
+Family Database,23,Primary City,Mirror,,24,ok
+Family Database,24,Primary State,Mirror,,25,ok
+Family Database,25,Primary Zipcode,Mirror,,26,ok
+Family Database,26,Secondary Role,Mirror,,27,ok
+Family Database,27,Secondary First Name,Mirror,,28,ok
+Family Database,28,Secondary Last Name,Mirror,,29,ok
+Family Database,29,Secondary Email,Mirror,,30,ok
+Family Database,30,Secondary Mobile Phone,Mirror,,31,ok
+Family Database,31,Secondary Contact Deceased,Mirror,,32,ok
+Family Database,32,Au Pair / Nanny Name,Mirror,,33,ok
+Family Database,33,Au Pair / Nanny Email,Mirror,,34,ok
+Family Database,34,Au Pair / Nanny Mobile Phone,Mirror,,35,ok
+Family Database,35,Other Family Members / Additional Caregivers,Mirror,,36,ok
+Family Database,36,Emergency Contact Name,Mirror,,37,ok
+Family Database,37,Emergency Contact Relationship,Mirror,,38,ok
+Family Database,38,Emergency Contact Phone,Mirror,,39,ok
+Family Database,39,Emergency Contact Email,Mirror,,40,ok
+Family Database,40,Emergency Contact Address,Mirror,,41,ok
+Family Database,41,Doctor,Mirror,,42,ok
+Family Database,42,Doctor's Phone,Mirror,,43,ok
+Family Database,43,Medical Care Authorized,Mirror,,44,ok
+Family Database,44,Emergency Costs Accepted,Mirror,,45,ok
+Family Database,45,Emergency Release Signed Date,Mirror,,46,ok
+Family Database,46,Emergency Release Signed By,Mirror,,47,ok
+Family Database,47,Student Name(s),Mirror,,48,ok
+Family Database,48,Grade(s),Mirror,,49,ok
+Family Database,49,Student Status(es),Mirror,,50,ok
+Family Database,50,Leads Pipeline,Connect Boards,,51,ok
+Family Database,51,Students Database,Connect Boards,,52,ok
+Family Database,52,Enrolled Students,Mirror,,53,ok
+Family Database,53,Legacy Contact ID,Mirror,yes,54,ok
+Family Database,,Subitems,subtasks,,2,EXTRA (not in guide)
+Test Scores,1,Item Name (Student),Item name,,1,ok
+Test Scores,2,Student,Connect Boards,,2,ok
+Test Scores,3,Student Status,Mirror,,3,ok
+Test Scores,4,Student ID,Mirror,,4,ok
+Test Scores,5,Grade Level,Mirror,,5,ok
+Test Scores,6,Graduation Year,Mirror,,6,ok
+Test Scores,7,Upcoming SAT Date,Mirror,,7,ok
+Test Scores,8,Upcoming ACT Date,Mirror,,8,ok
+Test Scores,9,Upcoming PSAT Date,Mirror,,9,ok
+Test Scores,10,Latest SAT Score,Numbers,,10,ok
+Test Scores,11,Latest SAT Date,Date,,11,ok
+Test Scores,12,Best SAT Score,Numbers,,12,ok
+Test Scores,13,Best SAT Date,Date,,13,ok
+Test Scores,14,Latest ACT Score,Numbers,,14,ok
+Test Scores,15,Latest ACT Date,Date,,15,ok
+Test Scores,16,Best ACT Score,Numbers,,16,ok
+Test Scores,17,Best ACT Date,Date,,17,ok
+Test Scores,18,Latest PSAT Score,Numbers,,18,ok
+Test Scores,19,Latest PSAT Date,Date,,19,ok
+Test Scores,20,Best PSAT Score,Numbers,,20,ok
+Test Scores,21,Best PSAT Date,Date,,21,ok
+Test Scores,22,Test Date - Pr.SAT 1,Date,,22,ok
+Test Scores,23,Composite Score - Pr.SAT 1,Numbers,,23,ok
+Test Scores,24,Composite Percentile - Pr.SAT 1,Text,,24,ok
+Test Scores,25,Reading & Writing - Pr.SAT 1,Numbers,,25,ok
+Test Scores,26,Math - Pr.SAT 1,Numbers,,26,ok
+Test Scores,27,Notes - Pr.SAT 1,Text,,27,ok
+Test Scores,28,Test Date - Pr.SAT 2,Date,,28,ok
+Test Scores,29,Composite Score - Pr.SAT 2,Numbers,,29,ok
+Test Scores,30,Composite Percentile - Pr.SAT 2,Text,,30,ok
+Test Scores,31,Reading & Writing - Pr.SAT 2,Numbers,,31,ok
+Test Scores,32,Math - Pr.SAT 2,Numbers,,32,ok
+Test Scores,33,Notes - Pr.SAT 2,Text,,33,ok
+Test Scores,34,Test Date - Pr.SAT 3,Date,,34,ok
+Test Scores,35,Composite Score - Pr.SAT 3,Numbers,,35,ok
+Test Scores,36,Composite Percentile - Pr.SAT 3,Text,,36,ok
+Test Scores,37,Reading & Writing - Pr.SAT 3,Numbers,,37,ok
+Test Scores,38,Math - Pr.SAT 3,Numbers,,38,ok
+Test Scores,39,Notes - Pr.SAT 3,Text,,39,ok
+Test Scores,40,Test Date - Pr.SAT 4,Date,,40,ok
+Test Scores,41,Composite Score - Pr.SAT 4,Numbers,,41,ok
+Test Scores,42,Composite Percentile - Pr.SAT 4,Text,,42,ok
+Test Scores,43,Reading & Writing - Pr.SAT 4,Numbers,,43,ok
+Test Scores,44,Math - Pr.SAT 4,Numbers,,44,ok
+Test Scores,45,Notes - Pr.SAT 4,Text,,45,ok
+Test Scores,46,Test Date - Pr.SAT 5,Date,,46,ok
+Test Scores,47,Composite Score - Pr.SAT 5,Numbers,,47,ok
+Test Scores,48,Composite Percentile - Pr.SAT 5,Text,,48,ok
+Test Scores,49,Reading & Writing - Pr.SAT 5,Numbers,,49,ok
+Test Scores,50,Math - Pr.SAT 5,Numbers,,50,ok
+Test Scores,51,Notes - Pr.SAT 5,Text,,51,ok
+Test Scores,52,Test Date - Pr.SAT 6,Date,,52,ok
+Test Scores,53,Composite Score - Pr.SAT 6,Numbers,,53,ok
+Test Scores,54,Composite Percentile - Pr.SAT 6,Text,,54,ok
+Test Scores,55,Reading & Writing - Pr.SAT 6,Numbers,,55,ok
+Test Scores,56,Math - Pr.SAT 6,Numbers,,56,ok
+Test Scores,57,Notes - Pr.SAT 6,Text,,57,ok
+Test Scores,58,Test Date - Ac.SAT 1,Date,,58,ok
+Test Scores,59,Composite Score - Ac.SAT 1,Numbers,,59,ok
+Test Scores,60,Composite Percentile - Ac.SAT 1,Text,,60,ok
+Test Scores,61,Reading & Writing - Ac.SAT 1,Numbers,,61,ok
+Test Scores,62,Math - Ac.SAT 1,Numbers,,62,ok
+Test Scores,63,Notes - Ac.SAT 1,Text,,63,ok
+Test Scores,64,Test Date - Ac.SAT 2,Date,,64,ok
+Test Scores,65,Composite Score - Ac.SAT 2,Numbers,,65,ok
+Test Scores,66,Composite Percentile - Ac.SAT 2,Text,,66,ok
+Test Scores,67,Reading & Writing - Ac.SAT 2,Numbers,,67,ok
+Test Scores,68,Math - Ac.SAT 2,Numbers,,68,ok
+Test Scores,69,Notes - Ac.SAT 2,Text,,69,ok
+Test Scores,70,Test Date - Ac.SAT 3,Date,,70,ok
+Test Scores,71,Composite Score - Ac.SAT 3,Numbers,,71,ok
+Test Scores,72,Composite Percentile - Ac.SAT 3,Text,,72,ok
+Test Scores,73,Reading & Writing - Ac.SAT 3,Numbers,,73,ok
+Test Scores,74,Math - Ac.SAT 3,Numbers,,74,ok
+Test Scores,75,Notes - Ac.SAT 3,Text,,75,ok
+Test Scores,76,Test Date - Pr.ACT 1,Date,,76,ok
+Test Scores,77,Composite Score - Pr.ACT 1,Numbers,,77,ok
+Test Scores,78,Composite Percentile - Pr.ACT 1,Text,,78,ok
+Test Scores,79,English - Pr.ACT 1,Numbers,,79,ok
+Test Scores,80,Math - Pr.ACT 1,Numbers,,80,ok
+Test Scores,81,Reading - Pr.ACT 1,Numbers,,81,ok
+Test Scores,82,Science - Pr.ACT 1,Numbers,,82,ok
+Test Scores,83,Notes - Pr.ACT 1,Text,,83,ok
+Test Scores,84,Test Date - Pr.ACT 2,Date,,84,ok
+Test Scores,85,Composite Score - Pr.ACT 2,Numbers,,85,ok
+Test Scores,86,Composite Percentile - Pr.ACT 2,Text,,86,ok
+Test Scores,87,English - Pr.ACT 2,Numbers,,87,ok
+Test Scores,88,Math - Pr.ACT 2,Numbers,,88,ok
+Test Scores,89,Reading - Pr.ACT 2,Numbers,,89,ok
+Test Scores,90,Science - Pr.ACT 2,Numbers,,90,ok
+Test Scores,91,Notes - Pr.ACT 2,Text,,91,ok
+Test Scores,92,Test Date - Pr.ACT 3,Date,,92,ok
+Test Scores,93,Composite Score - Pr.ACT 3,Numbers,,93,ok
+Test Scores,94,Composite Percentile - Pr.ACT 3,Text,,94,ok
+Test Scores,95,English - Pr.ACT 3,Numbers,,95,ok
+Test Scores,96,Math - Pr.ACT 3,Numbers,,96,ok
+Test Scores,97,Reading - Pr.ACT 3,Numbers,,97,ok
+Test Scores,98,Science - Pr.ACT 3,Numbers,,98,ok
+Test Scores,99,Notes - Pr.ACT 3,Text,,99,ok
+Test Scores,100,Test Date - Pr.ACT 4,Date,,100,ok
+Test Scores,101,Composite Score - Pr.ACT 4,Numbers,,101,ok
+Test Scores,102,Composite Percentile - Pr.ACT 4,Text,,102,ok
+Test Scores,103,English - Pr.ACT 4,Numbers,,103,ok
+Test Scores,104,Math - Pr.ACT 4,Numbers,,104,ok
+Test Scores,105,Reading - Pr.ACT 4,Numbers,,105,ok
+Test Scores,106,Science - Pr.ACT 4,Numbers,,106,ok
+Test Scores,107,Notes - Pr.ACT 4,Text,,107,ok
+Test Scores,108,Test Date - Pr.ACT 5,Date,,108,ok
+Test Scores,109,Composite Score - Pr.ACT 5,Numbers,,109,ok
+Test Scores,110,Composite Percentile - Pr.ACT 5,Text,,110,ok
+Test Scores,111,English - Pr.ACT 5,Numbers,,111,ok
+Test Scores,112,Math - Pr.ACT 5,Numbers,,112,ok
+Test Scores,113,Reading - Pr.ACT 5,Numbers,,113,ok
+Test Scores,114,Science - Pr.ACT 5,Numbers,,114,ok
+Test Scores,115,Notes - Pr.ACT 5,Text,,115,ok
+Test Scores,116,Test Date - Pr.ACT 6,Date,,116,ok
+Test Scores,117,Composite Score - Pr.ACT 6,Numbers,,117,ok
+Test Scores,118,Composite Percentile - Pr.ACT 6,Text,,118,ok
+Test Scores,119,English - Pr.ACT 6,Numbers,,119,ok
+Test Scores,120,Math - Pr.ACT 6,Numbers,,120,ok
+Test Scores,121,Reading - Pr.ACT 6,Numbers,,121,ok
+Test Scores,122,Science - Pr.ACT 6,Numbers,,122,ok
+Test Scores,123,Notes - Pr.ACT 6,Text,,123,ok
+Test Scores,124,Test Date - Ac.ACT 1,Date,,124,ok
+Test Scores,125,Composite Score - Ac.ACT 1,Numbers,,125,ok
+Test Scores,126,Composite Percentile - Ac.ACT 1,Text,,126,ok
+Test Scores,127,English - Ac.ACT 1,Numbers,,127,ok
+Test Scores,128,Math - Ac.ACT 1,Numbers,,128,ok
+Test Scores,129,Reading - Ac.ACT 1,Numbers,,129,ok
+Test Scores,130,Science - Ac.ACT 1,Numbers,,130,ok
+Test Scores,131,Notes - Ac.ACT 1,Text,,131,ok
+Test Scores,132,Test Date - Ac.ACT 2,Date,,132,ok
+Test Scores,133,Composite Score - Ac.ACT 2,Numbers,,133,ok
+Test Scores,134,Composite Percentile - Ac.ACT 2,Text,,134,ok
+Test Scores,135,English - Ac.ACT 2,Numbers,,135,ok
+Test Scores,136,Math - Ac.ACT 2,Numbers,,136,ok
+Test Scores,137,Reading - Ac.ACT 2,Numbers,,137,ok
+Test Scores,138,Science - Ac.ACT 2,Numbers,,138,ok
+Test Scores,139,Notes - Ac.ACT 2,Text,,139,ok
+Test Scores,140,Test Date - Ac.ACT 3,Date,,140,ok
+Test Scores,141,Composite Score - Ac.ACT 3,Numbers,,141,ok
+Test Scores,142,Composite Percentile - Ac.ACT 3,Text,,142,ok
+Test Scores,143,English - Ac.ACT 3,Numbers,,143,ok
+Test Scores,144,Math - Ac.ACT 3,Numbers,,144,ok
+Test Scores,145,Reading - Ac.ACT 3,Numbers,,145,ok
+Test Scores,146,Science - Ac.ACT 3,Numbers,,146,ok
+Test Scores,147,Notes - Ac.ACT 3,Text,,147,ok
+Test Scores,148,Test Date - Pr.PSAT 1,Date,,148,ok
+Test Scores,149,Composite Score - Pr.PSAT 1,Numbers,,149,ok
+Test Scores,150,Composite Percentile - Pr.PSAT 1,Text,,150,ok
+Test Scores,151,Reading & Writing - Pr.PSAT 1,Numbers,,151,ok
+Test Scores,152,Math - Pr.PSAT 1,Numbers,,152,ok
+Test Scores,153,Notes - Pr.PSAT 1,Text,,153,ok
+Test Scores,154,Test Date - Pr.PSAT 2,Date,,154,ok
+Test Scores,155,Composite Score - Pr.PSAT 2,Numbers,,155,ok
+Test Scores,156,Composite Percentile - Pr.PSAT 2,Text,,156,ok
+Test Scores,157,Reading & Writing - Pr.PSAT 2,Numbers,,157,ok
+Test Scores,158,Math - Pr.PSAT 2,Numbers,,158,ok
+Test Scores,159,Notes - Pr.PSAT 2,Text,,159,ok
+Test Scores,160,Test Date - Pr.PSAT 3,Date,,160,ok
+Test Scores,161,Composite Score - Pr.PSAT 3,Numbers,,161,ok
+Test Scores,162,Composite Percentile - Pr.PSAT 3,Text,,162,ok
+Test Scores,163,Reading & Writing - Pr.PSAT 3,Numbers,,163,ok
+Test Scores,164,Math - Pr.PSAT 3,Numbers,,164,ok
+Test Scores,165,Notes - Pr.PSAT 3,Text,,165,ok
+Test Scores,166,Test Date - Ac.PSAT 1,Date,,166,ok
+Test Scores,167,Composite Score - Ac.PSAT 1,Numbers,,167,ok
+Test Scores,168,Composite Percentile - Ac.PSAT 1,Text,,168,ok
+Test Scores,169,Reading & Writing - Ac.PSAT 1,Numbers,,169,ok
+Test Scores,170,Math - Ac.PSAT 1,Numbers,,170,ok
+Test Scores,171,Notes - Ac.PSAT 1,Text,,171,ok
+Test Scores,172,Test Date - Ac.PSAT 2,Date,,172,ok
+Test Scores,173,Composite Score - Ac.PSAT 2,Numbers,,173,ok
+Test Scores,174,Composite Percentile - Ac.PSAT 2,Text,,174,ok
+Test Scores,175,Reading & Writing - Ac.PSAT 2,Numbers,,175,ok
+Test Scores,176,Math - Ac.PSAT 2,Numbers,,176,ok
+Test Scores,177,Notes - Ac.PSAT 2,Text,,177,ok
+College Planning,1,Item Name (Student),Item name,,1,ok
+College Planning,2,Student,Connect Boards,,2,ok
+College Planning,3,Student Status,Mirror,,3,ok
+College Planning,4,Year Starting College,Date,,4,ok
+College Planning,5,College Offer Accepted,Text,,5,ok
+College Planning,6,Major or Field of Study,Text,,6,ok
+College Planning,7,Enrolled in TC College Planning,Status,,7,ok
+College Planning,8,Imported College Bound Notes,Long Text,,8,ok
+College Planning,9,College Application 1,Text,,9,ok
+College Planning,10,Admission Type 1,Dropdown,,10,ok
+College Planning,11,Application Notes 1,Text,,11,ok
+College Planning,12,College Application 2,Text,,12,ok
+College Planning,13,Admission Type 2,Dropdown,,13,ok
+College Planning,14,Application Notes 2,Text,,14,ok
+College Planning,15,College Application 3,Text,,15,ok
+College Planning,16,Admission Type 3,Dropdown,,16,ok
+College Planning,17,Application Notes 3,Text,,17,ok
+College Planning,18,College Application 4,Text,,18,ok
+College Planning,19,Admission Type 4,Dropdown,,19,ok
+College Planning,20,Application Notes 4,Text,,20,ok
+College Planning,21,College Application 5,Text,,21,ok
+College Planning,22,Admission Type 5,Dropdown,,22,ok
+College Planning,23,Application Notes 5,Text,,23,ok
+College Planning,24,College Application 6,Text,,24,ok
+College Planning,25,Admission Type 6,Dropdown,,25,ok
+College Planning,26,Application Notes 6,Text,,26,ok
+College Planning,27,College Application 7,Text,,27,ok
+College Planning,28,Admission Type 7,Dropdown,,28,ok
+College Planning,29,Application Notes 7,Text,,29,ok
+College Planning,30,College Application 8,Text,,30,ok
+College Planning,31,Admission Type 8,Dropdown,,31,ok
+College Planning,32,Application Notes 8,Text,,32,ok
+College Planning,33,College Application 9,Text,,33,ok
+College Planning,34,Admission Type 9,Dropdown,,34,ok
+College Planning,35,Application Notes 9,Text,,35,ok
+College Planning,36,College Application 10,Text,,36,ok
+College Planning,37,Admission Type 10,Dropdown,,37,ok
+College Planning,38,Application Notes 10,Text,,38,ok
+College Planning,39,Additional Applications,Long Text,,39,ok
+College Planning,40,College Offer 1,Text,,40,ok
+College Planning,41,College Offer 2,Text,,41,ok
+College Planning,42,College Offer 3,Text,,42,ok
+College Planning,43,College Offer 4,Text,,43,ok
+College Planning,44,College Offer 5,Text,,44,ok
+College Planning,45,Additional College Offers,Long Text,,45,ok
+College Planning,46,Scholarship 1,Text,,46,ok
+College Planning,47,School 1,Text,,47,ok
+College Planning,48,Scholarship Value 1,Numbers,,48,ok
+College Planning,49,Scholarship 2,Text,,49,ok
+College Planning,50,School 2,Text,,50,ok
+College Planning,51,Scholarship Value 2,Numbers,,51,ok
+College Planning,52,Scholarship 3,Text,,52,ok
+College Planning,53,School 3,Text,,53,ok
+College Planning,54,Scholarship Value 3,Numbers,,54,ok
+College Planning,55,Scholarship 4,Text,,55,ok
+College Planning,56,School 4,Text,,56,ok
+College Planning,57,Scholarship Value 4,Numbers,,57,ok
+College Planning,58,Scholarship 5,Text,,58,ok
+College Planning,59,School 5,Text,,59,ok
+College Planning,60,Scholarship Value 5,Numbers,,60,ok
+College Planning,61,Additional Scholarship Offers,Long Text,,61,ok

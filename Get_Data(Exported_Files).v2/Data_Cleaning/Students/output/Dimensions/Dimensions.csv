@@ -1,0 +1,6 @@
+Stage,Before (Rows x Columns),After (Rows x Columns),Dropped Rows,Dropped Columns,Notes
+Stage 1: Filtered Columns,2734 x 545,2734 x 460,0,85,Kept columns listed in students.csv | Required: 470 | Found: 460 | Missing (skipped): 10
+Stage 2: Merged Notes,2734 x 460,2404 x 460,330,0,Note-split rows of the same record merged into one row
+Stage 3: Duplicates by Conditions,2404 x 460,2404 x 460,0,0,Duplicate rows merged by condition passes
+Stage 4: Cleaned Data,2404 x 460,2404 x 460,0,0,117 placeholder(s) flagged (not removed) in 98 cell(s)
+Overall (Raw -> Final),2734 x 545,2404 x 460,330,85,

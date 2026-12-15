@@ -1,0 +1,104 @@
+kind,ontraport_id,account_id,item,stage,c17_row,row19_aged,pipelines,students,student_statuses,student_db,family_db,test_scores,college_planning,features
+family,1522,A-001079,Earl Pinto,Aged Prospect,6,yes,2,2,"Gameplan, Past Student",1,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, multi_student, status:Gameplan, status:Past Student"
+family,1755,A-001177,Sahar Aletharari,Aged Prospect,7,yes,2,3,"Gameplan, Gameplan, Gameplan",0,,0,0,"multi_pipeline, multi_student, status:Gameplan"
+family,5536,A-001908,Kaveeta Vasisht,Aged Prospect,8,yes,1,1,Lead,0,,0,0,status:Lead
+family,1058,A-000436,Sheena Patel,Aged Prospect,9,yes,3,1,Gameplan,0,,0,0,"multi_pipeline, status:Gameplan"
+family,220,A-000646,Claudine Rizk,Aged Prospect,10,yes,1,1,Past Student,1,yes,0,0,status:Past Student
+family,1523,A-001080,Raha Rahebi,Aged Prospect,11,yes,2,2,"Past Student, Lead",1,yes,0,0,"multi_pipeline, multi_student, status:Lead, status:Past Student"
+family,1837,A-001217,Jakia Khan,Aged Prospect,12,yes,2,1,Lead,0,,0,0,"NOTES_NOT_SPLIT, multi_pipeline, status:Lead"
+family,22,A-000878,Mrinal Oberoi,Aged Prospect,13,yes,1,1,Lost,0,,0,0,status:Lost
+family,40,A-000897,Anh Finnerty,Aged Prospect,14,yes,0,1,Past Student,1,yes,0,0,"no_pipeline, status:Past Student"
+family,5284,A-001675,testparent new,Aged Prospect,18,yes,1,0,,0,,0,0,
+family,1830,A-001211,Alison Bennett,Aged Prospect,6,yes,2,2,"Gameplan, Gameplan",0,,0,1,"NOTES_NOT_SPLIT, college_planning, multi_pipeline, multi_student, status:Gameplan"
+family,516,A-000353,Alicia Plerhoples,Aged Prospect,7,yes,1,2,"Past Student, Past Student",2,yes,0,0,"multi_student, status:Past Student"
+family,433,A-000066,Melanie Karageorgos (Donaldson),Dead,5,,2,1,Past Student,1,yes,0,0,"multi_pipeline, status:Past Student"
+family,3850,A-001456,Parent of ritchde buggingapi test 2,Dead,16,,1,2,"Lost, Lost",0,,0,0,"NOTES_NOT_SPLIT, multi_student, status:Lost"
+family,5005,A-000527,Megan Patrick,Dead,5,,2,1,Lost,0,,0,0,"multi_pipeline, status:Lost"
+family,6,A-000863,Chree Hansen,Dead,16,,0,2,"Lost, Lost",0,,0,0,"multi_student, no_pipeline, status:Lost"
+family,8,A-000865,Susan Dimock,Dead,5,,1,1,Lost,0,,0,0,status:Lost
+family,14,A-000868,Kim Rosenthal,Dead,16,,0,1,Lost,0,,0,0,"no_pipeline, status:Lost"
+family,9,A-000870,Kelly Overman,Dead,5,,1,1,Lost,0,,0,0,"NOTES_NOT_SPLIT, status:Lost"
+family,18,A-000875,Marie Gauthiez,Dead,16,,0,1,Lost,0,,0,0,"no_pipeline, status:Lost"
+family,23,A-000879,Bruce Abt,Dead,5,,1,1,Lost,0,,0,0,status:Lost
+family,24,A-000880,Deneyse Kirkpatrick,Dead,16,,0,2,"Lost, Lost",0,,0,0,"multi_student, no_pipeline, status:Lost"
+family,36,A-000893,KD Brar,Dead,5,,1,2,"Lost, Lost",0,,0,0,"multi_student, status:Lost"
+family,31,A-000887,Rebekah Johnson,Dead,16,,0,1,Lost,0,,0,0,"no_pipeline, status:Lost"
+family,405,A-000033,Glenda Flores,Enrolled,3,,3,2,"Gameplan, Current Student",1,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, multi_student, photo_all_three, status:Current Student, status:Gameplan"
+family,5307,A-001698,Kristin Murphy,Enrolled,13,,1,2,"Lead, Lead",0,,0,0,"multi_student, status:Lead"
+family,2,A-000649,Mary Sue Dahill,Enrolled,15,,0,1,Graduate,1,yes,0,0,"no_pipeline, status:Graduate"
+family,5629,A-001996,Jacob Krawitz,Enrolled,3,,3,2,"Past Student, Past Student",2,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, multi_student, photo_all_three, status:Past Student"
+family,20,A-000784,Suzanne May,Enrolled,15,,0,2,"Current Student, Current Student",2,yes,0,0,"multi_student, no_pipeline, status:Current Student"
+family,5663,A-002025,Amy Rowe,Enrolled,3,,3,2,"Gameplan, Past Student",1,yes,0,0,"multi_pipeline, multi_student, status:Gameplan, status:Past Student"
+family,29,A-000885,Francesca OReilly,Enrolled,15,,0,1,Past Student,1,yes,0,0,"NOTES_NOT_SPLIT, no_pipeline, status:Past Student"
+family,777,A-000518,Massie Soltani,Enrolled,3,,2,2,"Past Student, Gameplan",1,yes,1,1,"NOTES_NOT_SPLIT, college_planning, multi_pipeline, multi_student, status:Gameplan, status:Past Student, test_scores"
+family,49,A-000750,Rosa Gomez,Enrolled,15,,0,1,Past Student,1,yes,0,0,"no_pipeline, status:Past Student"
+family,785,A-000714,Dan Gao,Enrolled,3,,2,2,"Gameplan, Current Student",1,yes,1,1,"NOTES_NOT_SPLIT, college_planning, multi_pipeline, multi_student, status:Current Student, status:Gameplan, test_scores"
+family,50,A-000140,Smita Amin,Enrolled,15,,0,2,"Past Student, Past Student",2,yes,0,0,"multi_student, no_pipeline, status:Past Student"
+family,1134,A-000688,Anne Dailey,Enrolled,3,,2,1,Current Student,1,yes,0,0,"multi_pipeline, secondary_deceased, status:Current Student"
+family,52,A-000855,Maritsa Bailey,Enrolled,15,,0,1,Past Student,1,yes,0,0,"no_pipeline, status:Past Student"
+family,1353,A-000912,Patricia Burns,Enrolled,3,,2,2,"Gameplan, Past Student",1,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, multi_student, status:Gameplan, status:Past Student"
+family,56,A-000306,Catherine Blakley,Enrolled,15,,0,2,"Past Student, Past Student",2,yes,0,0,"multi_student, no_pipeline, status:Past Student"
+family,1481,A-001050,Amanda Sheckman,Enrolled,3,,2,2,"Lead, Past Student",1,yes,0,0,"multi_pipeline, multi_student, status:Lead, status:Past Student"
+family,58,A-000492,Alisa Blum,Enrolled,15,,0,1,Past Student,1,yes,0,0,"no_pipeline, status:Past Student"
+family,1554,A-001096,Jennifer Yu,Enrolled,3,,2,3,"Past Student, Lead, Past Student",2,yes,0,1,"college_planning, multi_pipeline, multi_student, photo_all_three, status:Lead, status:Past Student"
+family,62,A-000700,Kelly Brickley,Enrolled,15,,0,2,"Graduate, Graduate",2,yes,0,0,"multi_student, no_pipeline, status:Graduate"
+family,1681,A-001112,Emily Foster,Enrolled,3,,2,3,"Past Student, Current Student, Current Student",3,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, multi_student, status:Current Student, status:Past Student"
+family,63,A-000781,Josephine Bujnowski,Enrolled,15,,0,1,Past Student,1,yes,0,0,"no_pipeline, status:Past Student"
+family,1708,A-001135,Nadia Veronika,Enrolled,3,,2,3,"Past Student, Past Student, Past Student",3,yes,0,0,"multi_pipeline, multi_student, status:Past Student"
+family,6054,A-002388,Gwendolyn Nixon,Evaluation Completed – Results Meeting Not Yet Scheduled,9,,1,2,"Gameplan, Lead",0,,0,0,"multi_student, status:Gameplan, status:Lead"
+family,6137,A-002465,Katherine Elrod,Evaluation Scheduled,9,,1,1,Gameplan,0,,0,0,status:Gameplan
+family,6156,A-002483,Aditya Kadiyala,Evaluation Scheduled,9,,1,1,Lead,0,,0,0,status:Lead
+family,6165,A-002492,Joe Snyder,Evaluation Scheduled,9,,1,1,Lead,0,,0,0,status:Lead
+family,6166,A-002493,Greg Salvaggio,Evaluation Scheduled,9,,1,1,Lead,0,,0,0,status:Lead
+family,6170,A-002497,Lindsey Ohle,Evaluation Scheduled,9,,1,1,Lead,0,,0,0,status:Lead
+family,1938,A-001294,Jaycee Chang,Event Visitor,2,,1,1,Lost,0,,0,0,status:Lost
+family,1941,A-001296,Linda Oatley,Event Visitor,2,,1,1,Lost,0,,0,0,status:Lost
+family,1942,A-001297,Aubrey Vaughan,Event Visitor,2,,1,1,Lost,0,,0,0,status:Lost
+family,1944,A-001298,Jennifer Fong,Event Visitor,2,,1,1,Lost,0,,0,0,status:Lost
+family,1946,A-001300,Sami Sadiq,Event Visitor,2,,1,1,Lost,0,,0,0,status:Lost
+family,1947,A-000743,Carla Abba,Event Visitor,2,,1,2,"Lost, Lost",0,,0,0,"multi_student, status:Lost"
+family,6138,A-002466,Norma Verona,Inquiry Completed,10,,1,1,Lead,0,,0,0,"photo_all_three, status:Lead"
+family,6139,A-002467,Jinha Park,Inquiry Completed,10,,1,1,Lead,0,,0,0,status:Lead
+family,6140,A-002468,Bonny Qin,Lead,12,,1,0,,0,,0,0,
+family,6141,A-002469,,Lead,18,,0,0,,0,,0,0,no_pipeline
+family,6146,A-002473,Aliza,Lead,12,,1,0,,0,,0,0,
+family,6142,A-002470,,Lead,18,,0,0,,0,,0,0,no_pipeline
+family,6148,A-002475,Ermir Allkurti,Lead,12,,1,2,"Lead, Lead",0,,0,0,"multi_student, status:Lead"
+family,6159,A-002486,,Lead,18,,0,0,,0,,0,0,no_pipeline
+family,6149,A-002476,Julie Kim,Lead,12,,1,0,,0,,0,0,
+family,6162,A-002489,,Lead,18,,0,0,,0,,0,0,no_pipeline
+family,613,A-000246,Evelyn Carhuaricra,Maybe Later,4,,1,2,"Lost, Lost",0,,0,0,"NOTES_NOT_SPLIT, multi_student, status:Lost"
+family,1154,A-000574,Janise Nichols,Maybe Later,4,,1,2,"Lost, Lost",0,,0,0,"multi_student, status:Lost"
+family,1449,A-001027,Gregg Pane,Maybe Later,4,,1,1,Lost,0,,0,0,status:Lost
+family,1754,A-001176,Marisa Fenn,Maybe Later,4,,1,1,Lost,0,,0,0,status:Lost
+family,1836,A-001216,Corina Alvarez,Maybe Later,4,,1,1,Lost,0,,0,0,"NOTES_NOT_SPLIT, status:Lost"
+family,5662,A-002024,Steven Hearne,Results Meeting Completed – Decision Pending,6,,2,2,"Gameplan, Current Student",1,yes,0,1,"college_planning, multi_pipeline, multi_student, photo_all_three, status:Current Student, status:Gameplan"
+family,10,A-000872,Candice Haney,Results Meeting Completed – Decision Pending,6,,1,1,Gameplan,0,,0,0,status:Gameplan
+family,5691,A-002050,Yuri Estrada,Results Meeting Completed – Decision Pending,6,,1,2,"Gameplan, Gameplan",0,,0,0,"multi_student, status:Gameplan"
+family,6145,A-002472,Heesung Lee,Results Meeting Completed – Decision Pending,6,,1,1,Current Student,1,yes,0,0,status:Current Student
+family,6147,A-002474,Lauren Leppert,Results Meeting Completed – Decision Pending,6,,1,1,Current Student,1,yes,0,0,status:Current Student
+family,1758,A-001180,Timothy Morrison,Results Meeting Scheduled,7,,2,1,Current Student,1,yes,0,0,"NOTES_NOT_SPLIT, multi_pipeline, status:Current Student"
+family,5408,A-001798,Monika McKenzie,Results Meeting Scheduled,7,,2,2,"Current Student, Current Student",2,yes,0,0,"C22_long_text, multi_pipeline, multi_student, photo_all_three, status:Current Student"
+family,6153,A-002480,Vanessa Buchko,Results Meeting Scheduled,7,,1,1,Gameplan,0,,0,0,status:Gameplan
+family,6158,A-002485,Karim Fadel,Results Meeting Scheduled,7,,1,1,Current Student,1,yes,0,0,status:Current Student
+family,6167,A-002494,Alycia Kiley,Results Meeting Scheduled,7,,1,2,"Gameplan, Gameplan",0,,0,0,"C22_long_text, multi_student, status:Gameplan"
+family,7,A-000850,Kristopher Campbell,Enrolled,3,,1,2,"Past Student, Past Student",2,yes,0,0,"3rd_contact, multi_student, status:Past Student"
+family,194,A-000905,Lauren Oursler,Enrolled,3,,1,2,"Past Student, Lost",1,yes,0,0,"3rd_contact, multi_student, status:Lost, status:Past Student"
+family,3806,A-001417,Laura Zimmitti,Dead,5,,1,1,Lost,0,,0,0,"C12_unknown_value, status:Lost"
+family,3807,A-001418,Mike Kane,Dead,5,,1,1,Lost,0,,0,0,"C12_unknown_value, status:Lost"
+family,3811,A-001420,Lisa Cross,Dead,5,,1,1,Lost,0,,0,0,"C12_unknown_value, status:Lost"
+family,51,A-000544,Catherine Hood,Enrolled,3,,1,2,"Past Student, Past Student",2,yes,1,1,"college_planning, multi_student, status:Past Student, test_scores"
+family,225,A-000039,Tonya Singer,Enrolled,15,,0,2,"Past Student, Past Student",2,yes,0,0,"multi_student, no_pipeline, secondary_deceased, status:Past Student"
+family,3955,A-001528,Matthew Bassiur,Dead,5,,1,2,"Trial or Assessment, Trial or Assessment",0,,0,0,"multi_student, status:Trial or Assessment"
+family,5258,A-001650,Maryam Totonchian,Aged Prospect,9,yes,1,2,"Trial or Assessment, Lead",0,,0,0,"multi_student, status:Lead, status:Trial or Assessment"
+family,60,A-000497,Reena Borwankar,Enrolled,3,,1,2,"Past Student, Graduate",2,yes,1,1,"college_planning, multi_student, status:Graduate, status:Past Student, test_scores"
+family,122,A-000569,Jennifer Hall Godfrey,Enrolled,15,,0,2,"Past Student, Past Student",2,yes,1,0,"multi_student, no_pipeline, status:Past Student, test_scores"
+family,1781,A-001195,Erwin Deininger,Enrolled,15,,0,2,"Past Student, Past Student",2,yes,1,0,"multi_student, no_pipeline, status:Past Student, test_scores"
+orphan,1567,A-002510,Family unknown – Pipeline 1567,Needs Review,1,,1,0,,0,,0,0,orphan Pipelines
+orphan,1065,A-001626,Family unknown – Pipeline 1065,Needs Review,1,,1,0,,0,,0,0,orphan Pipelines
+orphan,1056,A-001589,Family unknown – Pipeline 1056,Needs Review,1,,1,0,,0,,0,0,orphan Pipelines
+orphan,758,A-000754,Family unknown – Jinlei Lin,Needs Review,1,,0,1,Graduate,1,,0,0,orphan Students
+orphan,759,A-000685,Family unknown – Christian Herald,Needs Review,1,,0,1,Graduate,1,,0,0,orphan Students
+orphan,1499,A-002509,Family unknown – Student 1499,Needs Review,1,,0,1,Lost,0,,0,0,orphan Students
+orphan,1411,A-002507,Family unknown – Alba Alba,Needs Review,1,,0,1,Lost,0,,0,0,orphan Students
+orphan,761,A-000617,Family unknown – Alexander Reed,Needs Review,1,,0,1,Graduate,1,,0,1,orphan Students

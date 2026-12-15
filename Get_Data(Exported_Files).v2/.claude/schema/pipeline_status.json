@@ -1,0 +1,28 @@
+{
+  "name": "Pipeline Status (Ontraport)",
+  "what_it_holds": "An Ontraport pipeline status that rule C17 maps.",
+  "source_of_the_list": "rule C17 rows 3–12 (core/stage_map.py)",
+  "checked_columns": [
+    {
+      "file": "Pipelines",
+      "column": "Pipeline Status",
+      "mode": "strict"
+    },
+    {
+      "file": "Contacts",
+      "column": "Pipeline Status",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "Leads Pipeline · Stage (via C17)"
+  ],
+  "values": [
+    "Pending",
+    "Done",
+    "Closed - Won",
+    "Closed - Lost"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

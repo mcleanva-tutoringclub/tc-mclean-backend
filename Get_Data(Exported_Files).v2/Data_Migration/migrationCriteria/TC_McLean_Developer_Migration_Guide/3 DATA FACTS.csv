@@ -1,0 +1,36 @@
+DATA FACTS — how the Ontraport export looks (read before writing code),,
+FOR UNDERSTANDING ONLY — nothing to do on this tab. What to DO is in tab 4 COMMON RULES and tabs B1–B5. This tab explains what the Ontraport data looks like and what its names mean.,,
+Topic,What you will see,What it means / what to do
+THE FILES,,
+"Contacts (2,434 rows)","One row per family contact = the PRIMARY guardian. Also holds the 2nd guardian (fields ending ""(2)""), a 3rd and 4th contact (""(3)"", ""(4)""), the au pair, the emergency block, marketing source, notes.",Contacts 'Contact ID' = the family key (the contact's Ontraport record ID).
+"Pipelines (1,518 rows)","One row per sales inquiry. A family can have 0, 1 or more pipelines (51 have several).",Merged into the family's Leads item (rule C9).
+"Students (2,377 rows)","One row per child. Also holds: copies of family values, pipeline questions (""PL: …""), test scores, college data, enrollment periods, health/learning answers, consent checkboxes.",Every student → a subitem. Enrolled students also → Student Database.
+Join key,Pipelines and Students have a column 'Primary Contact' like '3863: Monique Reynolds (mail@x.com) - Added 1666792928'.,"The number before the first ':' is the family's Contacts 'Contact ID'. Pipelines and Students have NO 'Contact ID' column of their own — 'Primary Contact' is their only link to the family (rule C7). '0:' (the whole value is '0:   () - Added 0') = no family (22 students, 25 pipelines) → rule C19."
+COLUMN NAMES,,
+"""(2)"", ""(3)"", ""(4)""","e.g. 'First Name (2)', 'Email (3)'",2nd guardian / 3rd contact / 4th contact of the family.
+"""Primary Contact …"", ""Secondary Contact …"", ""Family …""","On Pipelines and Students, e.g. 'Primary Contact Email', 'Family Emergency Contact Name'.",COPIES of the family's Contact values. They only fill blanks (rule C8).
+"""PL: …""","On Students, e.g. 'PL: Price Quoted Tuition'.",A pipeline (sales) question stored on the student.
+"""(OLD)"", ""old"", ""(text)""","e.g. '(OLD) Inquiry Method', 'Assessment 1 old', 'Assessment 1 Duration (text)'",Older version of the same question. Only fills blanks.
+"""(Unix)""",e.g. 'Date Modified (Unix)' = 1666792928,"Same date as seconds since 1970. Not migrated — EXCEPT Contacts 'Date Added (Unix)', which is the only creation date of a contact (rule C4)."
+"""SYS | …""",e.g. 'SYS | Unformatted Prefill Link',System-generated link to an old Ontraport form.
+'Pr.' / 'Ac.' in test columns,"e.g. 'Composite Score - Pr.SAT 1', 'TEST DATE - Ac.ACT 2'","Pr. = Practice test, Ac. = Actual (real) test. The number = attempt number."
+Long quoted column names,"e.g. '""By checking this box, I certify that…""'",Old form checkboxes (consents). Header names start with a quote character and are very long; the apostrophes in them are ’ (curly). Never retype them: copy each header exactly from tab 6.
+VALUES,,
+Dates — 2 formats,"Real Excel dates (e.g. DOB, Enrolled) OR text like '6-10-2025 06:48 PM (EDT)' (M-D-YYYY).",Times are US Eastern. Keep the DATE only (rule C4).
+Numbers: 0 = empty,Ontraport writes 0 in every empty number field (e.g. every 'Composite Score' is 0 unless filled).,Treat 0 as blank in all Numbers columns.
+Yes / No fields,Checkboxes export as 'Yes' / 'No' ('Y' in 'High Priority').,'No' also means 'not answered'. Only 'Yes' counts.
+Multi-choice values,"Comma-separated, no space: 'Auditory,Kinesthetic,Visual'. 'Desired Start Automation - Do Not Touch' uses '; '.","Labels can contain commas inside brackets, e.g. ""Referral (Teacher, Counselor, Parent, Student, etc.)"". Split only on commas OUTSIDE ( ) (rule C11)."
+Phones & zips as numbers,"e.g. SMS Number 17033109575, Zip 22207.",Read as text. Phone format rule C3; zip with 4 digits → add leading 0.
+Strange characters,"'â€™', 'â€“', 'ðŸ˜Š' and '' inside text.",Encoding damage + Excel line-break codes. Fix with rule C2.
+Notes are STACKED,"'All Notes' can hold several notes in one cell, separated by a line of dashes. You add these separator lines yourself when you create the export, so use the SAME separator in all 3 files (for example a line of exactly 23 dashes). 'Note Author', 'Note Created Date', 'Note Type' are stacked the same way, in the same order.",Split them and post one Update per note (rule C16).
+WORDS,,
+Assessment → Evaluation,"Ontraport 'Assessment 1', 'Assessment 1 Type'…",The student's evaluation (a test session before enrolling). Called 'Evaluation' in Monday.
+Gameplan / Game Plan Meeting → Results Meeting,"Student Status 'Gameplan', 'Game Plan Meeting'","Meeting where evaluation results and the plan are shown to the parents. Called ""Results Meeting"" in Monday."
+Closed - Won / Closed - Lost,Pipeline Status values,Won = family enrolled. Lost = family did not enroll.
+Student Status values,Current Student · Past Student · Graduate · Lead · Gameplan · Trial or Assessment · Lost,First three = ever enrolled → Student Database. Others = never enrolled → subitem only.
+Family Status values,Current · Past · Lead · Inquiry · Lost · Event Visitor · Partner,"Partner = 2 solicitors, not families → not migrated (rule C18)."
+MCL / TCM,"'MCL Lead Number', 'TCM Entry Number', 'TCM Import Notes'",Older systems before Ontraport (MCL = Master Client List spreadsheet; TCM = older CRM). Kept as legacy numbers / notes.
+TLC Meeting,'First TLC Meeting',An old meeting type. Goes to the Legacy Note.
+YTS,"'YTS Denial?', package names with 'YTS'",A tuition-financing lender (no longer used).
+SSC / Success Coach,"'Student Success Coach', 'Academic Coach'",Staff who follow a student. All names in the export are former staff → Legacy Note.
+Calendly Booking Details,Text like 'Date/Time : 2/06/2023 12PM\nPhone: …\nStudent Name: …',Booking info from the old scheduling tool. Whole text → Legacy Note; the date is used by rule C6.

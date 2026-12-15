@@ -1,0 +1,5 @@
+pandas>=2.0
+requests>=2.31
+openpyxl>=3.1
+tzdata          # America/New_York time zone on Windows (rule C4)
+ftfy            # optional: better repair of broken characters (rule C2); a built-in fallback is used if missing

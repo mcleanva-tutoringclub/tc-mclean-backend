@@ -1,0 +1,343 @@
+OPTION LISTS — the School and State label lists (too long for the B tabs) and the old school-name map,,,,
+"Create these labels exactly as written, in this order. How each export value becomes a label is in that column's 'What to do' (column 8): School → B1b #4 and B2 #11 (with the old-name map in Part A1b); State → B1 'Primary State' and 'Secondary State'. Every other column's labels are in column 5 of B1–B5.",,,,
+#,List / column,Label (exact),Note,District
+"PART A1 · SCHOOL — B1b 'School' and B2 'School' (Dropdown, one choice). 221 labels = Harrison's updated school list (Priorities sheet, tab 'Updated School List 102826'); the last one is 'Other'. Column 5 = the school's district from the same list (used to fill a blank School District, B2 #13).",,,,
+1,School,Abingdon ES,,APS
+2,School,Annandale Terrace ES,,FCPS
+3,School,Arcola ES,,MCPS
+4,School,Arlington Science Focus ES (ASF),,APS
+5,School,Arlington Tech / Career Center (Arlington Tech Governor's STEM Academy),,APS
+6,School,Arlington Traditional ES,,APS
+7,School,Ashlawn ES,,APS
+8,School,Bailey's ES,,FCPS
+9,School,Barcroft ES,,APS
+10,School,Barrett ES,,APS
+11,School,Basis Independent School,,Private
+12,School,Beauvoir School (National Cathedral ES),,Private
+13,School,Beech Tree ES,,FCPS
+14,School,Belvedere ES,,FCPS
+15,School,Bishop McNamara HS,,Private
+16,School,Bishop O'Connell HS,,Private
+17,School,Bright Horizons,,Private
+18,School,British International School of Washington,,Private
+19,School,Brooksfield School (Brooksfield Montessori),,Private
+20,School,Bull Run ES,,FCPS
+21,School,Bullis School,,Private
+22,School,Camelot ES,,FCPS
+23,School,Campbell ES,,APS
+24,School,Capitol Hill Day School,,Private
+25,School,Cardinal ES,,APS
+26,School,Carlin Springs ES,,APS
+27,School,Cedar Lane School,,FCPS
+28,School,Center City PCS,,Private
+29,School,Chesterbrook ES,,FCPS
+30,School,Chesterbrook Montessori,,Private
+31,School,Chesterbrook UMC Preschool,,Private
+32,School,Churchill Road ES,,FCPS
+33,School,Claremont ES (Claremont Immersion ES),,APS
+34,School,Columbia ES,,FCPS
+35,School,Colvin Run ES,,FCPS
+36,School,Congressional School,,Private
+37,School,Cooper MS,,FCPS
+38,School,Copenhagen International School,,Private
+39,School,Corpus Christi School,,Private
+40,School,Costa Rica International Academy,,Private
+41,School,Crestwood ES,,FCPS
+42,School,Cunningham Park ES,,FCPS
+43,School,DC Scholars Stanton (Stanton ES),,DCPS
+44,School,Discovery ES,,APS
+45,School,Dolley Madison Preschool,,Private
+46,School,Dominion Christian School,,Private
+47,School,Dorothy Hamm MS (Hamm MS),,APS
+48,School,Edmund Burke School,,Private
+49,School,Escuela Key ES (Key Immersion ES),Harrison's list spells it 'Escuala'; the school's name is 'Escuela Key'. Map 'Escuala Key ES (Key Immersion ES)' → this label.,APS
+50,School,Fairfax Villa ES,,FCPS
+51,School,Fairhill ES,,FCPS
+52,School,Falls Church HS,,FCPS
+53,School,Flint Hill ES,,FCPS
+54,School,Flint Hill School (PK-12),,Private
+55,School,Forest Edge ES,,FCPS
+56,School,Forestville ES,,FCPS
+57,School,Franklin MS,,FCPS
+58,School,Franklin Sherman ES,,FCPS
+59,School,Freedom Hill ES,,FCPS
+60,School,French International School,,Private
+61,School,Frost MS,,FCPS
+62,School,Fusion Academy,,Private
+63,School,George C. Marshall HS (Marshall HS),,FCPS
+64,School,George Washington University Online High School (GWUOHS),,Private
+65,School,Georgetown Day School (GDS),,Private
+66,School,Georgetown Visitation Preparatory School (Visitation),,Private
+67,School,Glasgow MS,,FCPS
+68,School,Glebe ES,,APS
+69,School,Glen Forest ES,,FCPS
+70,School,Gonzaga HS (Gonzaga College HS),,Private
+71,School,Graham Road ES,,FCPS
+72,School,Great Falls ES,,FCPS
+73,School,Green Hedges School,,Private
+74,School,Gunston MS,,APS
+75,School,"H-B Woodlawn Secondary Program (HB Woodlawn, H-B, HBW)",,APS
+76,School,Haycock ES,,FCPS
+77,School,Hoffman-Boston ES,,APS
+78,School,Holton-Arms School (Holton-Arms),,Private
+79,School,Holy Trinity School,,Private
+80,School,Homeschooled,,N/A
+81,School,Hovatter ES,,LCPS
+82,School,Hunters Woods ES,,FCPS
+83,School,Hyde-Addison ES,,DCPS
+84,School,Innovation ES,,APS
+85,School,Interlochen Arts Academy,,Private
+86,School,Irving MS,,FCPS
+87,School,James Madison HS (Madison HS),,FCPS
+88,School,Jamestown ES,,APS
+89,School,Jefferson Middle School Academy,,DCPS
+90,School,Justice HS (formerly J.E.B Stuart HS),,FCPS
+91,School,Katherine Thomas School,,Private
+92,School,Keene Mill ES,,FCPS
+93,School,Kenmore MS,,APS
+94,School,Kent Gardens ES,,FCPS
+95,School,Kilmer MS,,FCPS
+96,School,King Abdullah Academy,,Private
+97,School,Lab School,,Private
+98,School,Lake Anne ES,,FCPS
+99,School,Landon School,,Private
+100,School,Langley HS,,FCPS
+101,School,Laurel Ridge ES,,FCPS
+102,School,Learning Paths Academy,,Private
+103,School,Lemon Road ES,,FCPS
+104,School,Little Ambassadors Academy,,Private
+105,School,Little Folks School,,Private
+106,School,Long Branch ES,,APS
+107,School,Longfellow MS,,FCPS
+108,School,Louise Archer ES,,FCPS
+109,School,Luther Jackson MS (Jackson MS),,FCPS
+110,School,Lyles Crouch Traditional Academy,,ACPS
+111,School,Madeira School,,Private
+112,School,Mantua ES,,FCPS
+113,School,Maret School,,Private
+114,School,Marshall Road ES,,FCPS
+115,School,Mary Ellen Henderson MS,,FCCPS
+116,School,McKinley ES (closed in 2021),,APS
+117,School,McKinley MS,,DCPS
+118,School,McLean HS,,FCPS
+119,School,McLean School of Maryland (McLean School),,Private
+120,School,Medina Montessori,,Private
+121,School,Meridian HS (formerly George Mason HS or Mason HS),,FCCPS
+122,School,Montessori Public School of Arlington,,APS
+123,School,Mosaic ES,,FCPS
+124,School,Mount Daniel ES,,FCCPS
+125,School,Mundo Verde,,DCPS
+126,School,National Cathedral School (National Cathedral),,Private
+127,School,National Presbyterian School,,Private
+128,School,North Point HS,,CCPS
+129,School,Nottingham ES,,APS
+130,School,Nysmith School for the Gifted (Nysmith School),,Private
+131,School,Oak Street ES,Thomas Jefferson ES (Falls Church City) was renamed Oak Street ES on 1 July 2021 — see Part A1b.,FCCPS
+132,School,Oak View ES,,FCPS
+133,School,Oakcrest School,,Private
+134,School,Oakridge ES,,APS
+135,School,Oakton ES,,FCPS
+136,School,Oakton HS,,FCPS
+137,School,Oakwood School,,Private
+138,School,Our Lady of Good Counsel Catholic School,,Private
+139,School,Parklawn ES,,FCPS
+140,School,Parkside MS,,PWCS
+141,School,Pine Spring ES,,FCPS
+142,School,Potomac Classical Conservatory,,Private
+143,School,Potomac ES,,MCPS
+144,School,Potomac HS,,PWCS
+145,School,Potomac School,,Private
+146,School,Primrose School,,Private
+147,School,Rivendell School,,Private
+148,School,Saint Agnes Catholic School (St. Agnes School),,Private
+149,School,Saint Ann Catholic School (St. Ann's School),,Private
+150,School,Saint James Catholic School,,Private
+151,School,Saint John the Beloved Academy (Saint John Academy),,Private
+152,School,Saint Luke Catholic School (Saint Luke School),,Private
+153,School,Saratoga ES,,FCPS
+154,School,Sheridan School,,Private
+155,School,Shirley Chisholm ES (formerly John Tyler ES),,DCPS
+156,School,Shrevewood ES,,FCPS
+157,School,Sidwell Friends School,,Private
+158,School,Signal Hill ES,,PWCS
+159,School,Sleepy Hollow ES,,FCPS
+160,School,Spring Hill ES,,FCPS
+161,School,Spring Woods ES,,PWCS
+162,School,St. Albans School,,Private
+163,School,St. John's College High School,,Private
+164,School,St. John's Episcopal School,,Private
+165,School,St. Joseph Catholic School,,Private
+166,School,St. Patrick's Episcopal Day School,,Private
+167,School,St. Stephen's & St. Agnes School,,Private
+168,School,St. Thomas More Cathedral School (STM),Old name 'St. Thomas More Academy' (Harrison's notes: same school) — see Part A1b.,Private
+169,School,Stenwood ES,,FCPS
+170,School,Stoddert ES,,DCPS
+171,School,Stone Ridge School of the Sacred Heart,,Private
+172,School,Swanson MS,,APS
+173,School,Takoma Academy,,Private
+174,School,Takoma Park MS,,MCPS
+175,School,Taylor ES,,APS
+176,School,Temple Rodef Shalom Early Childhood Center,,Private
+177,School,Temple Rodef Shalom Religious School,,Private
+178,School,The Auburn School,,Private
+179,School,"The Country Day School (Country Day School, CDS)",,Private
+180,School,The Field School (Field School),,Private
+181,School,The Heights School,,Private
+182,School,The Howard Gardner School,,Private
+183,School,The Langley School (Langley School),,Private
+184,School,"The Montessori School of McLean (Montessori School of McLean, MSM)",,Private
+185,School,The New School of Northern Virginia (New School of NOVA),,Private
+186,School,The Newton School,,Private
+187,School,The Potter School,,Private
+188,School,The River School,,Private
+189,School,The School Without Walls of Washington D.C. (School Without Walls High School),,DCPS
+190,School,The Sycamore School,,Private
+191,School,The Village School,,Private
+192,School,The Williams School,,Private
+193,School,Thomas Edison HS (Edison HS),,FCPS
+194,School,Thomas Jefferson High School for Science and Technology (TJHSST),,FCPS
+195,School,Thomas Jefferson MS (Jefferson MS),,APS
+196,School,Thomas Pyle MS,,MCPS
+197,School,Thoreau MS,,FCPS
+198,School,Timber Lane ES,,FCPS
+199,School,Tuckahoe ES,,APS
+200,School,Van Ness ES,,DCPS
+201,School,Vienna ES,,FCPS
+202,School,Wakefield Forest ES,,FCPS
+203,School,Wakefield HS,,APS
+204,School,Walker Chapel Preschool Closed in June 2025,,
+205,School,Walter Johnson HS,,MCPS
+206,School,Washington Episcopal School,,Private
+207,School,Washington International School (WIS),,Private
+208,School,Washington Waldorf School,,Private
+209,School,"Washington-Liberty HS (W&L HS, formerly Washington Lee HS)",,APS
+210,School,West Springfield HS,,FCPS
+211,School,Westbriar ES,,FCPS
+212,School,Westgate Child Center,,Private
+213,School,Westgate ES,,FCPS
+214,School,Westlawn ES,,FCPS
+215,School,White Oaks ES,,FCPS
+216,School,Williamsburg MS,,APS
+217,School,Wolftrap ES,,FCPS
+218,School,Woodburn ES,,FCPS
+219,School,Woodson HS,,FCPS
+220,School,Yorktown HS,,APS
+221,School,Other,,
+,,,,
+"PART A1b · OLD SCHOOL NAMES — an Ontraport 'School Name' (or a 'School - Other' text) on the left becomes the label on the right. Ignore case. Source: Harrison's notes in the Priorities sheet tab 'UPDATE THIS SCHOOL LIST_HA 102226', except #41.",,,,
+#,Old name (Ontraport / export),Label (tab 11 Part A1),Note,
+1,Arlington Tech / Career Center,Arlington Tech / Career Center (Arlington Tech Governor's STEM Academy),,
+2,Brooksfield Montessori,Brooksfield School (Brooksfield Montessori),,
+3,Claremont ES,Claremont ES (Claremont Immersion ES),,
+4,Country Day School,"The Country Day School (Country Day School, CDS)",,
+5,DC Scholars Stanton,DC Scholars Stanton (Stanton ES),,
+6,Dorothy Hamm MS,Dorothy Hamm MS (Hamm MS),,
+7,Hamm MS,Dorothy Hamm MS (Hamm MS),,
+8,Field School,The Field School (Field School),,
+9,The Field School,The Field School (Field School),,
+10,George Mason HS (Mason HS),Meridian HS (formerly George Mason HS or Mason HS),,
+11,Georgetown Day School,Georgetown Day School (GDS),,
+12,Gonzaga HS,Gonzaga HS (Gonzaga College HS),,
+13,Gongaza HS,Gonzaga HS (Gonzaga College HS),Spelling on one Ontraport form.,
+14,HB Woodlawn HS,"H-B Woodlawn Secondary Program (HB Woodlawn, H-B, HBW)",,
+15,Holton Arms,Holton-Arms School (Holton-Arms),,
+16,Jefferson MS,Thomas Jefferson MS (Jefferson MS),,
+17,Thomas Jefferson MS,Thomas Jefferson MS (Jefferson MS),,
+18,Justice HS (Jeb Stuart HS),Justice HS (formerly J.E.B Stuart HS),,
+19,Key Immersion ES,Escuela Key ES (Key Immersion ES),,
+20,Langley School,The Langley School (Langley School),,
+21,Luther Jackson MS,Luther Jackson MS (Jackson MS),,
+22,Mantua School,Mantua ES,,
+23,Marshall HS,George C. Marshall HS (Marshall HS),,
+24,McKinley ES,McKinley ES (closed in 2021),,
+25,McLean School of MD,McLean School of Maryland (McLean School),,
+26,Montessori School of McLean,"The Montessori School of McLean (Montessori School of McLean, MSM)",,
+27,National Cathedral,National Cathedral School (National Cathedral),,
+28,New School of NOVA,The New School of Northern Virginia (New School of NOVA),,
+29,Nysmith School for the Gifted,Nysmith School for the Gifted (Nysmith School),,
+30,Saint John Academy,Saint John the Beloved Academy (Saint John Academy),,
+31,Saint Luke School,Saint Luke Catholic School (Saint Luke School),,
+32,School Without Walls High School,The School Without Walls of Washington D.C. (School Without Walls High School),,
+33,St Patrick's Episcopal Day School,St. Patrick's Episcopal Day School,,
+34,St Stephen's & St. Agnes School,St. Stephen's & St. Agnes School,,
+35,St. Agnes School,Saint Agnes Catholic School (St. Agnes School),,
+36,St. Ann's School,Saint Ann Catholic School (St. Ann's School),,
+37,St. James Catholic School,Saint James Catholic School,,
+38,St. John Episcopal School,St. John's Episcopal School,,
+39,St. Thomas More Academy,St. Thomas More Cathedral School (STM),Harrison's notes: 'St. Thomas More Academy (St. Thomas More Cathedral School)'. 7 students.,
+40,St.Albans School,St. Albans School,,
+41,Thomas Jefferson ES,Oak Street ES,"Not from Harrison (his notes say there is no such school). Falls Church City's School Board renamed Thomas Jefferson Elementary to Oak Street Elementary from 1 July 2021, with George Mason HS → Meridian HS. All 8 records were added to Ontraport Apr–Jul 2021; 3 have district FCCPS. Michelle is told (FYI); no confirmation needed.",
+42,Thomas Jefferson High School for Science and Technology,Thomas Jefferson High School for Science and Technology (TJHSST),,
+43,Walker Chapel Preschool,Walker Chapel Preschool Closed in June 2025,,
+44,Washington International School,Washington International School (WIS),,
+45,"Washington-Liberty HS (Washington Lee HS, W&L HS)","Washington-Liberty HS (W&L HS, formerly Washington Lee HS)",,
+46,Takoma Park HS,Takoma Academy,Harrison's notes: 'Takoma Park HS (Takoma Academy)'. No student uses it.,
+47,Escuala Key ES (Key Immersion ES),Escuela Key ES (Key Immersion ES),Harrison's spelling.,
+,,,,
+"PART A2 · STATE — B1 'Primary State' and 'Secondary State' (Dropdown, one choice). 66 labels: Virginia, Maryland, D.C. first, then the other US states, Puerto Rico, Canadian provinces and territories, Other. Any other state found in the export is added at the end. How values map ('Distric' / 'DC' → D.C., 'Va' → Virginia, two-letter codes, …): B1 'Primary State', column 8.",,,,
+1,State,Virginia,"Most families (listed first, as in the earlier list).",
+2,State,Maryland,,
+3,State,D.C.,"Also for 'Distric', 'District of Columbia', 'DC'.",
+4,State,Alabama,,
+5,State,Alaska,,
+6,State,Arizona,,
+7,State,Arkansas,,
+8,State,California,,
+9,State,Colorado,,
+10,State,Connecticut,,
+11,State,Delaware,,
+12,State,Florida,,
+13,State,Georgia,,
+14,State,Hawaii,,
+15,State,Idaho,,
+16,State,Illinois,,
+17,State,Indiana,,
+18,State,Iowa,,
+19,State,Kansas,,
+20,State,Kentucky,,
+21,State,Louisiana,,
+22,State,Maine,,
+23,State,Massachusetts,,
+24,State,Michigan,,
+25,State,Minnesota,,
+26,State,Mississippi,,
+27,State,Missouri,,
+28,State,Montana,,
+29,State,Nebraska,,
+30,State,Nevada,,
+31,State,New Hampshire,,
+32,State,New Jersey,,
+33,State,New Mexico,,
+34,State,New York,,
+35,State,North Carolina,,
+36,State,North Dakota,,
+37,State,Ohio,,
+38,State,Oklahoma,,
+39,State,Oregon,,
+40,State,Pennsylvania,,
+41,State,Rhode Island,,
+42,State,South Carolina,,
+43,State,South Dakota,,
+44,State,Tennessee,,
+45,State,Texas,,
+46,State,Utah,,
+47,State,Vermont,,
+48,State,Washington,,
+49,State,West Virginia,,
+50,State,Wisconsin,,
+51,State,Wyoming,,
+52,State,Puerto Rico,US territory (on the Ontraport family form).,
+53,State,Alberta,Canadian provinces and territories (on the Ontraport family form).,
+54,State,British Columbia,,
+55,State,Manitoba,,
+56,State,New Brunswick,,
+57,State,Newfoundland and Labrador,,
+58,State,Northwest Territories,,
+59,State,Nova Scotia,,
+60,State,Nunavut,,
+61,State,Ontario,,
+62,State,Prince Edward Island,,
+63,State,Quebec,,
+64,State,Saskatchewan,,
+65,State,Yukon,,
+66,State,Other,For 'My State is not listed' (Ontraport family form).,

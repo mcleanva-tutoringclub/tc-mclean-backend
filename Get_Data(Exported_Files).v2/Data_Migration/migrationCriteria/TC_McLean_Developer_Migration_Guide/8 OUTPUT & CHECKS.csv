@@ -1,0 +1,28 @@
+FILES YOU PRODUCE + CHECKS AFTER EVERY LOAD,,,,
+Expected numbers are from the October export. Small differences are fine if the log explains them.,,,,
+#,File / check,Content / expected,TEST,LIVE
+FILES,,,,
+,crosswalk.csv,"file, ontraport_id (Contacts 'Contact ID' / Pipelines 'ID' / Students 'ID'), status (LOADED / EXCLUDED), monday_board, monday_item_id, monday_parent_item_id (subitems), account_id, student_id, loaded_at — one row per Contacts, Pipelines and Students row.",,
+,migration_log.csv,"timestamp, step, file, ontraport_id, monday_item_id, field, value, issue_type, detail. issue_type: EXCLUDED, CONFLICT, UNKNOWN_VALUE, INVALID_FORMAT, NO_FAMILY_MATCH, NO_STUDENT_DB, NOT_A_USER, NOTES_NOT_SPLIT, API_ERROR.",,
+,Historical_Consents.xlsx,"One row per FAMILY: Account ID, family name, Contacts 'Contact ID', student name(s), then the 16 Students columns marked 'CONSENTS FILE' in tab 6 (rows 386–398, 402, 403 and 521), using their exact headers from tab 6 as column titles. Values come from the family's students; if siblings differ, use the student with the latest Students 'Date Enrollment Consents & Acknowledgements Submitted' and log CONFLICT.",,
+,photo_review.xlsx,"Students whose 3 photo boxes were ALL 'Yes' (loaded as ""Don't use photo""): Student ID, name, Account ID, family name, Status. 82 expected.",,
+,needs_review.xlsx,"Every item in the Leads 'Needs Review' group: item, Ontraport ID (Pipelines 'ID' or Students 'ID' of the orphan row), name, reason.",,
+,deceased_check.xlsx,"Families with 'Secondary Contact Deceased' checked: Account ID, family name, secondary guardian name.",,
+CHECKS,,,,
+1,Every export row is in the crosswalk: LOADED + EXCLUDED = rows in the file (per file).,Exactly equal. EXCLUDED = the 2 Partner contacts only.,☐,☐
+2,Leads items,"Contacts rows − 2 Partner + ""Family unknown"" items (2,434 − 2 + orphans in October).",☐,☐
+3,Subitems,"Every Students row (2,377 in October). Each has a parent.",☐,☐
+4,Student Database items,"1,215 in October (Active 90 · Inactive 940 · Graduate 185).",☐,☐
+5,Family Database items,Families with ≥1 Student Database item. Each links to its Leads item and ≥1 student.,☐,☐
+6,Test Scores / College Planning items,13 / 46 in October.,☐,☐
+7,Stage 'Aged Prospect',Every family in an active stage with no activity for 60+ days (≈625 if run on the October data in Nov 2026). No family left in an active stage has a last activity date older than 60 days.,☐,☐
+8,"Links: every Student Database item has Leads Pipeline, Family Database and Leads Student Row filled.",100%.,☐,☐
+9,Mirrors: open 10 Student Database and 10 Family Database items.,Mirror columns show the Leads values.,☐,☐
+10,No new labels were created by the load.,0.,☐,☐
+11,Phones,All '+1…' or logged INVALID_FORMAT.,☐,☐
+12,"Photo Permission = ""Don't use photo"" for all 82 students with three 'Yes' boxes.",82.,☐,☐
+13,Updates posted = Updates prepared. No text shorter than its source.,Equal.,☐,☐
+14,"Account IDs and Student IDs unique, no gaps, in date order.",Yes.,☐,☐
+15,"TEST privacy: no guests, no share links, no integrations, no automations, People columns empty.",Yes.,☐,☐
+16,"Spot check: 20 random records per board, compare every column with the export + rules.",0 unexplained differences.,☐,☐
+17,"Views: on every board, every view listed under 'VIEWS' (bottom of each B tab) exists in that order, the default view is the renamed Main Table, filters and sorts are as written, and each view shows exactly the columns whose column 10 names it.",Yes.,☐,☐

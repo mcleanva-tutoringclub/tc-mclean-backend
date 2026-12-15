@@ -1,0 +1,757 @@
+FIELD MAP — every Ontraport export column and where it goes,,,,,,
+"'Export column' = the exact header in the Excel file. Students rows going to 'Student Database': if the student never enrolled, they go to the subitem's Legacy Note instead (C20).",,,,,,
+File,Export column (exact header),Goes to,Monday board,Monday column,Also used for,See
+Contacts,ABC Family Category,COLUMN,Family Database,Family Category,,B3 Families · #4
+Contacts,Family Status,COLUMN,Family Database,Family Status,Leads Pipeline → Legacy Note; shown (mirrored) on Leads Pipeline and Student Database,B3 Families · #3
+Contacts,Au Pair / Nanny Name,COLUMN,Leads Pipeline,Au Pair / Nanny Name,,B1 Leads · #80
+Contacts,Au Pair / Nanny Email,COLUMN,Leads Pipeline,Au Pair / Nanny Email,,B1 Leads · #81
+Contacts,Au Pair / Nanny SMS,COLUMN,Leads Pipeline,Au Pair / Nanny Mobile Phone,,B1 Leads · #82
+Contacts,Name,COLUMN,Leads Pipeline,Item Name (Guardian Name),Family Database → Item Name (Family / Account),B1 Leads · #1
+Contacts,Guardian Role,COLUMN,Leads Pipeline,Primary Role,,B1 Leads · #35
+Contacts,Gender,COLUMN,Leads Pipeline,Primary Gender,,B1 Leads · #36
+Contacts,Title,COLUMN,Leads Pipeline,Primary Occupation,Leads Pipeline → Legacy Note,B1 Leads · #50
+Contacts,First Name,COLUMN,Leads Pipeline,Primary First Name,,B1 Leads · #37
+Contacts,Last Name,COLUMN,Leads Pipeline,Primary Last Name,,B1 Leads · #38
+Contacts,Preferred Name / Phonetic,COLUMN,Leads Pipeline,Primary Preferred Name / Phonetic,,B1 Leads · #39
+Contacts,Email,COLUMN,Leads Pipeline,Primary Email,,B1 Leads · #40
+Contacts,Bulk Email Status,COLUMN,Leads Pipeline,Primary Email Opt-In,,B1 Leads · #41
+Contacts,Email 2,COLUMN,Leads Pipeline,Primary Email 2,,B1 Leads · #42
+Contacts,SMS Number,COLUMN,Leads Pipeline,Primary Mobile Phone,,B1 Leads · #44
+Contacts,Bulk SMS Status,COLUMN,Leads Pipeline,Primary SMS Opt-In,,B1 Leads · #45
+Contacts,Home Phone,COLUMN,Leads Pipeline,Primary Home Phone,,B1 Leads · #46
+Contacts,Address,COLUMN,Leads Pipeline,Primary Address,,B1 Leads · #51
+Contacts,Address 2,COLUMN,Leads Pipeline,Primary Address,,B1 Leads · #51
+Contacts,City,COLUMN,Leads Pipeline,Primary City,,B1 Leads · #52
+Contacts,State,COLUMN,Leads Pipeline,Primary State,,B1 Leads · #53
+Contacts,Zip Code,COLUMN,Leads Pipeline,Primary Zipcode,,B1 Leads · #54
+Contacts,Country,COLUMN,Leads Pipeline,Primary Country,,B1 Leads · #55
+Contacts,Preferred Communication,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Contacts,Deceased,NOT MIGRATED,,,,7 LEGACY & SKIP
+Contacts,Company,COLUMN,Leads Pipeline,Primary Employer,,B1 Leads · #49
+Contacts,Occupation,COLUMN,Leads Pipeline,Primary Occupation,,B1 Leads · #50
+Contacts,Fax,NOT MIGRATED,,,,7 LEGACY & SKIP
+Contacts,Office Phone,COLUMN,Leads Pipeline,Primary Work Phone,,B1 Leads · #47
+Contacts,Office Phone Ext,COLUMN,Leads Pipeline,Primary Work Phone Ext,,B1 Leads · #48
+Contacts,Birthday,COLUMN,Leads Pipeline,Primary Birthday,,B1 Leads · #56
+Contacts,Guardian Role (2),COLUMN,Leads Pipeline,Secondary Role,,B1 Leads · #58
+Contacts,Gender (2),COLUMN,Leads Pipeline,Secondary Gender,,B1 Leads · #59
+Contacts,Title (2),LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Contacts,First Name (2),COLUMN,Leads Pipeline,Secondary First Name,,B1 Leads · #60
+Contacts,Last Name (2),COLUMN,Leads Pipeline,Secondary Last Name,,B1 Leads · #61
+Contacts,Preferred Name / Phonetic (2),COLUMN,Leads Pipeline,Secondary Preferred Name / Phonetic,,B1 Leads · #62
+Contacts,Email (2),COLUMN,Leads Pipeline,Secondary Email,,B1 Leads · #63
+Contacts,Bulk Email Status (2),COLUMN,Leads Pipeline,Secondary Email Opt-In,,B1 Leads · #64
+Contacts,Email 2 (2),COLUMN,Leads Pipeline,Secondary Email 2,,B1 Leads · #65
+Contacts,SMS Number (2),COLUMN,Leads Pipeline,Secondary Mobile Phone,,B1 Leads · #66
+Contacts,Home Phone (2),COLUMN,Leads Pipeline,Secondary Home Phone,,B1 Leads · #67
+Contacts,Address Same As Primary Contact,COLUMN,Leads Pipeline,Secondary Address Same as Primary,,B1 Leads · #72
+Contacts,Address (2),COLUMN,Leads Pipeline,Secondary Address,,B1 Leads · #73
+Contacts,Address 2 (2),COLUMN,Leads Pipeline,Secondary Address,,B1 Leads · #73
+Contacts,City (2),COLUMN,Leads Pipeline,Secondary City,,B1 Leads · #74
+Contacts,State (2),COLUMN,Leads Pipeline,Secondary State,,B1 Leads · #75
+Contacts,Zip Code (2),COLUMN,Leads Pipeline,Secondary Zipcode,,B1 Leads · #76
+Contacts,Country (2),COLUMN,Leads Pipeline,Secondary Country,,B1 Leads · #77
+Contacts,Preferred Communication (2),LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Contacts,Deceased (2),COLUMN,Leads Pipeline,Secondary Contact Deceased,,B1 Leads · #79
+Contacts,Company (2),COLUMN,Leads Pipeline,Secondary Employer,,B1 Leads · #70
+Contacts,Occupation (2),COLUMN,Leads Pipeline,Secondary Occupation,,B1 Leads · #71
+Contacts,Fax (2),NOT MIGRATED,,,,7 LEGACY & SKIP
+Contacts,Office Phone (2),COLUMN,Leads Pipeline,Secondary Work Phone,,B1 Leads · #68
+Contacts,Office Phone Ext (2),COLUMN,Leads Pipeline,Secondary Work Phone Ext,,B1 Leads · #69
+Contacts,Birthday (2),COLUMN,Leads Pipeline,Secondary Birthday,,B1 Leads · #78
+Contacts,Guardian Role (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Gender (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Title (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,First Name (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Last Name (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Preferred Name / Phonetic (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Email (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Bulk Email Status (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Email 2 (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,SMS Number (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Home Phone (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Address (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Address 2 (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,City (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,State (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Zip Code (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Country (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Preferred Communication (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Deceased (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Company (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Occupation (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Fax (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Office Phone (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Birthday (3),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Guardian Role (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Gender (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Title (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,First Name (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Last Name (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Preferred Name / Phonetic (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Email (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Bulk Email Status (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Email 2 (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,SMS Number (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Home Phone (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Address (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Address 2 (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,City (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,State (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Zip Code (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Country (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Preferred Communication (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Deceased (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Company (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Occupation (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Fax (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Office Phone (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Birthday (4),COLUMN,Leads Pipeline,Other Family Members / Additional Caregivers,,B1 Leads · #83
+Contacts,Emergency Contact Name,COLUMN,Leads Pipeline,Emergency Contact Name,,B1 Leads · #84
+Contacts,Emergency Contact Relationship,COLUMN,Leads Pipeline,Emergency Contact Relationship,,B1 Leads · #85
+Contacts,Emergency Contact Phone,COLUMN,Leads Pipeline,Emergency Contact Phone,,B1 Leads · #86
+Contacts,Emergency Contact Email,COLUMN,Leads Pipeline,Emergency Contact Email,,B1 Leads · #87
+Contacts,Emergency Contact Address,COLUMN,Leads Pipeline,Emergency Contact Address,,B1 Leads · #88
+Contacts,"""In the event of an emergency where guardians cannot be contacted, Tutoring Club is authorized to secure whatever medical care is necessary for the safety and well-being of my student(s).""",COLUMN,Leads Pipeline,Medical Care Authorized,,B1 Leads · #91
+Contacts,Parent agrees to assume all costs incurred for emergency care.,COLUMN,Leads Pipeline,Emergency Costs Accepted,,B1 Leads · #92
+Contacts,Date emergency release signed,COLUMN,Leads Pipeline,Emergency Release Signed Date,,B1 Leads · #93
+Contacts,Full Name of Parent / Guardian Submitting Form,COLUMN,Leads Pipeline,Emergency Release Signed By,,B1 Leads · #94
+Contacts,Doctor,COLUMN,Leads Pipeline,Doctor,,B1 Leads · #89
+Contacts,Doctors Phone,COLUMN,Leads Pipeline,Doctor's Phone,,B1 Leads · #90
+Contacts,MCL Imported Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Image Consent,COLUMN,Student Database,Photo Permission,,B2 Students · #18
+Contacts,Review Solicitation Okay,COLUMN,Family Database,Google Review OK?,,B3 Families · #45
+Contacts,Date of Review,COLUMN,Family Database,Review Given Date,,B3 Families · #46
+Contacts,Sales Stage,COLUMN,Leads Pipeline,Stage,,B1 Leads · #5
+Contacts,Inquiry Method,COLUMN,Leads Pipeline,Inquiry Method,,B1 Leads · #29
+Contacts,How did you first hear about us?,COLUMN,Leads Pipeline,Source - How did you first hear about us?,,B1 Leads · #30
+Contacts,Other - How did you first hear about us?,COLUMN,Leads Pipeline,Source - Other Detail,,B1 Leads · #31
+Contacts,Marketing Source Details,COLUMN,Leads Pipeline,Source Details,,B1 Leads · #32
+Contacts,Referred by (Person / Family Name),COLUMN,Leads Pipeline,Referred By,,B1 Leads · #33
+Contacts,Source Reported on Family Info Form,COLUMN,Leads Pipeline,Source (Family Form),,B1 Leads · #34
+Contacts,TCM Import Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Date Added (Unix),COLUMN,Leads Pipeline,Lead Created Date,,B1 Leads · #16
+Contacts,Contact ID,COLUMN,Leads Pipeline,Legacy Contact ID,Family Database → Legacy Contact ID,B1 Leads · #140
+Contacts,Unique ID,COLUMN,Leads Pipeline,Legacy Unique ID,,B1 Leads · #141
+Contacts,Date Modified,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Contacts,Date Modified (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Contacts,Last Activity,COLUMN,Leads Pipeline,Last Touch Date,,B1 Leads · #25
+Contacts,Last Activity (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Contacts,Current Students Counter,COLUMN,Leads Pipeline,Enrolled Students,,B1 Leads · #4
+Contacts,Your Initials,COLUMN,Leads Pipeline,Form Fill Initials,,B1 Leads · #13
+Contacts,Lead Stage,COLUMN,Leads Pipeline,Lead Temperature,,B1 Leads · #7
+Contacts,Lead Status,COLUMN,Leads Pipeline,Engagement Status,,B1 Leads · #8
+Contacts,Pipeline Stage,COLUMN,Leads Pipeline,Stage,Leads Subitems (students) → Student Stage (rule C23),B1 Leads · #5
+Contacts,Pipeline Status,COLUMN,Leads Pipeline,Stage,Leads Subitems (students) → Student Stage (rule C23),B1 Leads · #5
+Contacts,Form Field: Source Reported on Family Info Form,COLUMN,Leads Pipeline,Source (Family Form),,B1 Leads · #34
+Contacts,SYS | Unformatted Prefill Link,COLUMN,Leads Pipeline,Family Info Form (Prefill) (Legacy),,B1 Leads · #139
+Contacts,Student Full Name,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Contacts,Wedding Anniversary,COLUMN,Leads Pipeline,Wedding Anniversary,,B1 Leads · #57
+Contacts,All Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Note Author,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Note Created Date,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Note Date Modified,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Note Type,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Contacts,Contact Tags,COLUMN,Family Database,Contact Tags,Leads Pipeline → Legacy Note (families that never enrolled),B3 Families · #52
+Pipelines,Owner,COLUMN,Leads Pipeline,Director,Family Database → Director; Leads Pipeline → Director (Legacy),B1 Leads · #9
+Pipelines,Responsible Team Member,COLUMN,Leads Pipeline,Inquiry Owner,Leads Pipeline → Inquiry Owner (Legacy),B1 Leads · #11
+Pipelines,Form Fill Initials,COLUMN,Leads Pipeline,Form Fill Initials,,B1 Leads · #13
+Pipelines,Team Assist,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Pipelines,Date & Time Initiated,COLUMN,Leads Pipeline,Inquiry Date,,B1 Leads · #17
+Pipelines,Date & Time Initiated (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Calendly Booking Details,COLUMN,Leads Pipeline,Inquiry Date,Leads Pipeline → Legacy Note,B1 Leads · #17
+Pipelines,Are new forms needed?,COLUMN,Leads Subitems (students),New Forms Needed,,B1b Subitems · #6
+Pipelines,Lead Stage,COLUMN,Leads Pipeline,Lead Temperature,,B1 Leads · #7
+Pipelines,Lead Status,COLUMN,Leads Pipeline,Engagement Status,,B1 Leads · #8
+Pipelines,Pipeline Stage,COLUMN,Leads Pipeline,Stage,Leads Subitems (students) → Student Stage (rule C23),B1 Leads · #5
+Pipelines,Pipeline Status,COLUMN,Leads Pipeline,Stage,Leads Subitems (students) → Student Stage (rule C23),B1 Leads · #5
+Pipelines,Primary Contact Guardian Role,COLUMN,Leads Pipeline,Primary Role,,B1 Leads · #35
+Pipelines,Primary Contact First Name,COLUMN,Leads Pipeline,Primary First Name,,B1 Leads · #37
+Pipelines,Primary Contact Last Name,COLUMN,Leads Pipeline,Primary Last Name,,B1 Leads · #38
+Pipelines,Primary Contact Email,COLUMN,Leads Pipeline,Primary Email,,B1 Leads · #40
+Pipelines,Primary Contact SMS Number,COLUMN,Leads Pipeline,Primary Mobile Phone,,B1 Leads · #44
+Pipelines,Primary Contact Home Phone,COLUMN,Leads Pipeline,Primary Home Phone,,B1 Leads · #46
+Pipelines,Primary Contact Address,COLUMN,Leads Pipeline,Primary Address,,B1 Leads · #51
+Pipelines,Primary Contact Address 2,COLUMN,Leads Pipeline,Primary Address,,B1 Leads · #51
+Pipelines,Primary Contact City,COLUMN,Leads Pipeline,Primary City,,B1 Leads · #52
+Pipelines,Primary Contact State,COLUMN,Leads Pipeline,Primary State,,B1 Leads · #53
+Pipelines,Primary Contact Zip Code,COLUMN,Leads Pipeline,Primary Zipcode,,B1 Leads · #54
+Pipelines,Primary Contact Country,COLUMN,Leads Pipeline,Primary Country,,B1 Leads · #55
+Pipelines,Primary Contact,JOIN KEY ONLY,,,Find the family (rule C7),Rule C7
+Pipelines,Secondary Contact Guardian Role,COLUMN,Leads Pipeline,Secondary Role,,B1 Leads · #58
+Pipelines,Secondary Contact First Name,COLUMN,Leads Pipeline,Secondary First Name,,B1 Leads · #60
+Pipelines,Secondary Contact Last Name,COLUMN,Leads Pipeline,Secondary Last Name,,B1 Leads · #61
+Pipelines,Secondary Contact Email,COLUMN,Leads Pipeline,Secondary Email,,B1 Leads · #63
+Pipelines,Secondary Contact SMS Number,COLUMN,Leads Pipeline,Secondary Mobile Phone,,B1 Leads · #66
+Pipelines,Secondary Contact Home Phone,COLUMN,Leads Pipeline,Secondary Home Phone,,B1 Leads · #67
+Pipelines,Secondary Contact Address,COLUMN,Leads Pipeline,Secondary Address,,B1 Leads · #73
+Pipelines,Secondary Contact Address 2,COLUMN,Leads Pipeline,Secondary Address,,B1 Leads · #73
+Pipelines,Secondary Contact City,COLUMN,Leads Pipeline,Secondary City,,B1 Leads · #74
+Pipelines,Secondary Contact State,COLUMN,Leads Pipeline,Secondary State,,B1 Leads · #75
+Pipelines,Secondary Contact Zip,COLUMN,Leads Pipeline,Secondary Zipcode,,B1 Leads · #76
+Pipelines,Secondary Contact Country,COLUMN,Leads Pipeline,Secondary Country,,B1 Leads · #77
+Pipelines,Secondary Contact Address Same As Primary Contact,COLUMN,Leads Pipeline,Secondary Address Same as Primary,,B1 Leads · #72
+Pipelines,How did you first hear about us?,COLUMN,Leads Pipeline,Source - How did you first hear about us?,,B1 Leads · #30
+Pipelines,Other - How did you first hear about us?,COLUMN,Leads Pipeline,Source - Other Detail,,B1 Leads · #31
+Pipelines,Marketing Source Details,COLUMN,Leads Pipeline,Source Details,,B1 Leads · #32
+Pipelines,Referred by (Person / Family Name),COLUMN,Leads Pipeline,Referred By,,B1 Leads · #33
+Pipelines,Imported Marketing Source,NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Inquiry Method,COLUMN,Leads Pipeline,Inquiry Method,,B1 Leads · #29
+Pipelines,Source Reported on Family Info Form,COLUMN,Leads Pipeline,Source (Family Form),,B1 Leads · #34
+Pipelines,Web Inquiry - Student Name,COLUMN,Leads Pipeline,Weblead Student(s),,B1 Leads · #95
+Pipelines,Web Inquiry - Grade levels,COLUMN,Leads Pipeline,Weblead Grade Level(s),,B1 Leads · #96
+Pipelines,Web Inquiry - School,COLUMN,Leads Pipeline,Weblead School(s),,B1 Leads · #97
+Pipelines,Web Inquiry - Best time to call,COLUMN,Leads Pipeline,Best Time to Call,,B1 Leads · #98
+Pipelines,Web Inquiry - Student notes,COLUMN,Leads Pipeline,Weblead Student Notes,,B1 Leads · #99
+Pipelines,Web Inquiry - Best time to call (old),COLUMN,Leads Pipeline,Best Time to Call,,B1 Leads · #98
+Pipelines,Potential Tutoring Recommendations,COLUMN,Leads Subitems (students),Potential Recommendations,,B1b Subitems · #9
+Pipelines,Price Quoted Assessment,COLUMN,Leads Pipeline,Evaluation Price Quoted,,B1 Leads · #131
+Pipelines,Price Quoted Tuition,COLUMN,Leads Pipeline,Tuition Price Quoted,,B1 Leads · #132
+Pipelines,Preferred Start Date,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Pipelines,Recommended Next Steps,COLUMN,Leads Pipeline,Recommended Next Steps,,B1 Leads · #133
+Pipelines,Date & Time of Next Steps,COLUMN,Leads Pipeline,Next Touch Date,,B1 Leads · #15
+Pipelines,Date & Time of Next Steps (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Duration of Next Steps Meeting,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Pipelines,All Decision Makers Present?,COLUMN,Leads Pipeline,All Decision Makers Present?,,B1 Leads · #100
+Pipelines,Who attended? (Check all that apply):,COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,Mother,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Father,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Grandmother,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Grandfather,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Step-parent,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Co-parent,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Other,COLUMN,Leads Pipeline,Meeting Attendees,,B1 Leads · #101
+Pipelines,Other attendee(s) detail:,COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,Decision Maker Additional Comments:,COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,"""If applicable, who was missing? (Check all that apply):""",NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Mother (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Father (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Grandmother (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Grandfather (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Step-parent (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Co-parent (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Other (m),COLUMN,Leads Pipeline,Missing Decision Makers,,B1 Leads · #102
+Pipelines,Other missing detail:,COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,"""If applicable, what was the reason given for the missing decision maker(s)?""",COLUMN,Leads Pipeline,Reason Decision Maker(s) Missing,,B1 Leads · #103
+Pipelines,Missing Decision Maker Additional Comments:,COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,Checked Student's Grades?,COLUMN,Leads Pipeline,Checked Student's Grades?,,B1 Leads · #104
+Pipelines,Student Present?,COLUMN,Leads Pipeline,Student Present?,,B1 Leads · #105
+Pipelines,"""If applicable, what was the reason given for missing student?""",COLUMN,Leads Pipeline,Meeting Notes,,B1 Leads · #110
+Pipelines,Meeting Lead:,COLUMN,Leads Pipeline,Meeting Lead,Leads Pipeline → Meeting Lead (Legacy),B1 Leads · #107
+Pipelines,Who else attended / visited? (Check all that apply):,COLUMN,Leads Pipeline,Other Staff Attending,Leads Pipeline → Legacy Note,B1 Leads · #109
+Pipelines,Planned Packages to Recommend,COLUMN,Leads Pipeline,Planned Packages,,B1 Leads · #111
+Pipelines,Highest Package Value,COLUMN,Leads Pipeline,Highest Package Value,,B1 Leads · #112
+Pipelines,Highest Planned Hours to Recommend,COLUMN,Leads Pipeline,Highest Planned Hours,,B1 Leads · #113
+Pipelines,Packages or MTM Schedule Recommended at Meeting,COLUMN,Leads Pipeline,Packages Recommended,,B1 Leads · #114
+Pipelines,Highest Value of Packages Recommended,COLUMN,Leads Pipeline,Highest Value Recommended,,B1 Leads · #115
+Pipelines,Highest Hours Recommended,COLUMN,Leads Pipeline,Highest Hours Recommended,,B1 Leads · #116
+Pipelines,Lowest Hours Recommended:,COLUMN,Leads Pipeline,Lowest Hours Recommended,,B1 Leads · #117
+Pipelines,"""If changed, enter reason""",COLUMN,Leads Pipeline,Recommendation Change Reason,,B1 Leads · #118
+Pipelines,Recommended Frequency,COLUMN,Leads Pipeline,Recommended Frequency,,B1 Leads · #119
+Pipelines,Package Purchased,COLUMN,Leads Pipeline,Package Purchased,,B1 Leads · #120
+Pipelines,Purchased Package Value,COLUMN,Leads Pipeline,Purchased Package Value,,B1 Leads · #121
+Pipelines,Hours Purchased,COLUMN,Leads Pipeline,Hours Purchased,,B1 Leads · #122
+Pipelines,YTS Denial?,COLUMN,Leads Pipeline,Financing Lender Denial,,B1 Leads · #124
+Pipelines,Extra Incentive Offered?,COLUMN,Leads Pipeline,Incentive Offered?,,B1 Leads · #125
+Pipelines,"""If yes, what led to it being offered?""",COLUMN,Leads Pipeline,Incentive Notes,,B1 Leads · #128
+Pipelines,What was the extra incentive offered?,COLUMN,Leads Pipeline,Incentive Type,,B1 Leads · #126
+Pipelines,"""Other"" extra incentive details:",COLUMN,Leads Pipeline,Incentive Notes,,B1 Leads · #128
+Pipelines,Did that incentive lead to a closed sale?,COLUMN,Leads Pipeline,Incentive Closed Sale?,,B1 Leads · #127
+Pipelines,Finalized Frequency,COLUMN,Leads Pipeline,Finalized Frequency,,B1 Leads · #123
+Pipelines,Reason Did Not Proceed,COLUMN,Leads Pipeline,Reason Did Not Proceed,,B1 Leads · #129
+Pipelines,Reason Did Not Proceed Details,COLUMN,Leads Pipeline,Sales Notes,,B1 Leads · #130
+Pipelines,Date & Time Completed,COLUMN,Leads Pipeline,Enrolled Date (Family),Leads Pipeline → Dead Date,B1 Leads · #21
+Pipelines,Date & Time Completed (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Automations,NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Pipeline Tags,COLUMN,Leads Pipeline,Pipeline Tags,Leads Pipeline → Legacy Note (tags not kept),B1 Leads · #135
+Pipelines,TCM Lead Number,NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,TCM Entry Number,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Pipelines,Imported Inquiry Method,COLUMN,Leads Pipeline,Inquiry Method,,B1 Leads · #29
+Pipelines,TCM Import Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,TCM Import All Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,TCM Last Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,ID,COLUMN,Leads Pipeline,Legacy Pipeline ID(s),,B1 Leads · #142
+Pipelines,Unique ID,NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Date Modified,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Pipelines,Date Modified (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Date Added,COLUMN,Leads Pipeline,Inquiry Date,,B1 Leads · #17
+Pipelines,Date Added (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Last Activity,COLUMN,Leads Pipeline,Last Touch Date,Leads Pipeline → Aged Date,B1 Leads · #25
+Pipelines,Last Activity (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Pipelines,Package Agreed (old),COLUMN,Leads Pipeline,Package Purchased,Leads Pipeline → Legacy Note (Family) when 'Package Purchased' is also filled and different,B1 Leads · #120
+Pipelines,Last Note,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,All Notes,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,Note Author,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,Note Created Date,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,Note Date Modified,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Pipelines,Note Type,UPDATES,Leads Pipeline,Updates (not a column),,B1 Leads · #136
+Students,Family Information & Emergency Release Form,COLUMN,Leads Pipeline,Guardian Info & Emergency Release Form (link) (Legacy),,B1 Leads · #138
+Students,Student Information Form,COLUMN,Student Database,Student Info Form (link) (Legacy),,B2 Students · #129
+Students,Enrollment Consents & Acknowledgements,COLUMN,Student Database,Enrollment Consents Form (link) (Legacy),,B2 Students · #130
+Students,First Name,COLUMN,Leads Subitems (students),Subitem Name (Student),Student Database → Item Name (Student); Student Database → First Name; Test Scores → Item Name (Student); College Planning → Item Name (Student),B1b Subitems · #1
+Students,Last Name,COLUMN,Leads Subitems (students),Subitem Name (Student),Student Database → Item Name (Student); Student Database → Last Name; Test Scores → Item Name (Student); College Planning → Item Name (Student),B1b Subitems · #1
+Students,Preferred Name / Phonetic,COLUMN,Student Database,Preferred Name / Phonetic,,B2 Students · #2
+Students,Grade Level,COLUMN,Leads Subitems (students),Grade Level,Student Database → Grade Level,B1b Subitems · #3
+Students,DOB,COLUMN,Student Database,Birthday,,B2 Students · #9
+Students,Pronouns,COLUMN,Student Database,Pronouns,Student Database → Legacy Note (Student) when the value is mapped to 'Other',B2 Students · #6
+Students,Gender,COLUMN,Student Database,Gender,,B2 Students · #5
+Students,SMS Number,COLUMN,Student Database,Student Phone,,B2 Students · #16
+Students,Bulk SMS Status,COLUMN,Student Database,Student SMS Opt-In,,B2 Students · #17
+Students,Email,COLUMN,Student Database,Student Email,,B2 Students · #14
+Students,Bulk Email Status,COLUMN,Student Database,Student Email Opt-In,,B2 Students · #15
+Students,Primary Contact,JOIN KEY ONLY,,,Find the family (rule C7),Rule C7
+Students,ABC Family Category,COLUMN,Family Database,Family Category,Student Database → — not migrated,B3 Families · #4
+Students,Student Success Coach,COLUMN,Family Database,Success Coach,Student Database → Legacy Note (former-staff names); Student Database → Success Coach (mirror),B3 Families · #6
+Students,Academic Coach,COLUMN,Family Database,Success Coach,Student Database → Legacy Note (former-staff names); Student Database → Success Coach (mirror),B3 Families · #6
+Students,Student Status,COLUMN,Student Database,Status,Leads Subitems (students) → Student Stage (rule C23); Family Database → Family Status,B2 Students · #33
+Students,Priority Student,COLUMN,Student Database,Watchlist,,B2 Students · #35
+Students,Student Has Anxiety?,COLUMN,Student Database,Anxiety,,B2 Students · #52
+Students,Student Has Depression?,COLUMN,Student Database,Depression,,B2 Students · #53
+Students,10a. Is student currently in any special placement in school?,COLUMN,Student Database,Special Placement,,B2 Students · #59
+Students,10b. Description of placement,COLUMN,Student Database,Special Placement Details,,B2 Students · #60
+Students,IEP or 504 Plan?,COLUMN,Student Database,IEP / 504,,B2 Students · #56
+Students,IEP / 504 Accommodations,COLUMN,Student Database,IEP / 504 Accommodations,,B2 Students · #57
+Students,For Test Prep Students: Does your student receive extended time? Please enter details of the extended time here.,COLUMN,Student Database,Extra Time Details,,B2 Students · #58
+Students,School Name,COLUMN,Leads Subitems (students),School,Student Database → School,B1b Subitems · #4
+Students,School - Other,COLUMN,Student Database,School - Other,Student Database → School; Leads Subitems (students) → School (used for matching),B2 Students · #12
+Students,School District,COLUMN,Student Database,School District,,B2 Students · #13
+Students,Teacher Name,COLUMN,Student Database,Teacher Name,,B2 Students · #38
+Students,School Phone,COLUMN,Student Database,School Phone,,B2 Students · #40
+Students,Principal Name,COLUMN,Student Database,Principal Name,,B2 Students · #39
+Students,Where would you like your student to be academically?,COLUMN,Student Database,Academic Goal Level,,B2 Students · #41
+Students,In which of the following areas do you feel your student needs improvement?,COLUMN,Student Database,Needs Improvement,,B2 Students · #44
+Students,How would you describe your student's self-motivation?,COLUMN,Student Database,Self-Motivation,,B2 Students · #45
+Students,Family goals,COLUMN,Student Database,Family Goals for Student,,B2 Students · #42
+Students,How you best describe your student's attitude towards school?,COLUMN,Student Database,Attitude Towards School,,B2 Students · #46
+Students,Have any of the following ever been a concern in school for your student?,COLUMN,Student Database,School Concerns,,B2 Students · #47
+Students,Would your student benefit from an organizational session?,COLUMN,Student Database,Organizational Session Interest,,B2 Students · #48
+Students,9. Type of learner,COLUMN,Student Database,Learner Type,,B2 Students · #43
+Students,"""1a. Any vision, speech or hearing problems?""",COLUMN,Student Database,Vision / Speech / Hearing Issue,,B2 Students · #68
+Students,1b. Explanation,COLUMN,Student Database,Vision / Speech / Hearing Issue,,B2 Students · #68
+Students,2a. Should student wear glasses in tutoring?,COLUMN,Student Database,Glasses in Tutoring,,B2 Students · #69
+Students,2b. Explanation,COLUMN,Student Database,Glasses in Tutoring,,B2 Students · #69
+Students,3a. Any allergies?,COLUMN,Student Database,Allergies,,B2 Students · #67
+Students,3b. Explanation,COLUMN,Student Database,Allergies,,B2 Students · #67
+Students,4a. Any early childhood health problems?,COLUMN,Student Database,Early Childhood Health Issues,,B2 Students · #70
+Students,4b. Explanation,COLUMN,Student Database,Early Childhood Health Issues,,B2 Students · #70
+Students,5a. Any current health problems?,COLUMN,Student Database,Current Health Issues,,B2 Students · #65
+Students,5b. Explanation,COLUMN,Student Database,Current Health Issues,,B2 Students · #65
+Students,6a. Currently on any medication?,COLUMN,Student Database,Medication,,B2 Students · #66
+Students,6b. Explanation,COLUMN,Student Database,Medication,,B2 Students · #66
+Students,7a. Has student ever had psychological or neurological evaluation?,COLUMN,Student Database,Had Psych / Neuro Evaluation,,B2 Students · #61
+Students,7b. When,COLUMN,Student Database,Evaluation When,,B2 Students · #62
+Students,7c. By whom?,COLUMN,Student Database,Evaluation By,,B2 Students · #63
+Students,7d. Please explain why your student had a psychological or neurological evaluation.,COLUMN,Student Database,Evaluation Reason,,B2 Students · #64
+Students,"""8a. If yes to #7, what learning differences did it uncover?""",COLUMN,Student Database,Learning Differences,,B2 Students · #54
+Students,8b. Other,COLUMN,Student Database,Learning Differences - Other,,B2 Students · #55
+Students,Primary Contact First Name,COLUMN,Leads Pipeline,Primary First Name,,B1 Leads · #37
+Students,Primary Contact Last Name,COLUMN,Leads Pipeline,Primary Last Name,,B1 Leads · #38
+Students,Primary Preferred Name / Phonetic,COLUMN,Leads Pipeline,Primary Preferred Name / Phonetic,,B1 Leads · #39
+Students,Primary Contact Role,COLUMN,Leads Pipeline,Primary Role,,B1 Leads · #35
+Students,Primary Contact Gender,COLUMN,Leads Pipeline,Primary Gender,,B1 Leads · #36
+Students,Primary Contact Email,COLUMN,Leads Pipeline,Primary Email,,B1 Leads · #40
+Students,Primary Contact SMS Number,COLUMN,Leads Pipeline,Primary Mobile Phone,,B1 Leads · #44
+Students,Primary Contact Home Phone,COLUMN,Leads Pipeline,Primary Home Phone,,B1 Leads · #46
+Students,Secondary Contact First Name,COLUMN,Leads Pipeline,Secondary First Name,,B1 Leads · #60
+Students,Secondary Contact Last Name,COLUMN,Leads Pipeline,Secondary Last Name,,B1 Leads · #61
+Students,Secondary Preferred Name / Phonetic,COLUMN,Leads Pipeline,Secondary Preferred Name / Phonetic,,B1 Leads · #62
+Students,Secondary Contact Role,COLUMN,Leads Pipeline,Secondary Role,,B1 Leads · #58
+Students,Secondary Contact Gender,COLUMN,Leads Pipeline,Secondary Gender,,B1 Leads · #59
+Students,Secondary Contact Email,COLUMN,Leads Pipeline,Secondary Email,,B1 Leads · #63
+Students,Secondary Contact SMS Number,COLUMN,Leads Pipeline,Secondary Mobile Phone,,B1 Leads · #66
+Students,Secondary Contact Home Phone,COLUMN,Leads Pipeline,Secondary Home Phone,,B1 Leads · #67
+Students,Au Pair / Nanny Name,COLUMN,Leads Pipeline,Au Pair / Nanny Name,,B1 Leads · #80
+Students,Au Pair / Nanny Email,COLUMN,Leads Pipeline,Au Pair / Nanny Email,,B1 Leads · #81
+Students,Au Pair / Nanny SMS,COLUMN,Leads Pipeline,Au Pair / Nanny Mobile Phone,,B1 Leads · #82
+Students,Family Emergency Contact Name,COLUMN,Leads Pipeline,Emergency Contact Name,,B1 Leads · #84
+Students,Family Emergency Contact Relationship,COLUMN,Leads Pipeline,Emergency Contact Relationship,,B1 Leads · #85
+Students,Family Emergency Contact Phone,COLUMN,Leads Pipeline,Emergency Contact Phone,,B1 Leads · #86
+Students,Family Emergency Contact Email,COLUMN,Leads Pipeline,Emergency Contact Email,,B1 Leads · #87
+Students,Family Emergency Contact Address,COLUMN,Leads Pipeline,Emergency Contact Address,,B1 Leads · #88
+Students,Family Emergency Contact Medical Care Authorization,COLUMN,Leads Pipeline,Medical Care Authorized,,B1 Leads · #91
+Students,Family Emergency Contact Assumed Costs,COLUMN,Leads Pipeline,Emergency Costs Accepted,,B1 Leads · #92
+Students,Family Emergency Contact Date Signed,COLUMN,Leads Pipeline,Emergency Release Signed Date,,B1 Leads · #93
+Students,Family Emergency Contact Doctor,COLUMN,Leads Pipeline,Doctor,,B1 Leads · #89
+Students,Family Emergency Contact Doctors Phone,COLUMN,Leads Pipeline,Doctor's Phone,,B1 Leads · #90
+Students,Family Image Consent,COLUMN,Student Database,Photo Permission,,B2 Students · #18
+Students,Family Review Solicitation Okay,COLUMN,Family Database,Google Review OK?,,B3 Families · #45
+Students,Family Date of Review,COLUMN,Family Database,Review Given Date,,B3 Families · #46
+Students,Family How did you first hear about us?,COLUMN,Leads Pipeline,Source - How did you first hear about us?,,B1 Leads · #30
+Students,Family Other - How did you first hear about us,COLUMN,Leads Pipeline,Source - Other Detail,,B1 Leads · #31
+Students,Family Marketing Source Details,COLUMN,Leads Pipeline,Source Details,,B1 Leads · #32
+Students,Family Referred by (Person / Family Name),COLUMN,Leads Pipeline,Referred By,,B1 Leads · #33
+Students,Inquiry Method,COLUMN,Leads Pipeline,Inquiry Method,,B1 Leads · #29
+Students,Primary Contact Source Reported on Family Info Form,COLUMN,Leads Pipeline,Source (Family Form),,B1 Leads · #34
+Students,Family Imported Marketing Source,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,"""By checking this box, I certify that I have carefully read, understand, and agree to the terms of the Tutoring Club of McLean Membership Policies and Ins & Outs and that I will follow the policies set forth in this document. Of particular note are the fol""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,I understand that I must provide a 15-DAY WRITTEN NOTICE VIA EMAIL to SchedulingNVA@TutoringClub.com prior to terminating or holding Tutoring Club enrollment to allow for new scheduling. I understand that a fee equal to one half month’s tuition will be ch,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""I understand that, with the exception of a student illness, I must provide a minimum of 48-hours advanced notification to SchedulingNVA@TutoringClub.com in order to excuse an absence and that without this notification, or if given less than 48-hours prior""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""I understand that if my student is exhibiting any signs of illness, I will respect TC’s community and keep them home for the safety of others. I also agree that if my student is sick, I will send an email to SchedulingNVA@TutoringClub.com no less than two""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""I understand that this list is not all inclusive of Tutoring Club’s Membership Policies and I have read, understand, and agree to all of the terms in the policies document.""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""By checking this box, I certify that my student has carefully read, understands, and agrees to the Student Agreement terms of the Tutoring Club of McLean Membership Policies and Ins & Outs and that my student will follow the policies set forth in this doc""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""By checking this box, I certify that in witness whereof, I, intending to be legally bound, has/have executed the below Assumption of Risk and Waiver of Liability.""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,Assumption of Risk and Waiver of Liability checkbox date,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""(If Applicable) By checking this box, I certify that I have carefully read and reviewed Tutoring Club's Recommended Personalized Starting Game Plan, including future recommended courses, for my student. I understand that these are simply recommendations b""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""(If Applicable) Successful tutoring is only accomplished by setting reasonable expectations. By checking this box, I certify that I have carefully read and understand Tutoring Club's Progress Estimator guidelines and understand that our results may vary. """,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""(If Applicable) By checking this box, I hereby acknowledge that I have enrolled in the Monthly Pay Tuition Plan and authorize Tutoring Club of McLean to automatically charge each month’s tuition to my credit card on the first of each month.""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""By checking this box, I understand that if I have any questions about these documents or membership policies, I should contact Tutoring Club’s Scheduling Admin, Student Success Coach, or Enrollment Director.""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""By checking this box, I certify that I give permission to receive text messages from Tutoring Club of McLean. As part of this consent, I represent and warrant the following: (1) Tutoring Club of McLean may send text messages in various formats and with va""",CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,"""By checking this box, I certify that I give my permission for my child’s/children’s image, with first name, to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean.""",COLUMN,Student Database,Photo Permission,Student Database → — Historical Consents spreadsheet,B2 Students · #18
+Students,"""By checking this box, I certify that I give my permission for my child’s/children’s image, without name, to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean.""",COLUMN,Student Database,Photo Permission,Student Database → — Historical Consents spreadsheet,B2 Students · #18
+Students,"""By checking this box, I certify that I do not give permission for my child’s/children’s image to be printed in promotional materials and/or posted on a website or social network page associated with Tutoring Club of McLean.""",COLUMN,Student Database,Photo Permission,Student Database → — Historical Consents spreadsheet,B2 Students · #18
+Students,Full Name of Parent / Guardian Submitting Form,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,Date Enrollment Consents & Acknowledgements Submitted,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,First Day,COLUMN,Student Database,Start Date 1,,B2 Students · #84
+Students,Last Day,COLUMN,Student Database,End Date 1,Student Database → Most Recent Last Day,B2 Students · #85
+Students,Reason Left,COLUMN,Student Database,Reason Left 1,Student Database → Most Recent Reason Left,B2 Students · #86
+Students,Reason Student Left,COLUMN,Student Database,Reason Left 1,,B2 Students · #86
+Students,More Information,COLUMN,Student Database,Reason Left Notes,,B2 Students · #87
+Students,Start Date 2,COLUMN,Student Database,Start Date 2,,B2 Students · #88
+Students,Start Date 3,COLUMN,Student Database,Start Date 3,,B2 Students · #89
+Students,Start Date 4,COLUMN,Student Database,Start Date 4,,B2 Students · #90
+Students,Start Date 5,COLUMN,Student Database,Start Date 5,,B2 Students · #91
+Students,Start Date 6,COLUMN,Student Database,Start Date 6,,B2 Students · #92
+Students,Start Date 7,COLUMN,Student Database,Start Date 7,,B2 Students · #93
+Students,Start Date 8,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Start Date 9,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Start Date 10,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,End Date 2,COLUMN,Student Database,End Date 2,Student Database → Most Recent Last Day,B2 Students · #94
+Students,End Date 3,COLUMN,Student Database,End Date 3,Student Database → Most Recent Last Day,B2 Students · #95
+Students,End Date 4,COLUMN,Student Database,End Date 4,Student Database → Most Recent Last Day,B2 Students · #96
+Students,End Date 5,COLUMN,Student Database,End Date 5,Student Database → Most Recent Last Day,B2 Students · #97
+Students,End Date 6,COLUMN,Student Database,End Date 6,Student Database → Most Recent Last Day,B2 Students · #98
+Students,End Date 7,COLUMN,Student Database,End Date 7,Student Database → Most Recent Last Day,B2 Students · #99
+Students,End Date 8,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,End Date 9,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,End Date 10,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Reason Left 2,COLUMN,Student Database,Reason Left 2,Student Database → Most Recent Reason Left,B2 Students · #100
+Students,Reason Left 3,COLUMN,Student Database,Reason Left 3,Student Database → Most Recent Reason Left,B2 Students · #101
+Students,Reason Left 4,COLUMN,Student Database,Reason Left 4,Student Database → Most Recent Reason Left,B2 Students · #102
+Students,Reason Left 5,COLUMN,Student Database,Reason Left 5,Student Database → Most Recent Reason Left,B2 Students · #103
+Students,Reason Left 6,COLUMN,Student Database,Reason Left 6,Student Database → Most Recent Reason Left,B2 Students · #104
+Students,Reason Left 7,COLUMN,Student Database,Reason Left 7,Student Database → Most Recent Reason Left,B2 Students · #105
+Students,Reason Left 8,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Reason Left 9,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Reason Left 10,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 1 Type,COLUMN,Leads Subitems (students),Evaluation 1 Type,Student Database → Pre-Enrollment Evaluation 1 Type (mirror),B1b Subitems · #12
+Students,Assessment 1,COLUMN,Leads Subitems (students),Evaluation 1 Date,Leads Pipeline → Evaluation Date(s); Student Database → Pre-Enrollment Evaluation 1 Date (mirror),B1b Subitems · #13
+Students,Assessment 1 (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 1 Duration,COLUMN,Leads Subitems (students),Evaluation 1 Duration,Student Database → Pre-Enrollment Evaluation 1 Duration (mirror),B1b Subitems · #14
+Students,Assessment 2 Type,COLUMN,Leads Subitems (students),Evaluation 2 Type,Student Database → Pre-Enrollment Evaluation 2 Type (mirror),B1b Subitems · #15
+Students,Assessment 2,COLUMN,Leads Subitems (students),Evaluation 2 Date,Student Database → Pre-Enrollment Evaluation 2 Date (mirror),B1b Subitems · #16
+Students,Assessment 2 (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 2 Duration,COLUMN,Leads Subitems (students),Evaluation 2 Duration,Student Database → Pre-Enrollment Evaluation 2 Duration (mirror),B1b Subitems · #17
+Students,Assessment 3 Type,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 3,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 3 (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 4 Type,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 4,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 4 (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 1 old,COLUMN,Leads Subitems (students),Evaluation 1 Date,Student Database → Pre-Enrollment Evaluation 1 Date (mirror),B1b Subitems · #13
+Students,Assessment 2 old,COLUMN,Leads Subitems (students),Evaluation 2 Date,Student Database → Pre-Enrollment Evaluation 2 Date (mirror),B1b Subitems · #16
+Students,Assessment 3 old,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 4 old,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Assessment 1 Duration (text),COLUMN,Leads Subitems (students),Evaluation 1 Duration,Student Database → Pre-Enrollment Evaluation 1 Duration (mirror),B1b Subitems · #14
+Students,Assessment 2 Duration (text),COLUMN,Leads Subitems (students),Evaluation 2 Duration,Student Database → Pre-Enrollment Evaluation 2 Duration (mirror),B1b Subitems · #17
+Students,Game Plan Meeting,COLUMN,Leads Pipeline,Results Mtg Date,,B1 Leads · #19
+Students,Game Plan Meeting (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Game Plan Meeting Duration,COLUMN,Leads Pipeline,Results Mtg Duration,,B1 Leads · #20
+Students,Game Plan Meeting Duration (text),COLUMN,Leads Pipeline,Results Mtg Duration,,B1 Leads · #20
+Students,First TLC Meeting,LEGACY NOTE,Leads Subitems (students),Legacy Note (Student),Student Database → Legacy Note (Student) (enrolled students),B1b Subitems · #20
+Students,First TLC Meeting (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,First TLC Meeting Duration,LEGACY NOTE,Leads Subitems (students),Legacy Note (Student),Student Database → Legacy Note (Student) (enrolled students),B1b Subitems · #20
+Students,First TLC Meeting Duration (text),LEGACY NOTE,Leads Subitems (students),Legacy Note (Student),Student Database → Legacy Note (Student) (enrolled students),B1b Subitems · #20
+Students,This Week,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Next Week,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Within 7-14 Days,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Within 30 Days,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Summer,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Fall,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Winter,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Spring,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Unsure,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Desired Start Automation - Do Not Touch,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,When do they want to start,COLUMN,Leads Subitems (students),Desired Start,,B1b Subitems · #10
+Students,Enrolled,COLUMN,Student Database,Enrolled Date,Leads Pipeline → Enrolled Date (Family),B2 Students · #79
+Students,Did Not Enroll,COLUMN,Leads Pipeline,Dead Date,,B1 Leads · #22
+Students,Preferred Class Location,COLUMN,Leads Subitems (students),Preferred Location,Student Database → Preferred Location,B1b Subitems · #11
+Students,Preferred Class Location (OLD),COLUMN,Leads Subitems (students),Preferred Location,Student Database → Preferred Location,B1b Subitems · #11
+Students,PL: Student Concerns / Needs,COLUMN,Leads Subitems (students),Student Concerns / Needs,,B1b Subitems · #7
+Students,PL: Potential Tutoring Recommendations,COLUMN,Leads Subitems (students),Potential Recommendations,,B1b Subitems · #9
+Students,PL: Price Quoted Assessment,COLUMN,Leads Pipeline,Evaluation Price Quoted,,B1 Leads · #131
+Students,PL: Price Quoted Tuition,COLUMN,Leads Pipeline,Tuition Price Quoted,,B1 Leads · #132
+Students,PL: Recommended Next Steps,COLUMN,Leads Pipeline,Recommended Next Steps,,B1 Leads · #133
+Students,PL: Duration of Next Steps Meeting,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Students,PL: Date & Time of Next Steps,COLUMN,Leads Pipeline,Next Touch Date,,B1 Leads · #15
+Students,PL: Date & Time of Next Steps (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,PL: Are new forms needed?,COLUMN,Leads Subitems (students),New Forms Needed,,B1b Subitems · #6
+Students,Automations,NOT MIGRATED,,,Student Database → — not migrated,7 LEGACY & SKIP
+Students,Student Tags,COLUMN,Student Database,Student Tags,Student Database → Legacy Note; Leads Subitems (students) → — not migrated,B2 Students · #134
+Students,MCL Lead Number,COLUMN,Leads Pipeline,Legacy Lead #,,B1 Leads · #143
+Students,TCM Entry Number,LEGACY NOTE,Leads Pipeline,Legacy Note (Family),,B1 Leads · #137
+Students,High Priority,COLUMN,Student Database,Watchlist,,B2 Students · #35
+Students,Subjects Needed,COLUMN,Leads Subitems (students),Subjects Needed,,B1b Subitems · #8
+Students,Total Hours to Goal,COLUMN,Student Database,Estimated Hours to Goal,,B2 Students · #49
+Students,Goal Level / Score (to reach),COLUMN,Student Database,Goal Level / Target Score,,B2 Students · #50
+Students,TCM Imported Notes,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Link with pipeline,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Current Program,COLUMN,Student Database,Current Program,,B2 Students · #51
+Students,Program / Subject,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Program Start Date,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Date First Contacted TCM,COLUMN,Leads Pipeline,Lead Created Date,,B1 Leads · #16
+Students,Notes,COLUMN,Student Database,Notes,,B2 Students · #126
+Students,ST.,COLUMN,Student Database,Legacy Student #,,B2 Students · #133
+Students,Student Number,COLUMN,Student Database,Legacy Student #,,B2 Students · #133
+Students,Prospect Number,COLUMN,Leads Pipeline,Legacy Prospect #,,B1 Leads · #144
+Students,Lead Number,COLUMN,Leads Pipeline,Legacy Lead #,,B1 Leads · #143
+Students,Form Fill Initials,COLUMN,Leads Pipeline,Form Fill Initials,,B1 Leads · #13
+Students,ID,COLUMN,Student Database,Legacy Student Record ID,,B2 Students · #131
+Students,Unique ID,COLUMN,Student Database,Legacy Unique ID,,B2 Students · #132
+Students,Owner,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Date Modified,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Date Modified (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Student Identifier,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Date Added,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Date Added (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Last Activity,COLUMN,Leads Pipeline,Last Touch Date,,B1 Leads · #25
+Students,Last Activity (Unix),NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,New Pipeline,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Date Student Added,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Student Pipeline relationship ID,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Signed A and C,CONSENTS FILE,,Historical Consents file,,8 OUTPUT
+Students,SYS | Unformatted Prefill URL,COLUMN,Student Database,Enrollment Consents Form (link) (Legacy),,B2 Students · #130
+Students,SYS | Unformatted Student Info,COLUMN,Student Database,Student Info Form (link) (Legacy),,B2 Students · #129
+Students,!Test for ticket 656999,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Last Note,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,All Notes,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Note Author,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Note Created Date,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Note Date Modified,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Note Type,UPDATES,Student Database,Updates (not a column),,B2 Students · #127
+Students,Current SAT Test Date,COLUMN,Student Database,Upcoming SAT Date,,B2 Students · #106
+Students,Current ACT Test Date,COLUMN,Student Database,Upcoming ACT Date,,B2 Students · #107
+Students,Current PSAT Test Date,COLUMN,Student Database,Upcoming PSAT Date,,B2 Students · #108
+Students,TEST DATE - Pr.SAT 1,COLUMN,Test Scores,Test Date - Pr.SAT 1,,B4 Test Scores · #22
+Students,Composite Score - Pr.SAT 1,COLUMN,Test Scores,Composite Score - Pr.SAT 1,,B4 Test Scores · #24
+Students,Composite Percentile - Pr.SAT 1,COLUMN,Test Scores,Composite Percentile - Pr.SAT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #25
+Students,Reading & Writing - Pr.SAT 1,COLUMN,Test Scores,Reading & Writing - Pr.SAT 1,,B4 Test Scores · #26
+Students,Math - Pr.SAT 1,COLUMN,Test Scores,Math - Pr.SAT 1,,B4 Test Scores · #27
+Students,Notes - Pr.SAT 1,COLUMN,Test Scores,Notes - Pr.SAT 1,,B4 Test Scores · #28
+Students,TEST DATE - Pr.SAT 2,COLUMN,Test Scores,Test Date - Pr.SAT 2,,B4 Test Scores · #29
+Students,Composite Score - Pr.SAT 2,COLUMN,Test Scores,Composite Score - Pr.SAT 2,,B4 Test Scores · #31
+Students,Composite Percentile - Pr.SAT 2,COLUMN,Test Scores,Composite Percentile - Pr.SAT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #32
+Students,Reading & Writing - Pr.SAT 2,COLUMN,Test Scores,Reading & Writing - Pr.SAT 2,,B4 Test Scores · #33
+Students,Math - Pr.SAT 2,COLUMN,Test Scores,Math - Pr.SAT 2,,B4 Test Scores · #34
+Students,Notes - Pr.SAT 2,COLUMN,Test Scores,Notes - Pr.SAT 2,,B4 Test Scores · #35
+Students,TEST DATE - Pr.SAT 3,COLUMN,Test Scores,Test Date - Pr.SAT 3,,B4 Test Scores · #36
+Students,Composite Score - Pr.SAT 3,COLUMN,Test Scores,Composite Score - Pr.SAT 3,,B4 Test Scores · #38
+Students,Composite Percentile - Pr.SAT 3,COLUMN,Test Scores,Composite Percentile - Pr.SAT 3,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #39
+Students,Reading & Writing - Pr.SAT 3,COLUMN,Test Scores,Reading & Writing - Pr.SAT 3,,B4 Test Scores · #40
+Students,Math - Pr.SAT 3,COLUMN,Test Scores,Math - Pr.SAT 3,,B4 Test Scores · #41
+Students,Notes - Pr.SAT 3,COLUMN,Test Scores,Notes - Pr.SAT 3,,B4 Test Scores · #42
+Students,TEST DATE - Pr.SAT 4,COLUMN,Test Scores,Test Date - Pr.SAT 4,,B4 Test Scores · #43
+Students,Composite Score - Pr.SAT 4,COLUMN,Test Scores,Composite Score - Pr.SAT 4,,B4 Test Scores · #45
+Students,Composite Percentile - Pr.SAT 4,COLUMN,Test Scores,Composite Percentile - Pr.SAT 4,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #46
+Students,Reading & Writing - Pr.SAT 4,COLUMN,Test Scores,Reading & Writing - Pr.SAT 4,,B4 Test Scores · #47
+Students,Math - Pr.SAT 4,COLUMN,Test Scores,Math - Pr.SAT 4,,B4 Test Scores · #48
+Students,Notes - Pr.SAT 4,COLUMN,Test Scores,Notes - Pr.SAT 4,,B4 Test Scores · #49
+Students,TEST DATE - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Score - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Percentile - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Reading & Writing - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Math - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Notes - Pr.SAT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,TEST DATE - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Score - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Percentile - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Reading & Writing - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Math - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Notes - Pr.SAT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,TEST DATE - Ac.SAT 1,COLUMN,Test Scores,Test Date - Ac.SAT 1,,B4 Test Scores · #50
+Students,Composite Score - Ac.SAT 1,COLUMN,Test Scores,Composite Score - Ac.SAT 1,,B4 Test Scores · #51
+Students,Composite Percentile - Ac.SAT 1,COLUMN,Test Scores,Composite Percentile - Ac.SAT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #52
+Students,Reading & Writing - Ac.SAT 1,COLUMN,Test Scores,Reading & Writing - Ac.SAT 1,,B4 Test Scores · #53
+Students,Math - Ac.SAT 1,COLUMN,Test Scores,Math - Ac.SAT 1,,B4 Test Scores · #54
+Students,Notes - Ac.SAT 1,COLUMN,Test Scores,Notes - Ac.SAT 1,,B4 Test Scores · #55
+Students,TEST DATE - Ac.SAT 2,COLUMN,Test Scores,Test Date - Ac.SAT 2,,B4 Test Scores · #56
+Students,Composite Score - Ac.SAT 2,COLUMN,Test Scores,Composite Score - Ac.SAT 2,,B4 Test Scores · #57
+Students,Composite Percentile - Ac.SAT 2,COLUMN,Test Scores,Composite Percentile - Ac.SAT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #58
+Students,Reading & Writing - Ac.SAT 2,COLUMN,Test Scores,Reading & Writing - Ac.SAT 2,,B4 Test Scores · #59
+Students,Math - Ac.SAT 2,COLUMN,Test Scores,Math - Ac.SAT 2,,B4 Test Scores · #60
+Students,Notes - Ac.SAT 2,COLUMN,Test Scores,Notes - Ac.SAT 2,,B4 Test Scores · #61
+Students,TEST DATE - Ac.SAT 3,COLUMN,Test Scores,Test Date - Ac.SAT 3,,B4 Test Scores · #62
+Students,Composite Score - Ac.SAT 3,COLUMN,Test Scores,Composite Score - Ac.SAT 3,,B4 Test Scores · #63
+Students,Composite Percentile - Ac.SAT 3,COLUMN,Test Scores,Composite Percentile - Ac.SAT 3,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #64
+Students,Reading & Writing - Ac.SAT 3,COLUMN,Test Scores,Reading & Writing - Ac.SAT 3,,B4 Test Scores · #65
+Students,Math - Ac.SAT 3,COLUMN,Test Scores,Math - Ac.SAT 3,,B4 Test Scores · #66
+Students,Notes - Ac.SAT 3,COLUMN,Test Scores,Notes - Ac.SAT 3,,B4 Test Scores · #67
+Students,TEST DATE - Pr.ACT 1,COLUMN,Test Scores,Test Date - Pr.ACT 1,,B4 Test Scores · #68
+Students,Composite Score - Pr.ACT 1,COLUMN,Test Scores,Composite Score - Pr.ACT 1,,B4 Test Scores · #69
+Students,Composite Percentile - Pr.ACT 1,COLUMN,Test Scores,Composite Percentile - Pr.ACT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #70
+Students,English - Pr.ACT 1,COLUMN,Test Scores,English - Pr.ACT 1,,B4 Test Scores · #71
+Students,Math - Pr.ACT 1,COLUMN,Test Scores,Math - Pr.ACT 1,,B4 Test Scores · #72
+Students,Reading - Pr.ACT 1,COLUMN,Test Scores,Reading - Pr.ACT 1,,B4 Test Scores · #73
+Students,Science - Pr.ACT 1,COLUMN,Test Scores,Science - Pr.ACT 1,,B4 Test Scores · #74
+Students,Essay - Pr.ACT 1,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 1,COLUMN,Test Scores,Notes - Pr.ACT 1,,B4 Test Scores · #75
+Students,TEST DATE - Pr.ACT 2,COLUMN,Test Scores,Test Date - Pr.ACT 2,,B4 Test Scores · #76
+Students,Composite Score - Pr.ACT 2,COLUMN,Test Scores,Composite Score - Pr.ACT 2,,B4 Test Scores · #77
+Students,Composite Percentile - Pr.ACT 2,COLUMN,Test Scores,Composite Percentile - Pr.ACT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #78
+Students,English - Pr.ACT 2,COLUMN,Test Scores,English - Pr.ACT 2,,B4 Test Scores · #79
+Students,Math - Pr.ACT 2,COLUMN,Test Scores,Math - Pr.ACT 2,,B4 Test Scores · #80
+Students,Reading - Pr.ACT 2,COLUMN,Test Scores,Reading - Pr.ACT 2,,B4 Test Scores · #81
+Students,Science - Pr.ACT 2,COLUMN,Test Scores,Science - Pr.ACT 2,,B4 Test Scores · #82
+Students,Essay - Pr.ACT 2,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 2,COLUMN,Test Scores,Notes - Pr.ACT 2,,B4 Test Scores · #83
+Students,TEST DATE - Pr.ACT 3,COLUMN,Test Scores,Test Date - Pr.ACT 3,,B4 Test Scores · #84
+Students,Composite Score - Pr.ACT 3,COLUMN,Test Scores,Composite Score - Pr.ACT 3,,B4 Test Scores · #85
+Students,Composite Percentile - Pr.ACT 3,COLUMN,Test Scores,Composite Percentile - Pr.ACT 3,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #86
+Students,English - Pr.ACT 3,COLUMN,Test Scores,English - Pr.ACT 3,,B4 Test Scores · #87
+Students,Math - Pr.ACT 3,COLUMN,Test Scores,Math - Pr.ACT 3,,B4 Test Scores · #88
+Students,Reading - Pr.ACT 3,COLUMN,Test Scores,Reading - Pr.ACT 3,,B4 Test Scores · #89
+Students,Science - Pr.ACT 3,COLUMN,Test Scores,Science - Pr.ACT 3,,B4 Test Scores · #90
+Students,Essay - Pr.ACT 3,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 3,COLUMN,Test Scores,Notes - Pr.ACT 3,,B4 Test Scores · #91
+Students,TEST DATE - Pr.ACT 4,COLUMN,Test Scores,Test Date - Pr.ACT 4,,B4 Test Scores · #92
+Students,Composite Score - Pr.ACT 4,COLUMN,Test Scores,Composite Score - Pr.ACT 4,,B4 Test Scores · #93
+Students,Composite Percentile - Pr.ACT 4,COLUMN,Test Scores,Composite Percentile - Pr.ACT 4,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #94
+Students,English - Pr.ACT 4,COLUMN,Test Scores,English - Pr.ACT 4,,B4 Test Scores · #95
+Students,Math - Pr.ACT 4,COLUMN,Test Scores,Math - Pr.ACT 4,,B4 Test Scores · #96
+Students,Reading - Pr.ACT 4,COLUMN,Test Scores,Reading - Pr.ACT 4,,B4 Test Scores · #97
+Students,Science - Pr.ACT 4,COLUMN,Test Scores,Science - Pr.ACT 4,,B4 Test Scores · #98
+Students,Essay - Pr.ACT 4,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 4,COLUMN,Test Scores,Notes - Pr.ACT 4,,B4 Test Scores · #99
+Students,TEST DATE - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Score - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Percentile - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,English - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Math - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Reading - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Science - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Essay - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 5,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,TEST DATE - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Score - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Composite Percentile - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,English - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Math - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Reading - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Science - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,Essay - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Pr.ACT 6,LEGACY NOTE,Student Database,Legacy Note (Student),"Only if a value appears (empty in the October export; practice attempts 5–6 are not columns, Michelle 12/6)",B2 Students · #128
+Students,TEST DATE -Ac.ACT 1,COLUMN,Test Scores,Test Date - Ac.ACT 1,,B4 Test Scores · #100
+Students,Composite Score - Ac.ACT 1,COLUMN,Test Scores,Composite Score - Ac.ACT 1,,B4 Test Scores · #102
+Students,Composite Percentile - Ac.ACT 1,COLUMN,Test Scores,Composite Percentile - Ac.ACT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #103
+Students,English - Ac.ACT 1,COLUMN,Test Scores,English - Ac.ACT 1,,B4 Test Scores · #104
+Students,Math - Ac.ACT 1,COLUMN,Test Scores,Math - Ac.ACT 1,,B4 Test Scores · #105
+Students,Reading - Ac.ACT 1,COLUMN,Test Scores,Reading - Ac.ACT 1,,B4 Test Scores · #106
+Students,Science - Ac.ACT 1,COLUMN,Test Scores,Science - Ac.ACT 1,,B4 Test Scores · #107
+Students,Essay - Ac.ACT 1,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Ac.ACT 1,COLUMN,Test Scores,Notes - Ac.ACT 1,,B4 Test Scores · #108
+Students,TEST DATE - Ac.ACT 2,COLUMN,Test Scores,Test Date - Ac.ACT 2,,B4 Test Scores · #109
+Students,Composite Score - Ac.ACT 2,COLUMN,Test Scores,Composite Score - Ac.ACT 2,,B4 Test Scores · #111
+Students,Composite Percentile - Ac.ACT 2,COLUMN,Test Scores,Composite Percentile - Ac.ACT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #112
+Students,English - Ac.ACT 2,COLUMN,Test Scores,English - Ac.ACT 2,,B4 Test Scores · #113
+Students,Math - Ac.ACT 2,COLUMN,Test Scores,Math - Ac.ACT 2,,B4 Test Scores · #114
+Students,Reading - Ac.ACT 2,COLUMN,Test Scores,Reading - Ac.ACT 2,,B4 Test Scores · #115
+Students,Science - Ac.ACT 2,COLUMN,Test Scores,Science - Ac.ACT 2,,B4 Test Scores · #116
+Students,Essay - Ac.ACT 2,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Ac.ACT 2,COLUMN,Test Scores,Notes - Ac.ACT 2,,B4 Test Scores · #117
+Students,TEST DATE - Ac.ACT 3,COLUMN,Test Scores,Test Date - Ac.ACT 3,,B4 Test Scores · #118
+Students,Composite Score - Ac.ACT 3,COLUMN,Test Scores,Composite Score - Ac.ACT 3,,B4 Test Scores · #120
+Students,Composite Percentile - Ac.ACT 3,COLUMN,Test Scores,Composite Percentile - Ac.ACT 3,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #121
+Students,English - Ac.ACT 3,COLUMN,Test Scores,English - Ac.ACT 3,,B4 Test Scores · #122
+Students,Math - Ac.ACT 3,COLUMN,Test Scores,Math - Ac.ACT 3,,B4 Test Scores · #123
+Students,Reading - Ac.ACT 3,COLUMN,Test Scores,Reading - Ac.ACT 3,,B4 Test Scores · #124
+Students,Science - Ac.ACT 3,COLUMN,Test Scores,Science - Ac.ACT 3,,B4 Test Scores · #125
+Students,Essay - Ac.ACT 3,LEGACY NOTE,Student Database,Legacy Note (Student),,B2 Students · #128
+Students,Notes - Ac.ACT 3,COLUMN,Test Scores,Notes - Ac.ACT 3,,B4 Test Scores · #126
+Students,Test Date - Pr.PSAT 1,COLUMN,Test Scores,Test Date - Pr.PSAT 1,,B4 Test Scores · #127
+Students,Composite Score - Pr.PSAT 1,COLUMN,Test Scores,Composite Score - Pr.PSAT 1,,B4 Test Scores · #128
+Students,Composite Percentile - Pr.PSAT 1,COLUMN,Test Scores,Composite Percentile - Pr.PSAT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #129
+Students,Reading & Writing - Pr.PSAT 1,COLUMN,Test Scores,Reading & Writing - Pr.PSAT 1,,B4 Test Scores · #130
+Students,Math - Pr.PSAT 1,COLUMN,Test Scores,Math - Pr.PSAT 1,,B4 Test Scores · #131
+Students,Notes - Pr.PSAT 1,COLUMN,Test Scores,Notes - Pr.PSAT 1,,B4 Test Scores · #132
+Students,Test Date - Pr.PSAT 2,COLUMN,Test Scores,Test Date - Pr.PSAT 2,,B4 Test Scores · #133
+Students,Composite Score - Pr.PSAT 2,COLUMN,Test Scores,Composite Score - Pr.PSAT 2,,B4 Test Scores · #134
+Students,Composite Percentile - Pr.PSAT 2,COLUMN,Test Scores,Composite Percentile - Pr.PSAT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #135
+Students,Reading & Writing - Pr.PSAT 2,COLUMN,Test Scores,Reading & Writing - Pr.PSAT 2,,B4 Test Scores · #136
+Students,Math - Pr.PSAT 2,COLUMN,Test Scores,Math - Pr.PSAT 2,,B4 Test Scores · #137
+Students,Notes - Pr.PSAT 2,COLUMN,Test Scores,Notes - Pr.PSAT 2,,B4 Test Scores · #138
+Students,Test Date - Pr.PSAT 3,COLUMN,Test Scores,Test Date - Pr.PSAT 3,,B4 Test Scores · #139
+Students,Composite Score - Pr.PSAT 3,COLUMN,Test Scores,Composite Score - Pr.PSAT 3,,B4 Test Scores · #140
+Students,Composite Percentile - Pr.PSAT 3,COLUMN,Test Scores,Composite Percentile - Pr.PSAT 3,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #141
+Students,Reading & Writing - Pr.PSAT 3,COLUMN,Test Scores,Reading & Writing - Pr.PSAT 3,,B4 Test Scores · #142
+Students,Math - Pr.PSAT 3,COLUMN,Test Scores,Math - Pr.PSAT 3,,B4 Test Scores · #143
+Students,Notes - Pr.PSAT 3,COLUMN,Test Scores,Notes - Pr.PSAT 3,,B4 Test Scores · #144
+Students,Test Date - Ac.PSAT 1,COLUMN,Test Scores,Test Date - Ac.PSAT 1,,B4 Test Scores · #145
+Students,Composite Score - Ac.PSAT 1,COLUMN,Test Scores,Composite Score - Ac.PSAT 1,,B4 Test Scores · #146
+Students,Composite Percentile - Ac.PSAT 1,COLUMN,Test Scores,Composite Percentile - Ac.PSAT 1,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #147
+Students,Reading & Writing - Ac.PSAT 1,COLUMN,Test Scores,Reading & Writing - Ac.PSAT 1,,B4 Test Scores · #148
+Students,Math - Ac.PSAT 1,COLUMN,Test Scores,Math - Ac.PSAT 1,,B4 Test Scores · #149
+Students,Notes - Ac.PSAT 1,COLUMN,Test Scores,Notes - Ac.PSAT 1,,B4 Test Scores · #150
+Students,Test Date - Ac.PSAT 2,COLUMN,Test Scores,Test Date - Ac.PSAT 2,,B4 Test Scores · #151
+Students,Composite Score - Ac.PSAT 2,COLUMN,Test Scores,Composite Score - Ac.PSAT 2,,B4 Test Scores · #152
+Students,Composite Percentile - Ac.PSAT 2,COLUMN,Test Scores,Composite Percentile - Ac.PSAT 2,"Number (rule C24); a percentile text like '99th NRSP, 96th UP' also goes to that attempt's Notes",B4 Test Scores · #153
+Students,Reading & Writing - Ac.PSAT 2,COLUMN,Test Scores,Reading & Writing - Ac.PSAT 2,,B4 Test Scores · #154
+Students,Math - Ac.PSAT 2,COLUMN,Test Scores,Math - Ac.PSAT 2,,B4 Test Scores · #155
+Students,Notes - Ac.PSAT 2,COLUMN,Test Scores,Notes - Ac.PSAT 2,,B4 Test Scores · #156
+Students,Graduation Year (Please select June 1),COLUMN,Student Database,Graduation Year,,B2 Students · #8
+Students,Year Starting College (Please select August 31),COLUMN,College Planning,Year Starting College,,B5 College · #4
+Students,College Offer Accepted,COLUMN,College Planning,College Offer Accepted,,B5 College · #5
+Students,Major or Field of Study,COLUMN,College Planning,Major or Field of Study,,B5 College · #6
+Students,Enrolled in TC College Planning,COLUMN,College Planning,Enrolled in TC College Planning,,B5 College · #7
+Students,Imported College Bound Notes,COLUMN,College Planning,Imported College Bound Notes,,B5 College · #8
+Students,College Application 1,COLUMN,College Planning,College Application 1,,B5 College · #9
+Students,College Application 2,COLUMN,College Planning,College Application 2,,B5 College · #12
+Students,College Application 3,COLUMN,College Planning,College Application 3,,B5 College · #15
+Students,College Application 4,COLUMN,College Planning,College Application 4,,B5 College · #18
+Students,College Application 5,COLUMN,College Planning,College Application 5,,B5 College · #21
+Students,College Application 6,COLUMN,College Planning,College Application 6,,B5 College · #24
+Students,College Application 7,COLUMN,College Planning,College Application 7,,B5 College · #27
+Students,College Application 8,COLUMN,College Planning,College Application 8,,B5 College · #30
+Students,College Application 9,COLUMN,College Planning,College Application 9,,B5 College · #33
+Students,College Application 10,COLUMN,College Planning,College Application 10,,B5 College · #36
+Students,Application Notes 1,COLUMN,College Planning,Application Notes 1,,B5 College · #11
+Students,Application Notes 2,COLUMN,College Planning,Application Notes 2,,B5 College · #14
+Students,Application Notes 3,COLUMN,College Planning,Application Notes 3,,B5 College · #17
+Students,Application Notes 4,COLUMN,College Planning,Application Notes 4,,B5 College · #20
+Students,Application Notes 5,COLUMN,College Planning,Application Notes 5,,B5 College · #23
+Students,Application Notes 6,COLUMN,College Planning,Application Notes 6,,B5 College · #26
+Students,Application Notes 7,COLUMN,College Planning,Application Notes 7,,B5 College · #29
+Students,Application Notes 8,COLUMN,College Planning,Application Notes 8,,B5 College · #32
+Students,Application Notes 9,COLUMN,College Planning,Application Notes 9,,B5 College · #35
+Students,Application Notes 10,COLUMN,College Planning,Application Notes 10,,B5 College · #38
+Students,College 1,COLUMN,College Planning,College Offer 1,,B5 College · #40
+Students,College 2,COLUMN,College Planning,College Offer 2,,B5 College · #41
+Students,College 3,COLUMN,College Planning,College Offer 3,,B5 College · #42
+Students,College 4,COLUMN,College Planning,College Offer 4,,B5 College · #43
+Students,College 5,COLUMN,College Planning,College Offer 5,,B5 College · #44
+Students,Scholarship 1,COLUMN,College Planning,Scholarship 1,,B5 College · #47
+Students,Scholarship 2,COLUMN,College Planning,Scholarship 2,,B5 College · #50
+Students,Scholarship 3,COLUMN,College Planning,Scholarship 3,,B5 College · #53
+Students,Scholarship 4,COLUMN,College Planning,Scholarship 4,,B5 College · #56
+Students,Scholarship 5,COLUMN,College Planning,Scholarship 5,,B5 College · #59
+Students,Value 1,COLUMN,College Planning,Scholarship Value 1,,B5 College · #48
+Students,Value 2,COLUMN,College Planning,Scholarship Value 2,,B5 College · #51
+Students,Value 3,COLUMN,College Planning,Scholarship Value 3,,B5 College · #54
+Students,Value 4,COLUMN,College Planning,Scholarship Value 4,,B5 College · #57
+Students,Value 5,COLUMN,College Planning,Scholarship Value 5,,B5 College · #60
+Students,(OLD) How did you first hear about us?,COLUMN,Leads Pipeline,Source - How did you first hear about us?,,B1 Leads · #30
+Students,(OLD) Other - How did you first hear about us,COLUMN,Leads Pipeline,Source - Other Detail,,B1 Leads · #31
+Students,(OLD) Imported Marketing Source,COLUMN,Leads Pipeline,Source Details,,B1 Leads · #32
+Students,(OLD) Referrer Details,COLUMN,Leads Pipeline,Referred By,,B1 Leads · #33
+Students,(OLD) Inquiry Method,COLUMN,Leads Pipeline,Inquiry Method,,B1 Leads · #29
+Students,(OLD) Name of Referrer,COLUMN,Leads Pipeline,Referred By,,B1 Leads · #33
+Students,Image Consent,COLUMN,Student Database,Photo Permission,,B2 Students · #18
+Students,Date of Review,NOT MIGRATED,,,,7 LEGACY & SKIP
+Students,Application 1,COLUMN,College Planning,Admission Type 1,,B5 College · #10
+Students,Application 2,COLUMN,College Planning,Admission Type 2,,B5 College · #13
+Students,Application 3,COLUMN,College Planning,Admission Type 3,,B5 College · #16
+Students,Application 4,COLUMN,College Planning,Admission Type 4,,B5 College · #19
+Students,Application 5,COLUMN,College Planning,Admission Type 5,,B5 College · #22
+Students,Application 6,COLUMN,College Planning,Admission Type 6,,B5 College · #25
+Students,Application 7,COLUMN,College Planning,Admission Type 7,,B5 College · #28
+Students,Application 8,COLUMN,College Planning,Admission Type 8,,B5 College · #31
+Students,Application 9,COLUMN,College Planning,Admission Type 9,,B5 College · #34
+Students,Application 10,COLUMN,College Planning,Admission Type 10,,B5 College · #37

@@ -1,0 +1,45 @@
+{
+  "name": "Grade Level",
+  "what_it_holds": "A grade: Pre-Kindergarten … 12, College …, Other.",
+  "source_of_the_list": "Student Database board labels (guide B2)",
+  "checked_columns": [
+    {
+      "file": "Students",
+      "column": "Grade Level",
+      "mode": "strict"
+    },
+    {
+      "file": "Pipelines",
+      "column": "Web Inquiry - Grade levels",
+      "mode": "detect"
+    }
+  ],
+  "monday_columns": [
+    "Leads Pipeline — Subitems · Grade Level",
+    "Student Database · Grade Level"
+  ],
+  "values": [
+    "Pre-Kindergarten",
+    "Kindergarten",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "College Freshman",
+    "College Sophomore",
+    "College Junior",
+    "College Senior",
+    "College Graduate",
+    "Other"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

@@ -1,0 +1,87 @@
+"COMMON RULES — used by many columns (B1–B5 refer to them as C1, C2 …)",,,
+"MUST FOLLOW. The rows in B1–B5 refer to these rules (C1, C2 …). If a column rule in B1–B5 says something different, the column rule wins.",,,
+#,Rule,Do exactly this,Example
+C1,Read as text,"Read every export column as text (no automatic type conversion), except real Excel date cells which you convert to dates.","pandas.read_excel(f, dtype=str)"
+C2,Tidy text,"Trim spaces. Remove ''. Replace non-breaking spaces with normal spaces. Repair broken characters (text saved as UTF-8 but read as Windows-1252), e.g. with Python ftfy or text.encode('cp1252').decode('utf-8') when it applies.",'childâ€™s' → 'child’s'
+C3,Phones,"Digits only. 10 digits → '+1' + digits. 11 digits starting with 1 → '+' + digits. Anything else → load the digits as they are; if Monday rejects it, put it in the Legacy Note as '<column name>: <value>' and log INVALID_FORMAT.",17033109575 → +17033109575
+C4,Dates,"Excel date → keep the date. Text 'M-D-YYYY hh:mm AM (EDT)' → the date part. Unix seconds (only Contacts 'Date Added (Unix)') → convert with time zone America/New_York, keep the date. Send to Monday as YYYY-MM-DD. A date Monday rejects → Legacy Note + log.",'6-10-2025 06:48 PM (EDT)' → 2025-06-10
+C5,Bulk-import dates,"Ontraport stamped imported records with the import date, which is NOT a real date for the family. Contacts and Students 'Date Added' on 2021-05-10 or 2021-05-17, and Pipelines 'Date Added' on 2022-04-07, are bulk-import dates. Only rules that mention C5 care about this.",
+C6,Date inside Calendly text,"In Pipelines 'Calendly Booking Details' take the text after 'Date/Time :' on the first line. It contains either 'M/D/YYYY' or 'Monthname D, YYYY'. Use that date. Not found → no date.",'Date/Time : 2/06/2023 12PM' → 2023-02-06
+C7,Family / students / pipelines,"RECORD IDs: Contacts → 'Contact ID'. Pipelines → 'ID'. Students → 'ID'. (Every file also has 'Unique ID': never use it for matching.)
+FAMILY NUMBER of a Pipelines or Students row = the number before the first ':' in its 'Primary Contact' column. Pipelines and Students have NO 'Contact ID' column.
+• THE FAMILY = one Contacts row.
+• THE FAMILY'S PIPELINES = all Pipelines rows whose FAMILY NUMBER = that row's Contacts 'Contact ID'.
+• THE FAMILY'S STUDENTS = all Students rows whose FAMILY NUMBER = that row's Contacts 'Contact ID'.
+• THE STUDENT'S FAMILY = the Contacts row whose 'Contact ID' = the student's FAMILY NUMBER.
+• FAMILY NUMBER 0, or a number that is not a Contacts 'Contact ID' → orphan (C19).
+Whenever a rule says 'the family's students', 'the family's pipelines' or 'the student's family', it means exactly this.",Students 'Primary Contact' = '3863: Monique Reynolds (…)' → FAMILY NUMBER 3863 → the family is the Contacts row with 'Contact ID' 3863; all Students rows with FAMILY NUMBER 3863 are her children.
+C8,Family copies,"Many family values exist on the Contact AND as copies on Pipelines/Students. The Contact value always wins. Copies are used only if the Contact value is blank (Pipelines first, then Students). If both are filled and different → keep the Contact value, log CONFLICT.",
+C9,Several pipelines,"A family with several pipelines gets ONE Leads item. 'Latest pipeline' = the one with the latest Pipelines 'Date & Time Initiated' (if blank: latest Pipelines 'Date Added'). Stage, dates and single values come from the latest pipeline; if it is blank there, use the next latest that has a value.",
+C10,Yes / No → checkbox / status,Checkbox: 'Yes' or 'Y' → checked; anything else → not checked. Yes/No status columns: copy 'Yes' / 'No' as labels.,
+C11,Multi-choice,Split on commas that are NOT inside brackets ( ). Trim each part. Map each part to a label. Remove duplicates.,"'Prepay (64 hours),Prepay (96 hours)' → 2 labels"
+C12,Labels,"If the value equals a label (ignore upper/lower case) → use the label. If a column's labels say 'plus any other value found in the export' or 'every distinct value', create those labels BEFORE loading. Otherwise a value that is not a label → leave the column blank, write '<Ontraport field name>: <value>' in the Legacy Note, log UNKNOWN_VALUE.",
+C13,People columns,Only Monday users can be put in People columns. Map names to user IDs with Bilal's user list (tab 9). 'Michelle Scott' / 'Michelle' = Michelle. Any other name → leave empty (the name is kept in the matching '(Legacy)' text column or Legacy Note). In TEST: leave all People columns empty.,
+C14,New IDs,"Account ID: 'A-' + 6 digits (A-000001 …), one per Leads item, ordered by the Leads column 'Lead Created Date' (B1 #16; oldest first; same date → lower Contacts 'Contact ID' first; 'Family unknown' items have no Contact ID → after the others with the same date, lower Pipelines/Students 'ID' first). Student ID: 'S-' + 6 digits, one per Student Database item, ordered by Students 'Enrolled' (if blank: Students 'First Day'; if both blank: last), same date → lower Students 'ID' first. Never change an ID once loaded.","A-000001, S-000001"
+C15,Legacy Note,"Long Text column holding old values that have no column of their own. One line per NON-BLANK value: '<Label>: <value>'. Use the lines and labels in tab 7, in that order. Skip blanks. Separate lines with a line break.","Title: Mrs.
+TCM Entry #: 185"
+C16,Notes → Updates,"Old notes become Monday UPDATES (posts in the item's Updates panel), not columns. Work record by record:
+1) 'All Notes': split the cell on the separator line between notes (the dash line you add when you create the export — use the same one in all 3 files). Split 'Note Author', 'Note Created Date' and 'Note Type' the same way. If all four give the same number of parts: part 1 of All Notes belongs to part 1 of the other three, and so on → one Update per part. If the numbers differ: post the whole All Notes cell as ONE Update with the header '[Ontraport notes]' and log NOTES_NOT_SPLIT.
+2) 'Last Note', 'TCM …' and 'MCL Imported Notes': see the NOTES TABLE below this list — it says for each field when to post it and how.
+3) Never post the same text twice on the same item (compare ignoring spaces, line breaks and upper/lower case).
+4) Post oldest first, so the newest ends on top. Updates without a date go first.
+5) Where to post: Contacts + Pipelines notes → the family's Leads item. Students notes → the student's Student Database item, or the student's subitem if the student never enrolled.
+6) Never cut text. If Monday rejects a long Update, split it into parts and add '(1/2)', '(2/2)' to the header.",See the format examples in the NOTES TABLE.
+C17,STAGE MAP,See the table below this list.,
+C18,Not migrated records,"The 2 Contacts rows with 'Family Status' = 'Partner' are not loaded (with their pipelines/students, if any). Log them as EXCLUDED. Every other record IS loaded.",
+C19,No family (orphans),"A Pipelines or Students row whose FAMILY NUMBER (C7) is 0 or is not a Contacts 'Contact ID' gets its OWN Leads item, Stage = Needs Review, log NO_FAMILY_MATCH.
+• Orphan Students row → item name 'Family unknown – ' + Students 'First Name' + ' ' + 'Last Name' (both blank: 'Family unknown – Student ' + Students 'ID'). The student goes under it as its subitem.
+• Orphan Pipelines row → item name 'Family unknown – Pipeline ' + Pipelines 'ID' (orphan pipelines have no name in the export). The pipeline's values fill that item exactly like a family's pipeline (C9 with one pipeline).",
+C20,Never-enrolled students,Students with Student Status Lead / Lost / Gameplan / Trial or Assessment get only a subitem. Their values that belong to Student Database columns → write them in the SUBITEM's Legacy Note as '<Student Database column name>: <value>'. Their notes → Updates on the subitem (C16).,Allergies: peanuts
+C21,Old Ontraport links,Links to tutoringclub.pages.ontraport.net only go into the columns named '(Legacy)'.,
+C22,Very long text,"Monday Text / Long Text columns hold about 2,000 characters. If a value is longer (e.g. 96 'PL: Student Concerns / Needs', 2 Students 'Notes'): write the first 1,900 characters + ' … (full text in Updates)' in the column, and post the FULL text as an Update on the same item, starting '[<Monday column name> — full text]'. Never cut text without doing this.",
+,,,
+"C17 · STAGE MAP for the Leads 'Stage' column — rows 1–18: check top to bottom, the FIRST match wins. Then always apply row 19. In rows 3–12, 'Pipeline Stage' and 'Pipeline Status' are the Pipelines columns of the family's LATEST pipeline (rule C9).",,,
+#,If …,… then Stage =,Note
+1,Orphan item (C19),Needs Review,
+2,Contacts 'Family Status' = 'Event Visitor',Event Visitor,
+3,"'Pipeline Stage' = 'Enrolled', or 'Pipeline Status' = 'Closed - Won'",Enrolled,
+4,'Pipeline Stage' = 'Delayed enrollment',Maybe Later,
+5,"'Pipeline Stage' = 'Did not proceed', or 'Pipeline Status' = 'Closed - Lost'",Dead,
+6,'Pipeline Stage' = 'Gameplan meeting' AND 'Pipeline Status' = 'Done',Results Meeting Completed – Decision Pending,
+7,'Pipeline Stage' = 'Gameplan meeting' (any other 'Pipeline Status'),Results Meeting Scheduled,
+8,"'Pipeline Stage' = 'Assessment', 'Practice test' or 'Trial hour' AND 'Pipeline Status' = 'Done'",Evaluation Completed – Results Meeting Not Yet Scheduled,
+9,"'Pipeline Stage' = 'Assessment', 'Practice test' or 'Trial hour' (any other 'Pipeline Status')",Evaluation Scheduled,"If the family's Leads 'Evaluation Date(s)' (earliest Students 'Assessment 1', else 'Assessment 1 old', among the family's students) is before the migration day → 'Evaluation Completed – Results Meeting Not Yet Scheduled' instead."
+10,'Pipeline Stage' = 'Inquiry Qualified',Inquiry Completed,
+11,'Pipeline Stage' = 'Lead call (Booked In)',Inquiry Call Booked,
+12,'Pipeline Stage' = 'Inbound lead (Not booked)',Lead,
+13,"The family has no pipeline, or no pipeline with a 'Pipeline Stage': use Contacts 'Pipeline Stage' + Contacts 'Pipeline Status' with rows 3–12",(as above),
+14,Still nothing: Contacts 'Sales Stage' = 'Qualified Lead' / 'New Prospect' / 'Closed - Won',Inquiry Completed / Lead / Enrolled,
+15,"Still nothing: any of the family's Students rows has 'Student Status' = 'Current Student' / 'Past Student' / 'Graduate', or Contacts 'Family Status' = 'Current' / 'Past'",Enrolled,
+16,Still nothing: Contacts 'Family Status' = 'Lost',Dead,
+17,Still nothing: Contacts 'Family Status' = 'Inquiry',Inquiry Completed,
+18,Still nothing (Contacts 'Family Status' = 'Lead' or blank),Lead,
+19,"LAST CHECK, after rows 1–18 have given a Stage: the Stage found is Lead, Inquiry Call Booked, Inquiry Completed, Evaluation Scheduled, Evaluation Completed – Results Meeting Not Yet Scheduled, Results Meeting Scheduled or Results Meeting Completed – Decision Pending, AND the family's LAST ACTIVITY DATE is more than 60 days before the day you run the migration",Aged Prospect,"LAST ACTIVITY DATE = the latest of: Contacts 'Last Activity'; Pipelines 'Last Activity' of the family's pipelines; Students 'Last Activity' of the family's students; Pipelines 'Date & Time Initiated' and Pipelines 'Date Added' of the family's pipelines (ignore 'Date Added' = 2022-04-07, rule C5); every date inside the stacked 'Note Created Date' cells of the family's Contacts, Pipelines and Students rows. None found → Contacts 'Date Added (Unix)' (rule C4). Write this date in the Leads column 'Aged Date'. About 625 of 631 families in the October export."
+,"Always also write the Legacy Note line 'Pipeline (Ontraport): <Stage> / <Status>' for every pipeline of the family (Stage = Pipelines 'Pipeline Stage', Status = Pipelines 'Pipeline Status').",,
+,,,
+"C16 · NOTES TABLE — what to post as Updates, field by field (compare texts ignoring spaces, line breaks and case)",,,
+#,File → field,Post it when …  (counts = October export),The Update looks like this
+1,"Contacts → All Notes
+Pipelines → All Notes
+Students → All Notes","Always. Split into single notes first (C16 step 1). One Update per note. The header uses the matching part of 'Note Created Date' (date only), 'Note Author' and 'Note Type'. If one of the three is empty, leave it out of the header.","[10 Jun 2025 · Michelle Scott · Call]
+Spoke with mom about Algebra 2. She wants to start after finals."
+2,Contacts → MCL Imported Notes,Always (260 records; none of them is in All Notes).,"[MCL import]
+14yo sister"
+3,Contacts → TCM Import Notes,Only if the text is NOT already inside the same contact's All Notes (4 of 60).,"[TCM import]
+Chose alternate program for summer"
+4,Pipelines → TCM Import Notes,Only if the text is NOT already inside the same pipeline's All Notes (33 of 64).,"[TCM import]
+Aunt: Monica Behn"
+5,Pipelines → TCM Import All Notes,Only if the text is NOT already inside the same pipeline's All Notes (0 of 24 today).,"[TCM import]
+Original Web Inquiry 1/30/2022 2:10 PM EDT"
+6,Pipelines → TCM Last Notes,Only if the text is NOT inside the pipeline's All Notes and NOT inside its TCM Import All Notes (0 of 17 today).,"[TCM import]
+<text>"
+7,Students → TCM Imported Notes,Only if the text is NOT already inside the same student's All Notes (1 of 201).,"[TCM import]
+wanted help with Junior yr Quantitative Reasoning course"
+8,"Pipelines → Last Note
+Students → Last Note","Only if the text is NOT already inside the same record's All Notes (2 of 568 pipelines, 3 of 717 students).","[Last note]
+<text>"
+9,Note Date Modified (all files),Never. Not used.,

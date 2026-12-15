@@ -1,0 +1,95 @@
+LEGACY NOTE lines + columns NOT migrated,,,,
+"Legacy Note: write each line only if the value is not blank, in this order (rule C15). Dates in these lines are written MM/DD/YYYY (rule C15).",,,,
+Board / column,#,"Source (export column, file)",Write this line,When
+LEADS PIPELINE → 'Legacy Note (Family)',,,,
+Leads,1,Family Status (Contacts),Family Status (Ontraport): <value>,Always (if not blank).
+Leads,2,"'Pipeline Stage' + 'Pipeline Status' (Pipelines, every pipeline of the family; if the family has no pipeline: Contacts 'Pipeline Stage' + 'Pipeline Status')",Pipeline (Ontraport): <Stage> / <Status>,One line per pipeline.
+Leads,3,Title (Contacts),Title: <value>,Only when 'Occupation' is filled (otherwise Title goes into Primary Occupation).
+Leads,4,Title (2) (Contacts),Title (2): <value>,
+Leads,5,Preferred Communication; Preferred Communication (2) (Contacts),Preferred Communication: <value>  /  Preferred Communication (2): <value>,
+Leads,6,Team Assist (Pipelines),Team Assist: <value>,Distinct values of the family's pipelines.
+Leads,7,Calendly Booking Details (Pipelines),Calendly Booking Details: <full text>,One line per pipeline (text may span lines).
+Leads,8,Who else attended / visited? (Check all that apply): (Pipelines),Other Staff Attending: <name>,Only names that are NOT Monday users (today: Amber).
+Leads,9,TCM Entry Number (Pipelines + Students of the family),"TCM Entry #: <numbers, comma-separated>",
+Leads,10,Duration of Next Steps Meeting (Pipelines); PL: Duration of Next Steps Meeting (Students),Next Steps Duration: <value>,
+Leads,11,Date Modified (Contacts),Date Modified (Ontraport): <date>,
+Leads,12,Date Modified (Pipelines),Pipeline Date Modified (Ontraport): <date>,Latest pipeline.
+Leads,13,Student Full Name (Contacts),Student Full Name (Ontraport): <value>,
+Leads,14,Contact Tags (Contacts),Contact Tags (Ontraport): <tags>,Only for families WITHOUT a Family Database item (they get the tags in the Family Database column instead).
+Leads,15,Preferred Start Date (Pipelines),Preferred Start Date: <date>,Latest pipeline that has one (17 today).
+Leads,16,Did Not Enroll (Students),Did Not Enroll: <date>,Only when it was used to fill 'Dead Date'.
+Leads,17,Web Inquiry - Best time to call; Web Inquiry - Best time to call (old) (Pipelines),Best Time to Call (Ontraport): <text>,Only when no morning / afternoon / evening / night word is found (see B1 'Best Time to Call').
+Leads,18,Package Agreed (old) (Pipelines),Package Agreed (old): <value>,Only when 'Package Purchased' is also filled and different (2 pipelines today).
+Leads,19,"Every Pipelines column that fills a ONE-value Leads column, from the family's OLDER pipelines (rule C9)",Older pipeline <Pipelines ID> – <export column>: <value>,Only when the older value is not blank and differs from the value loaded.
+Leads,20,"Any value with no label (C12), phone/date Monday rejected (C3, C4), any value left out by rule C25",<Ontraport field name>: <value>,When it happens.
+LEADS SUBITEM → 'Legacy Note (Student)',,,,
+Subitem,1,First TLC Meeting; First TLC Meeting Duration; First TLC Meeting Duration (text) (Students),First TLC Meeting: <date> (<duration>),
+Subitem,2,Student Database fields of a student who NEVER enrolled (C20),<Student Database column name>: <value>,Only for never-enrolled students.
+Subitem,3,Any value with no label (C12) or left out by rule C25,<Ontraport field name>: <value>,When it happens.
+STUDENT DATABASE → 'Legacy Note (Student)',,,,
+Student Database,1,First TLC Meeting; First TLC Meeting Duration; First TLC Meeting Duration (text) (Students),First TLC Meeting: <date> (<duration>),Same line as on the subitem.
+Student Database,2,Student Success Coach; Academic Coach (Students),Success Coach (former): <name>,Distinct names (all are former staff).
+Student Database,3,Program / Subject (Students),Program / Subject: <value>,
+Student Database,4,Program Start Date (Students),Program Start Date: <date>,
+Student Database,5,Student Identifier (Students),Student Identifier (Ontraport): <value>,
+Student Database,6,Date Modified (Students),Date Modified (Ontraport): <date>,
+Student Database,7,Date Added (Students),Date Added (Ontraport): <date>,
+Student Database,8,Date Student Added (Students),Date Student Added (Ontraport): <date>,
+Student Database,9,Student Tags (Students),Student Tags (Ontraport): <tags>,Only tags removed after Michelle's tag review (today none: all tags are kept as labels).
+Student Database,10,Essay - Ac.ACT 1; Essay - Ac.ACT 2; Essay - Ac.ACT 3 (Students),"ACT Essay (actual, attempt <n>): <score>",Only scores above 0.
+Student Database,11,Essay - Pr.ACT 1; Essay - Pr.ACT 2; Essay - Pr.ACT 3; Essay - Pr.ACT 4; Essay - Pr.ACT 5; Essay - Pr.ACT 6 (Students),"ACT Essay (practice, attempt <n>): <score>",Only scores above 0.
+Student Database,12,Pronouns (Students),Pronouns: <original value>,Only when the value was mapped to 'Other' (B2 'Pronouns').
+Student Database,13,The 28 practice-attempt 5–6 columns ('TEST DATE - Pr.SAT 5' … 'Notes - Pr.ACT 6') (Students),<export column>: <value>,"Only if a value appears (none in the October export; these attempts are not columns, Michelle 12/6)."
+Student Database,14,Any value with no label (C12) or left out by rule C25,<Ontraport field name>: <value>,When it happens.
+,,,,
+"NOT MIGRATED — never load these columns. But if a column marked 'Always empty', 'Always No' or 'Empty test field' HAS a value in a later export: write '<export column>: <value>' in that record's Legacy Note and log UNKNOWN_VALUE (check 20, tab 8).",,,,
+File,#,Export column,Why,
+Contacts,1,Deceased,Always 'No'.,
+Contacts,2,Fax,Always empty.,
+Contacts,3,Fax (2),Always empty.,
+Contacts,4,Date Modified (Unix),"Same date as the readable column, in Unix seconds.",
+Contacts,5,Last Activity (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,6,Date & Time Initiated (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,7,Imported Marketing Source,Always empty.,
+Pipelines,8,Date & Time of Next Steps (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,9,"""If applicable, who was missing? (Check all that apply):""",Always empty (form heading).,
+Pipelines,10,Date & Time Completed (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,11,Automations,Ontraport system field.,
+Pipelines,12,TCM Lead Number,Not needed (1 record).,
+Pipelines,13,Unique ID,Second Ontraport key. Write it in the crosswalk only.,
+Pipelines,14,Date Modified (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,15,Date Added (Unix),"Same date as the readable column, in Unix seconds.",
+Pipelines,16,Last Activity (Unix),"Same date as the readable column, in Unix seconds.",
+Students,17,Family Imported Marketing Source,Always empty.,
+Students,18,Start Date 8,Always empty.,
+Students,19,Start Date 9,Always empty.,
+Students,20,Start Date 10,Always empty.,
+Students,21,End Date 8,Always empty.,
+Students,22,End Date 9,Always empty.,
+Students,23,End Date 10,Always empty.,
+Students,24,Reason Left 8,Always empty.,
+Students,25,Reason Left 9,Always empty.,
+Students,26,Reason Left 10,Always empty.,
+Students,27,Assessment 1 (Unix),"Same date as the readable column, in Unix seconds.",
+Students,28,Assessment 2 (Unix),"Same date as the readable column, in Unix seconds.",
+Students,29,Assessment 3 Type,Always empty.,
+Students,30,Assessment 3,Always empty.,
+Students,31,Assessment 3 (Unix),"Same date as the readable column, in Unix seconds.",
+Students,32,Assessment 4 Type,Always empty.,
+Students,33,Assessment 4,Always empty.,
+Students,34,Assessment 4 (Unix),"Same date as the readable column, in Unix seconds.",
+Students,35,Assessment 3 old,Always empty.,
+Students,36,Assessment 4 old,Always empty.,
+Students,37,Game Plan Meeting (Unix),"Same date as the readable column, in Unix seconds.",
+Students,38,First TLC Meeting (Unix),"Same date as the readable column, in Unix seconds.",
+Students,39,PL: Date & Time of Next Steps (Unix),"Same date as the readable column, in Unix seconds.",
+Students,40,Automations,Ontraport system field.,
+Students,41,Link with pipeline,"Internal Ontraport link key. Not needed (families are joined with Primary Contact, rule C7).",
+Students,42,Owner,"Ontraport record owner, not a real assignment.",
+Students,43,Date Modified (Unix),"Same date as the readable column, in Unix seconds.",
+Students,44,Date Added (Unix),"Same date as the readable column, in Unix seconds.",
+Students,45,Last Activity (Unix),"Same date as the readable column, in Unix seconds.",
+Students,46,New Pipeline,Always 'No'.,
+Students,47,Student Pipeline relationship ID,"Internal Ontraport link key. Not needed (families are joined with Primary Contact, rule C7).",
+Students,48,!Test for ticket 656999,Empty test field.,
+Students,49,Date of Review,Always empty.,

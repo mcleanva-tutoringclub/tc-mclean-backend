@@ -1,0 +1,189 @@
+B4 — Test Scores,,,,,,,,,
+"Item = 1 student with any test value (13 in the October export, 3 of them never enrolled).   One row = one Monday column, left → right.",,,,,,,,,
+#,Monday column (exact name),Type,How,Labels (exact),Settings,Source — export column(s) (file),What to do,What this field is,View(s) — saved views that show this column
+1,Item Name (Student),Item name,COPY,,Built-in item name column (rename its title).,First Name; Last Name (Students),Students 'First Name' + ' ' + 'Last Name'.,"One item per student with ANY test value (a date, a score above 0, a percentile or a note) in any Pr./Ac. test column.",All Tests · SAT · ACT · PSAT
+2,Student,Connect Boards,LINK,,Partner of K5.,,Link to the student's Student Database item. If the student never enrolled (no Student Database item): leave empty and log NO_STUDENT_DB.,,All Tests · SAT · ACT · PSAT
+3,Student Status,Mirror,MIRROR,,Mirror: through 'Student' show 'Status',Student Database 'Status',Load nothing.,,All Tests · SAT · ACT · PSAT
+4,Student ID,Mirror,MIRROR,,Mirror: through 'Student' show 'Student ID','Student ID' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+5,Grade Level,Mirror,MIRROR,,Mirror: through 'Student' show 'Grade Level','Grade Level' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+6,Graduation Year,Mirror,MIRROR,,Mirror: through 'Student' show 'Graduation Year','Graduation Year' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+7,Upcoming SAT Date,Mirror,MIRROR,,Mirror: through 'Student' show 'Upcoming SAT Date','Upcoming SAT Date' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+8,Upcoming ACT Date,Mirror,MIRROR,,Mirror: through 'Student' show 'Upcoming ACT Date','Upcoming ACT Date' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+9,Upcoming PSAT Date,Mirror,MIRROR,,Mirror: through 'Student' show 'Upcoming PSAT Date','Upcoming PSAT Date' on Student Database,Load nothing.,,All Tests · SAT · ACT · PSAT
+10,Latest SAT Score,Numbers,CALCULATE,,,TEST DATE - Ac.SAT 1; Composite Score - Ac.SAT 1; TEST DATE - Ac.SAT 2; Composite Score - Ac.SAT 2; TEST DATE - Ac.SAT 3; Composite Score - Ac.SAT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE - Ac.SAT 1' + 'Composite Score - Ac.SAT 1' · #2 'TEST DATE - Ac.SAT 2' + 'Composite Score - Ac.SAT 2' · #3 'TEST DATE - Ac.SAT 3' + 'Composite Score - Ac.SAT 3'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · SAT
+11,Latest SAT Date,Date,CALCULATE,,,TEST DATE - Ac.SAT 1; Composite Score - Ac.SAT 1; TEST DATE - Ac.SAT 2; Composite Score - Ac.SAT 2; TEST DATE - Ac.SAT 3; Composite Score - Ac.SAT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE - Ac.SAT 1' + 'Composite Score - Ac.SAT 1' · #2 'TEST DATE - Ac.SAT 2' + 'Composite Score - Ac.SAT 2' · #3 'TEST DATE - Ac.SAT 3' + 'Composite Score - Ac.SAT 3'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · SAT
+12,Best SAT Score,Numbers,CALCULATE,,,TEST DATE - Ac.SAT 1; Composite Score - Ac.SAT 1; TEST DATE - Ac.SAT 2; Composite Score - Ac.SAT 2; TEST DATE - Ac.SAT 3; Composite Score - Ac.SAT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE - Ac.SAT 1' + 'Composite Score - Ac.SAT 1' · #2 'TEST DATE - Ac.SAT 2' + 'Composite Score - Ac.SAT 2' · #3 'TEST DATE - Ac.SAT 3' + 'Composite Score - Ac.SAT 3'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · SAT
+13,Best SAT Date,Date,CALCULATE,,,TEST DATE - Ac.SAT 1; Composite Score - Ac.SAT 1; TEST DATE - Ac.SAT 2; Composite Score - Ac.SAT 2; TEST DATE - Ac.SAT 3; Composite Score - Ac.SAT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE - Ac.SAT 1' + 'Composite Score - Ac.SAT 1' · #2 'TEST DATE - Ac.SAT 2' + 'Composite Score - Ac.SAT 2' · #3 'TEST DATE - Ac.SAT 3' + 'Composite Score - Ac.SAT 3'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · SAT
+14,Latest ACT Score,Numbers,CALCULATE,,,TEST DATE -Ac.ACT 1; Composite Score - Ac.ACT 1; TEST DATE - Ac.ACT 2; Composite Score - Ac.ACT 2; TEST DATE - Ac.ACT 3; Composite Score - Ac.ACT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE -Ac.ACT 1' + 'Composite Score - Ac.ACT 1' · #2 'TEST DATE - Ac.ACT 2' + 'Composite Score - Ac.ACT 2' · #3 'TEST DATE - Ac.ACT 3' + 'Composite Score - Ac.ACT 3'. Note: the attempt 1 date header has NO space after the dash: 'TEST DATE -Ac.ACT 1'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · ACT
+15,Latest ACT Date,Date,CALCULATE,,,TEST DATE -Ac.ACT 1; Composite Score - Ac.ACT 1; TEST DATE - Ac.ACT 2; Composite Score - Ac.ACT 2; TEST DATE - Ac.ACT 3; Composite Score - Ac.ACT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE -Ac.ACT 1' + 'Composite Score - Ac.ACT 1' · #2 'TEST DATE - Ac.ACT 2' + 'Composite Score - Ac.ACT 2' · #3 'TEST DATE - Ac.ACT 3' + 'Composite Score - Ac.ACT 3'. Note: the attempt 1 date header has NO space after the dash: 'TEST DATE -Ac.ACT 1'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · ACT
+16,Best ACT Score,Numbers,CALCULATE,,,TEST DATE -Ac.ACT 1; Composite Score - Ac.ACT 1; TEST DATE - Ac.ACT 2; Composite Score - Ac.ACT 2; TEST DATE - Ac.ACT 3; Composite Score - Ac.ACT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE -Ac.ACT 1' + 'Composite Score - Ac.ACT 1' · #2 'TEST DATE - Ac.ACT 2' + 'Composite Score - Ac.ACT 2' · #3 'TEST DATE - Ac.ACT 3' + 'Composite Score - Ac.ACT 3'. Note: the attempt 1 date header has NO space after the dash: 'TEST DATE -Ac.ACT 1'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · ACT
+17,Best ACT Date,Date,CALCULATE,,,TEST DATE -Ac.ACT 1; Composite Score - Ac.ACT 1; TEST DATE - Ac.ACT 2; Composite Score - Ac.ACT 2; TEST DATE - Ac.ACT 3; Composite Score - Ac.ACT 3 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'TEST DATE -Ac.ACT 1' + 'Composite Score - Ac.ACT 1' · #2 'TEST DATE - Ac.ACT 2' + 'Composite Score - Ac.ACT 2' · #3 'TEST DATE - Ac.ACT 3' + 'Composite Score - Ac.ACT 3'. Note: the attempt 1 date header has NO space after the dash: 'TEST DATE -Ac.ACT 1'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · ACT
+18,Latest PSAT Score,Numbers,CALCULATE,,,Test Date - Ac.PSAT 1; Composite Score - Ac.PSAT 1; Test Date - Ac.PSAT 2; Composite Score - Ac.PSAT 2 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'Test Date - Ac.PSAT 1' + 'Composite Score - Ac.PSAT 1' · #2 'Test Date - Ac.PSAT 2' + 'Composite Score - Ac.PSAT 2'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · PSAT
+19,Latest PSAT Date,Date,CALCULATE,,,Test Date - Ac.PSAT 1; Composite Score - Ac.PSAT 1; Test Date - Ac.PSAT 2; Composite Score - Ac.PSAT 2 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'Test Date - Ac.PSAT 1' + 'Composite Score - Ac.PSAT 1' · #2 'Test Date - Ac.PSAT 2' + 'Composite Score - Ac.PSAT 2'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · PSAT
+20,Best PSAT Score,Numbers,CALCULATE,,,Test Date - Ac.PSAT 1; Composite Score - Ac.PSAT 1; Test Date - Ac.PSAT 2; Composite Score - Ac.PSAT 2 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'Test Date - Ac.PSAT 1' + 'Composite Score - Ac.PSAT 1' · #2 'Test Date - Ac.PSAT 2' + 'Composite Score - Ac.PSAT 2'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,Shown on the student record (mirror).,All Tests · PSAT
+21,Best PSAT Date,Date,CALCULATE,,,Test Date - Ac.PSAT 1; Composite Score - Ac.PSAT 1; Test Date - Ac.PSAT 2; Composite Score - Ac.PSAT 2 (Students),Script calculates from the Students export. ACTUAL attempts only. Attempt pairs (date column + composite column): #1 'Test Date - Ac.PSAT 1' + 'Composite Score - Ac.PSAT 1' · #2 'Test Date - Ac.PSAT 2' + 'Composite Score - Ac.PSAT 2'. An attempt counts only if its composite is above 0. Latest = composite of the attempt with the most recent test date; Latest Date = that date. Best = the highest composite; Best Date = its test date (tie → earlier date). No actual attempt → blank.,,All Tests · PSAT
+22,Test Date - Pr.SAT 1,Date,COPY,,,TEST DATE - Pr.SAT 1 (Students),Copy. Date only (C4).,,All Tests · SAT
+23,Composite Score - Pr.SAT 1,Numbers,COPY,,,Composite Score - Pr.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+24,Composite Percentile - Pr.SAT 1,Text,COPY,,,Composite Percentile - Pr.SAT 1 (Students),Copy.,,All Tests · SAT
+25,Reading & Writing - Pr.SAT 1,Numbers,COPY,,,Reading & Writing - Pr.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+26,Math - Pr.SAT 1,Numbers,COPY,,,Math - Pr.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+27,Notes - Pr.SAT 1,Text,COPY,,,Notes - Pr.SAT 1 (Students),Copy.,,All Tests · SAT
+28,Test Date - Pr.SAT 2,Date,COPY,,,TEST DATE - Pr.SAT 2 (Students),Copy. Date only (C4).,,All Tests · SAT
+29,Composite Score - Pr.SAT 2,Numbers,COPY,,,Composite Score - Pr.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+30,Composite Percentile - Pr.SAT 2,Text,COPY,,,Composite Percentile - Pr.SAT 2 (Students),Copy.,,All Tests · SAT
+31,Reading & Writing - Pr.SAT 2,Numbers,COPY,,,Reading & Writing - Pr.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+32,Math - Pr.SAT 2,Numbers,COPY,,,Math - Pr.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+33,Notes - Pr.SAT 2,Text,COPY,,,Notes - Pr.SAT 2 (Students),Copy.,,All Tests · SAT
+34,Test Date - Pr.SAT 3,Date,COPY,,,TEST DATE - Pr.SAT 3 (Students),Copy. Date only (C4).,,All Tests · SAT
+35,Composite Score - Pr.SAT 3,Numbers,COPY,,,Composite Score - Pr.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+36,Composite Percentile - Pr.SAT 3,Text,COPY,,,Composite Percentile - Pr.SAT 3 (Students),Copy.,,All Tests · SAT
+37,Reading & Writing - Pr.SAT 3,Numbers,COPY,,,Reading & Writing - Pr.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+38,Math - Pr.SAT 3,Numbers,COPY,,,Math - Pr.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+39,Notes - Pr.SAT 3,Text,COPY,,,Notes - Pr.SAT 3 (Students),Copy.,,All Tests · SAT
+40,Test Date - Pr.SAT 4,Date,COPY,,,TEST DATE - Pr.SAT 4 (Students),Copy. Date only (C4).,,All Tests · SAT
+41,Composite Score - Pr.SAT 4,Numbers,COPY,,,Composite Score - Pr.SAT 4 (Students),Copy. 0 = blank.,,All Tests · SAT
+42,Composite Percentile - Pr.SAT 4,Text,COPY,,,Composite Percentile - Pr.SAT 4 (Students),Copy.,,All Tests · SAT
+43,Reading & Writing - Pr.SAT 4,Numbers,COPY,,,Reading & Writing - Pr.SAT 4 (Students),Copy. 0 = blank.,,All Tests · SAT
+44,Math - Pr.SAT 4,Numbers,COPY,,,Math - Pr.SAT 4 (Students),Copy. 0 = blank.,,All Tests · SAT
+45,Notes - Pr.SAT 4,Text,COPY,,,Notes - Pr.SAT 4 (Students),Copy.,,All Tests · SAT
+46,Test Date - Pr.SAT 5,Date,COPY,,,TEST DATE - Pr.SAT 5 (Students),Copy. Date only (C4).,,All Tests · SAT
+47,Composite Score - Pr.SAT 5,Numbers,COPY,,,Composite Score - Pr.SAT 5 (Students),Copy. 0 = blank.,,All Tests · SAT
+48,Composite Percentile - Pr.SAT 5,Text,COPY,,,Composite Percentile - Pr.SAT 5 (Students),Copy.,,All Tests · SAT
+49,Reading & Writing - Pr.SAT 5,Numbers,COPY,,,Reading & Writing - Pr.SAT 5 (Students),Copy. 0 = blank.,,All Tests · SAT
+50,Math - Pr.SAT 5,Numbers,COPY,,,Math - Pr.SAT 5 (Students),Copy. 0 = blank.,,All Tests · SAT
+51,Notes - Pr.SAT 5,Text,COPY,,,Notes - Pr.SAT 5 (Students),Copy.,,All Tests · SAT
+52,Test Date - Pr.SAT 6,Date,COPY,,,TEST DATE - Pr.SAT 6 (Students),Copy. Date only (C4).,,All Tests · SAT
+53,Composite Score - Pr.SAT 6,Numbers,COPY,,,Composite Score - Pr.SAT 6 (Students),Copy. 0 = blank.,,All Tests · SAT
+54,Composite Percentile - Pr.SAT 6,Text,COPY,,,Composite Percentile - Pr.SAT 6 (Students),Copy.,,All Tests · SAT
+55,Reading & Writing - Pr.SAT 6,Numbers,COPY,,,Reading & Writing - Pr.SAT 6 (Students),Copy. 0 = blank.,,All Tests · SAT
+56,Math - Pr.SAT 6,Numbers,COPY,,,Math - Pr.SAT 6 (Students),Copy. 0 = blank.,,All Tests · SAT
+57,Notes - Pr.SAT 6,Text,COPY,,,Notes - Pr.SAT 6 (Students),Copy.,,All Tests · SAT
+58,Test Date - Ac.SAT 1,Date,COPY,,,TEST DATE - Ac.SAT 1 (Students),Copy. Date only (C4).,,All Tests · SAT
+59,Composite Score - Ac.SAT 1,Numbers,COPY,,,Composite Score - Ac.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+60,Composite Percentile - Ac.SAT 1,Text,COPY,,,Composite Percentile - Ac.SAT 1 (Students),Copy.,,All Tests · SAT
+61,Reading & Writing - Ac.SAT 1,Numbers,COPY,,,Reading & Writing - Ac.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+62,Math - Ac.SAT 1,Numbers,COPY,,,Math - Ac.SAT 1 (Students),Copy. 0 = blank.,,All Tests · SAT
+63,Notes - Ac.SAT 1,Text,COPY,,,Notes - Ac.SAT 1 (Students),Copy.,,All Tests · SAT
+64,Test Date - Ac.SAT 2,Date,COPY,,,TEST DATE - Ac.SAT 2 (Students),Copy. Date only (C4).,,All Tests · SAT
+65,Composite Score - Ac.SAT 2,Numbers,COPY,,,Composite Score - Ac.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+66,Composite Percentile - Ac.SAT 2,Text,COPY,,,Composite Percentile - Ac.SAT 2 (Students),Copy.,,All Tests · SAT
+67,Reading & Writing - Ac.SAT 2,Numbers,COPY,,,Reading & Writing - Ac.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+68,Math - Ac.SAT 2,Numbers,COPY,,,Math - Ac.SAT 2 (Students),Copy. 0 = blank.,,All Tests · SAT
+69,Notes - Ac.SAT 2,Text,COPY,,,Notes - Ac.SAT 2 (Students),Copy.,,All Tests · SAT
+70,Test Date - Ac.SAT 3,Date,COPY,,,TEST DATE - Ac.SAT 3 (Students),Copy. Date only (C4).,,All Tests · SAT
+71,Composite Score - Ac.SAT 3,Numbers,COPY,,,Composite Score - Ac.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+72,Composite Percentile - Ac.SAT 3,Text,COPY,,,Composite Percentile - Ac.SAT 3 (Students),Copy.,,All Tests · SAT
+73,Reading & Writing - Ac.SAT 3,Numbers,COPY,,,Reading & Writing - Ac.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+74,Math - Ac.SAT 3,Numbers,COPY,,,Math - Ac.SAT 3 (Students),Copy. 0 = blank.,,All Tests · SAT
+75,Notes - Ac.SAT 3,Text,COPY,,,Notes - Ac.SAT 3 (Students),Copy.,,All Tests · SAT
+76,Test Date - Pr.ACT 1,Date,COPY,,,TEST DATE - Pr.ACT 1 (Students),Copy. Date only (C4).,,All Tests · ACT
+77,Composite Score - Pr.ACT 1,Numbers,COPY,,,Composite Score - Pr.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+78,Composite Percentile - Pr.ACT 1,Text,COPY,,,Composite Percentile - Pr.ACT 1 (Students),Copy.,,All Tests · ACT
+79,English - Pr.ACT 1,Numbers,COPY,,,English - Pr.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+80,Math - Pr.ACT 1,Numbers,COPY,,,Math - Pr.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+81,Reading - Pr.ACT 1,Numbers,COPY,,,Reading - Pr.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+82,Science - Pr.ACT 1,Numbers,COPY,,,Science - Pr.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+83,Notes - Pr.ACT 1,Text,COPY,,,Notes - Pr.ACT 1 (Students),Copy.,,All Tests · ACT
+84,Test Date - Pr.ACT 2,Date,COPY,,,TEST DATE - Pr.ACT 2 (Students),Copy. Date only (C4).,,All Tests · ACT
+85,Composite Score - Pr.ACT 2,Numbers,COPY,,,Composite Score - Pr.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+86,Composite Percentile - Pr.ACT 2,Text,COPY,,,Composite Percentile - Pr.ACT 2 (Students),Copy.,,All Tests · ACT
+87,English - Pr.ACT 2,Numbers,COPY,,,English - Pr.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+88,Math - Pr.ACT 2,Numbers,COPY,,,Math - Pr.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+89,Reading - Pr.ACT 2,Numbers,COPY,,,Reading - Pr.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+90,Science - Pr.ACT 2,Numbers,COPY,,,Science - Pr.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+91,Notes - Pr.ACT 2,Text,COPY,,,Notes - Pr.ACT 2 (Students),Copy.,,All Tests · ACT
+92,Test Date - Pr.ACT 3,Date,COPY,,,TEST DATE - Pr.ACT 3 (Students),Copy. Date only (C4).,,All Tests · ACT
+93,Composite Score - Pr.ACT 3,Numbers,COPY,,,Composite Score - Pr.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+94,Composite Percentile - Pr.ACT 3,Text,COPY,,,Composite Percentile - Pr.ACT 3 (Students),Copy.,,All Tests · ACT
+95,English - Pr.ACT 3,Numbers,COPY,,,English - Pr.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+96,Math - Pr.ACT 3,Numbers,COPY,,,Math - Pr.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+97,Reading - Pr.ACT 3,Numbers,COPY,,,Reading - Pr.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+98,Science - Pr.ACT 3,Numbers,COPY,,,Science - Pr.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+99,Notes - Pr.ACT 3,Text,COPY,,,Notes - Pr.ACT 3 (Students),Copy.,,All Tests · ACT
+100,Test Date - Pr.ACT 4,Date,COPY,,,TEST DATE - Pr.ACT 4 (Students),Copy. Date only (C4).,,All Tests · ACT
+101,Composite Score - Pr.ACT 4,Numbers,COPY,,,Composite Score - Pr.ACT 4 (Students),Copy. 0 = blank.,,All Tests · ACT
+102,Composite Percentile - Pr.ACT 4,Text,COPY,,,Composite Percentile - Pr.ACT 4 (Students),Copy.,,All Tests · ACT
+103,English - Pr.ACT 4,Numbers,COPY,,,English - Pr.ACT 4 (Students),Copy. 0 = blank.,,All Tests · ACT
+104,Math - Pr.ACT 4,Numbers,COPY,,,Math - Pr.ACT 4 (Students),Copy. 0 = blank.,,All Tests · ACT
+105,Reading - Pr.ACT 4,Numbers,COPY,,,Reading - Pr.ACT 4 (Students),Copy. 0 = blank.,,All Tests · ACT
+106,Science - Pr.ACT 4,Numbers,COPY,,,Science - Pr.ACT 4 (Students),Copy. 0 = blank.,,All Tests · ACT
+107,Notes - Pr.ACT 4,Text,COPY,,,Notes - Pr.ACT 4 (Students),Copy.,,All Tests · ACT
+108,Test Date - Pr.ACT 5,Date,COPY,,,TEST DATE - Pr.ACT 5 (Students),Copy. Date only (C4).,,All Tests · ACT
+109,Composite Score - Pr.ACT 5,Numbers,COPY,,,Composite Score - Pr.ACT 5 (Students),Copy. 0 = blank.,,All Tests · ACT
+110,Composite Percentile - Pr.ACT 5,Text,COPY,,,Composite Percentile - Pr.ACT 5 (Students),Copy.,,All Tests · ACT
+111,English - Pr.ACT 5,Numbers,COPY,,,English - Pr.ACT 5 (Students),Copy. 0 = blank.,,All Tests · ACT
+112,Math - Pr.ACT 5,Numbers,COPY,,,Math - Pr.ACT 5 (Students),Copy. 0 = blank.,,All Tests · ACT
+113,Reading - Pr.ACT 5,Numbers,COPY,,,Reading - Pr.ACT 5 (Students),Copy. 0 = blank.,,All Tests · ACT
+114,Science - Pr.ACT 5,Numbers,COPY,,,Science - Pr.ACT 5 (Students),Copy. 0 = blank.,,All Tests · ACT
+115,Notes - Pr.ACT 5,Text,COPY,,,Notes - Pr.ACT 5 (Students),Copy.,,All Tests · ACT
+116,Test Date - Pr.ACT 6,Date,COPY,,,TEST DATE - Pr.ACT 6 (Students),Copy. Date only (C4).,,All Tests · ACT
+117,Composite Score - Pr.ACT 6,Numbers,COPY,,,Composite Score - Pr.ACT 6 (Students),Copy. 0 = blank.,,All Tests · ACT
+118,Composite Percentile - Pr.ACT 6,Text,COPY,,,Composite Percentile - Pr.ACT 6 (Students),Copy.,,All Tests · ACT
+119,English - Pr.ACT 6,Numbers,COPY,,,English - Pr.ACT 6 (Students),Copy. 0 = blank.,,All Tests · ACT
+120,Math - Pr.ACT 6,Numbers,COPY,,,Math - Pr.ACT 6 (Students),Copy. 0 = blank.,,All Tests · ACT
+121,Reading - Pr.ACT 6,Numbers,COPY,,,Reading - Pr.ACT 6 (Students),Copy. 0 = blank.,,All Tests · ACT
+122,Science - Pr.ACT 6,Numbers,COPY,,,Science - Pr.ACT 6 (Students),Copy. 0 = blank.,,All Tests · ACT
+123,Notes - Pr.ACT 6,Text,COPY,,,Notes - Pr.ACT 6 (Students),Copy.,,All Tests · ACT
+124,Test Date - Ac.ACT 1,Date,COPY,,,TEST DATE -Ac.ACT 1 (Students),Copy. Date only (C4).,,All Tests · ACT
+125,Composite Score - Ac.ACT 1,Numbers,COPY,,,Composite Score - Ac.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+126,Composite Percentile - Ac.ACT 1,Text,COPY,,,Composite Percentile - Ac.ACT 1 (Students),Copy.,,All Tests · ACT
+127,English - Ac.ACT 1,Numbers,COPY,,,English - Ac.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+128,Math - Ac.ACT 1,Numbers,COPY,,,Math - Ac.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+129,Reading - Ac.ACT 1,Numbers,COPY,,,Reading - Ac.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+130,Science - Ac.ACT 1,Numbers,COPY,,,Science - Ac.ACT 1 (Students),Copy. 0 = blank.,,All Tests · ACT
+131,Notes - Ac.ACT 1,Text,COPY,,,Notes - Ac.ACT 1 (Students),Copy.,,All Tests · ACT
+132,Test Date - Ac.ACT 2,Date,COPY,,,TEST DATE - Ac.ACT 2 (Students),Copy. Date only (C4).,,All Tests · ACT
+133,Composite Score - Ac.ACT 2,Numbers,COPY,,,Composite Score - Ac.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+134,Composite Percentile - Ac.ACT 2,Text,COPY,,,Composite Percentile - Ac.ACT 2 (Students),Copy.,,All Tests · ACT
+135,English - Ac.ACT 2,Numbers,COPY,,,English - Ac.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+136,Math - Ac.ACT 2,Numbers,COPY,,,Math - Ac.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+137,Reading - Ac.ACT 2,Numbers,COPY,,,Reading - Ac.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+138,Science - Ac.ACT 2,Numbers,COPY,,,Science - Ac.ACT 2 (Students),Copy. 0 = blank.,,All Tests · ACT
+139,Notes - Ac.ACT 2,Text,COPY,,,Notes - Ac.ACT 2 (Students),Copy.,,All Tests · ACT
+140,Test Date - Ac.ACT 3,Date,COPY,,,TEST DATE - Ac.ACT 3 (Students),Copy. Date only (C4).,,All Tests · ACT
+141,Composite Score - Ac.ACT 3,Numbers,COPY,,,Composite Score - Ac.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+142,Composite Percentile - Ac.ACT 3,Text,COPY,,,Composite Percentile - Ac.ACT 3 (Students),Copy.,,All Tests · ACT
+143,English - Ac.ACT 3,Numbers,COPY,,,English - Ac.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+144,Math - Ac.ACT 3,Numbers,COPY,,,Math - Ac.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+145,Reading - Ac.ACT 3,Numbers,COPY,,,Reading - Ac.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+146,Science - Ac.ACT 3,Numbers,COPY,,,Science - Ac.ACT 3 (Students),Copy. 0 = blank.,,All Tests · ACT
+147,Notes - Ac.ACT 3,Text,COPY,,,Notes - Ac.ACT 3 (Students),Copy.,,All Tests · ACT
+148,Test Date - Pr.PSAT 1,Date,COPY,,,Test Date - Pr.PSAT 1 (Students),Copy. Date only (C4).,,All Tests · PSAT
+149,Composite Score - Pr.PSAT 1,Numbers,COPY,,,Composite Score - Pr.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+150,Composite Percentile - Pr.PSAT 1,Text,COPY,,,Composite Percentile - Pr.PSAT 1 (Students),Copy.,,All Tests · PSAT
+151,Reading & Writing - Pr.PSAT 1,Numbers,COPY,,,Reading & Writing - Pr.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+152,Math - Pr.PSAT 1,Numbers,COPY,,,Math - Pr.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+153,Notes - Pr.PSAT 1,Text,COPY,,,Notes - Pr.PSAT 1 (Students),Copy.,,All Tests · PSAT
+154,Test Date - Pr.PSAT 2,Date,COPY,,,Test Date - Pr.PSAT 2 (Students),Copy. Date only (C4).,,All Tests · PSAT
+155,Composite Score - Pr.PSAT 2,Numbers,COPY,,,Composite Score - Pr.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+156,Composite Percentile - Pr.PSAT 2,Text,COPY,,,Composite Percentile - Pr.PSAT 2 (Students),Copy.,,All Tests · PSAT
+157,Reading & Writing - Pr.PSAT 2,Numbers,COPY,,,Reading & Writing - Pr.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+158,Math - Pr.PSAT 2,Numbers,COPY,,,Math - Pr.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+159,Notes - Pr.PSAT 2,Text,COPY,,,Notes - Pr.PSAT 2 (Students),Copy.,,All Tests · PSAT
+160,Test Date - Pr.PSAT 3,Date,COPY,,,Test Date - Pr.PSAT 3 (Students),Copy. Date only (C4).,,All Tests · PSAT
+161,Composite Score - Pr.PSAT 3,Numbers,COPY,,,Composite Score - Pr.PSAT 3 (Students),Copy. 0 = blank.,,All Tests · PSAT
+162,Composite Percentile - Pr.PSAT 3,Text,COPY,,,Composite Percentile - Pr.PSAT 3 (Students),Copy.,,All Tests · PSAT
+163,Reading & Writing - Pr.PSAT 3,Numbers,COPY,,,Reading & Writing - Pr.PSAT 3 (Students),Copy. 0 = blank.,,All Tests · PSAT
+164,Math - Pr.PSAT 3,Numbers,COPY,,,Math - Pr.PSAT 3 (Students),Copy. 0 = blank.,,All Tests · PSAT
+165,Notes - Pr.PSAT 3,Text,COPY,,,Notes - Pr.PSAT 3 (Students),Copy.,,All Tests · PSAT
+166,Test Date - Ac.PSAT 1,Date,COPY,,,Test Date - Ac.PSAT 1 (Students),Copy. Date only (C4).,,All Tests · PSAT
+167,Composite Score - Ac.PSAT 1,Numbers,COPY,,,Composite Score - Ac.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+168,Composite Percentile - Ac.PSAT 1,Text,COPY,,,Composite Percentile - Ac.PSAT 1 (Students),Copy.,,All Tests · PSAT
+169,Reading & Writing - Ac.PSAT 1,Numbers,COPY,,,Reading & Writing - Ac.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+170,Math - Ac.PSAT 1,Numbers,COPY,,,Math - Ac.PSAT 1 (Students),Copy. 0 = blank.,,All Tests · PSAT
+171,Notes - Ac.PSAT 1,Text,COPY,,,Notes - Ac.PSAT 1 (Students),Copy.,,All Tests · PSAT
+172,Test Date - Ac.PSAT 2,Date,COPY,,,Test Date - Ac.PSAT 2 (Students),Copy. Date only (C4).,,All Tests · PSAT
+173,Composite Score - Ac.PSAT 2,Numbers,COPY,,,Composite Score - Ac.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+174,Composite Percentile - Ac.PSAT 2,Text,COPY,,,Composite Percentile - Ac.PSAT 2 (Students),Copy.,,All Tests · PSAT
+175,Reading & Writing - Ac.PSAT 2,Numbers,COPY,,,Reading & Writing - Ac.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+176,Math - Ac.PSAT 2,Numbers,COPY,,,Math - Ac.PSAT 2 (Students),Copy. 0 = blank.,,All Tests · PSAT
+177,Notes - Ac.PSAT 2,Text,COPY,,,Notes - Ac.PSAT 2 (Students),Copy.,,All Tests · PSAT
+,,,,,,,,,
+BOARD SETUP,,,,,,,,,
+,One group: Students.,,,,,,,,
+,Hidden columns: every column whose Settings say 'Hidden'. Show them only in a saved view called 'Legacy Info'.,,,,,,,,
+,"VIEWS — create them in this order, all as Table views. In each view show ONLY the item name and the columns whose column 10 'View(s)' names that view (hide all others), in board order.",,,,,,,,
+,1. All Tests — the DEFAULT view: rename the board's Main Table to 'All Tests'. No filter. Shows every column.,,,,,,,,
+,2. SAT — No filter. Identity columns + every SAT column (practice and actual) + the 4 latest/best SAT columns.,,,,,,,,
+,3. ACT — No filter. Identity columns + every ACT column + the 4 latest/best ACT columns.,,,,,,,,
+,4. PSAT — No filter. Identity columns + every PSAT column + the 4 latest/best PSAT columns.,,,,,,,,

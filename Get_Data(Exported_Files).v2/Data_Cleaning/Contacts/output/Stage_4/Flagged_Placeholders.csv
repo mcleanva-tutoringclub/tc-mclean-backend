@@ -1,0 +1,111 @@
+Contact ID,Unique ID,Column,Placeholder,Original Value,Value After Removal,Action,Check
+2409,8T9E000,Address,[add1],[add1]1732 N Culpeper St,1732 N Culpeper St,FLAGGED – not removed (placeholder + data),OK
+6023,8WY4000,Address,[add1],[add1],,FLAGGED – not removed (placeholder only),OK
+3849,8S3M000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+3975,8S7G000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5326,8XHH000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5250,8XJD000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5266,8XJT000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5257,8XJ6000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+786,8UHL000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5404,8X93000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+638,8UNP000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5402,8X8X000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5312,8XHN000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5061,8XOU000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+249,8V5E000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5681,8X2Y000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5396,8X9B000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+777,8UGY000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5341,8XHY000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5104,8XQ3000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5318,8XHP000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1771,8TY8000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5556,8XDR000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5473,8X7U000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1481,8U4I000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5877,8X4U000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1752,8TXV000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1828,8TPR000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5306,8XKH000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+2031,8TR8000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+114,8V21000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+309,8UWU000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5878,8X4T000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5253,8XJI000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5962,8WSH000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5463,8X7G000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5989,8WTQ000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1835,8TPC000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5995,8WTC000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6065,8WZE000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6023,8WY4000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5990,8WTP000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6050,8WYX000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6087,8WWC000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+785,8UHM000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5314,8XHL000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6128,8WXN000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5949,8WVQ000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5629,8XBQ000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+678,8UST000,Address 2,[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,Zip Code,[zip],[zip]22207,22207,FLAGGED – not removed (placeholder + data),OK
+5257,8XJ6000,Zip Code,[zip],[zip],,FLAGGED – not removed (placeholder only),OK
+114,8V21000,Zip Code,[zip],[zip]22046,22046,FLAGGED – not removed (placeholder + data),OK
+5253,8XJI000,Zip Code,[zip],22101[zip],22101,FLAGGED – not removed (placeholder + data),OK
+5463,8X7G000,Zip Code,[zip],[zip]22066,22066,FLAGGED – not removed (placeholder + data),OK
+6087,8WWC000,Zip Code,[zip],[zip],,FLAGGED – not removed (placeholder only),OK
+3976,8S77000,First Name (2),[firstname2],[firstname2],,FLAGGED – not removed (placeholder only),OK
+5396,8X9B000,First Name (2),[firstname2],[firstname2],,FLAGGED – not removed (placeholder only),OK
+5989,8WTQ000,First Name (2),[firstname2],[firstname2]Rob,Rob,FLAGGED – not removed (placeholder + data),OK
+5316,8XHR000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+1058,8UAX000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+3976,8S77000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+5853,8X3Q000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+5396,8X9B000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+5954,8WSP000,Last Name (2),[lastname2],[lastname2]Lindeman,Lindeman,FLAGGED – not removed (placeholder + data),OK
+5924,8WVJ000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+6054,8WZ1000,Last Name (2),[lastname2],[lastname2],,FLAGGED – not removed (placeholder only),OK
+3849,8S3M000,SMS Number (2),[sms2],[sms2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,SMS Number (2),[sms2],[sms2],,FLAGGED – not removed (placeholder only),OK
+3976,8S77000,SMS Number (2),[sms2],[sms2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,Address (2),[add1],[add1]1732 N Culpeper St,1732 N Culpeper St,FLAGGED – not removed (placeholder + data),OK
+3975,8S7G000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5250,8XJD000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5266,8XJT000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5257,8XJ6000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+786,8UHL000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5404,8X93000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+638,8UNP000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5402,8X8X000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5312,8XHN000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5061,8XOU000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+249,8V5E000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+777,8UGY000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5104,8XQ3000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5318,8XHP000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5473,8X7U000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+1481,8U4I000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5877,8X4U000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+114,8V21000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+309,8UWU000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5253,8XJI000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5962,8WSH000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6065,8WZE000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5990,8WTP000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6050,8WYX000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+785,8UHM000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+6128,8WXN000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+5949,8WVQ000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+678,8UST000,Address 2 (2),[add2],[add2],,FLAGGED – not removed (placeholder only),OK
+2409,8T9E000,Zip Code (2),[zip],[zip]22207,22207,FLAGGED – not removed (placeholder + data),OK
+5257,8XJ6000,Zip Code (2),[zip],[zip],,FLAGGED – not removed (placeholder only),OK
+5104,8XQ3000,Zip Code (2),[zip],[zip]22101,22101,FLAGGED – not removed (placeholder + data),OK
+114,8V21000,Zip Code (2),[zip],[zip]22046,22046,FLAGGED – not removed (placeholder + data),OK
+5253,8XJI000,Zip Code (2),[zip],22101[zip],22101,FLAGGED – not removed (placeholder + data),OK
+5257,8XJ6000,SYS | Unformatted Prefill Link,"[add2], [zip]",https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8XJ6000&firstname=Christina&lastname=Malekiani&email=clmalekiani@yahoo.com&sms=+17032984945&add1=2626 N Harrison Street&add2=[add2]&city=Arlington&zip=[zip]&firstname2,https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8XJ6000&firstname=Christina&lastname=Malekiani&email=clmalekiani@yahoo.com&sms=+17032984945&add1=2626 N Harrison Street&add2=&city=Arlington&zip=&firstname2,FLAGGED – not removed (placeholder + data),OK
+249,8V5E000,SYS | Unformatted Prefill Link,[add2],https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8V5E000&firstname=Melinda&lastname=Winn&email=melwinn@gmail.com&sms=+12029977602&add1=1966 Virginia Ave&add2=[add2]&city=Mclean&zip=22101&firstname2=Michael&lastname2=,https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8V5E000&firstname=Melinda&lastname=Winn&email=melwinn@gmail.com&sms=+12029977602&add1=1966 Virginia Ave&add2=&city=Mclean&zip=22101&firstname2=Michael&lastname2=,FLAGGED – not removed (placeholder + data),OK
+114,8V21000,SYS | Unformatted Prefill Link,"[add2], [zip]",https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8V21000&firstname=Dana&lastname=Dunn&email=dsalvanodunn@icloud.com&sms=12028343661&add1=203 West Cameron Rd&add2=[add2]&city=Falls Church&zip=[zip]22046&firstname2=Rob,https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8V21000&firstname=Dana&lastname=Dunn&email=dsalvanodunn@icloud.com&sms=12028343661&add1=203 West Cameron Rd&add2=&city=Falls Church&zip=22046&firstname2=Rob,FLAGGED – not removed (placeholder + data),OK
+5253,8XJI000,SYS | Unformatted Prefill Link,"[add2], [zip]",https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8XJI000&firstname=Lindsay&lastname=Morris&email=lindsaydc78@gmail.com&sms=+12024156318&add1=1503 Walden Drive&add2=[add2]&city=Mclean&zip=22101[zip]&firstname2=Mike&la,https://tutoringclub.pages.ontraport.net/family-information-emergency-release/?uniqueid=8XJI000&firstname=Lindsay&lastname=Morris&email=lindsaydc78@gmail.com&sms=+12024156318&add1=1503 Walden Drive&add2=&city=Mclean&zip=22101&firstname2=Mike&la,FLAGGED – not removed (placeholder + data),OK

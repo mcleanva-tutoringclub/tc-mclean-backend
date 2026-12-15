@@ -1,0 +1,80 @@
+timestamp,step,file,ontraport_id,monday_item_id,field,value,issue_type,detail
+2026-11-25T00:17:28,6,Contacts,3961,,,,EXCLUDED,C18: Partner record — not migrated
+2026-11-25T00:17:28,6,Contacts,4938,,,,EXCLUDED,C18: Partner record — not migrated
+2026-11-25T00:17:31,7,Students,1534,,Legacy Lead #,2621,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:31,7,Students,1692,,Legacy Lead #,2761,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:31,7,Contacts,1830,,Lead Temperature,Warm,CONFLICT,Lead Temperature: Contacts 'Hot' vs Pipelines 'Warm' → later Date Modified
+2026-11-25T00:17:31,7,Students,1703,,Legacy Lead #,2777,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:31,7,Contacts,405,,Lead Temperature,Warm,CONFLICT,Lead Temperature: Contacts 'Warm' vs Pipelines 'Cold' → later Date Modified
+2026-11-25T00:17:31,7,Contacts,405,,Engagement Status,Engaged,CONFLICT,Engagement Status: Contacts 'Engaged' vs Pipelines 'Silent' → later Date Modified
+2026-11-25T00:17:31,7,Students,1517,,Legacy Lead #,1717,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Contacts,1554,,Lead Temperature,New,CONFLICT,Lead Temperature: Contacts 'New' vs Pipelines 'Cold' → later Date Modified
+2026-11-25T00:17:32,7,Contacts,1554,,Engagement Status,Engaged,CONFLICT,Engagement Status: Contacts 'Engaged' vs Pipelines 'Silent' → later Date Modified
+2026-11-25T00:17:32,7,Students,1506,,Legacy Lead #,2660,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1651,,Legacy Lead #,2706,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1690,,Legacy Lead #,2757,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1691,,Legacy Lead #,2758,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1596,,Legacy Lead #,2561,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1693,,Legacy Lead #,2760,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Students,1729,,Legacy Lead #,2781,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Contacts,10,,Lead Temperature,Warm,CONFLICT,Lead Temperature: Contacts 'Hot' vs Pipelines 'Warm' → later Date Modified
+2026-11-25T00:17:32,7,Contacts,5691,,Lead Temperature,Hot,CONFLICT,Lead Temperature: Contacts 'Hot' vs Pipelines 'Warm' → later Date Modified
+2026-11-25T00:17:32,7,Contacts,6147,,Lead Temperature,Hot,CONFLICT,Lead Temperature: Contacts 'Hot' vs Pipelines 'Warm' → later Date Modified
+2026-11-25T00:17:32,7,Students,1704,,Legacy Lead #,2773,CONFLICT,Legacy Lead #: MCL Lead Number ≠ Lead Number → smaller
+2026-11-25T00:17:32,7,Contacts,6153,,Lead Temperature,Hot,CONFLICT,Lead Temperature: Contacts 'Hot' vs Pipelines 'Warm' → later Date Modified
+2026-11-25T00:17:32,7,Leads Pipeline — Subitems,2049,,Grade Level,Longfellow MS,UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2049,,Grade Level,Longfellow MS,UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2049,,School District,Online (Google),UNKNOWN_VALUE,School District: not a label
+2026-11-25T00:17:32,7,Leads Pipeline — Subitems,2048,,Grade Level,"Washington-Liberty HS (Washington Lee HS, W&L HS)",UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2048,,Grade Level,"Washington-Liberty HS (Washington Lee HS, W&L HS)",UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2048,,School District,Referral (Friend),UNKNOWN_VALUE,School District: not a label
+2026-11-25T00:17:32,7,Leads Pipeline — Subitems,2053,,Grade Level,Haycock ES,UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2053,,Grade Level,Haycock ES,UNKNOWN_VALUE,Grade Level: not a label
+2026-11-25T00:17:32,7,Student Database,2053,,School District,Online (Google),UNKNOWN_VALUE,School District: not a label
+2026-11-25T00:17:32,6,Pipelines,1567,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Pipeline 1567', Needs Review"
+2026-11-25T00:17:32,6,Pipelines,1065,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Pipeline 1065', Needs Review"
+2026-11-25T00:17:32,6,Pipelines,1056,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Pipeline 1056', Needs Review"
+2026-11-25T00:17:32,6,Students,758,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Jinlei Lin', Needs Review"
+2026-11-25T00:17:32,6,Students,759,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Christian Herald', Needs Review"
+2026-11-25T00:17:32,6,Students,1499,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Student 1499', Needs Review"
+2026-11-25T00:17:32,6,Students,1411,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Alba Alba', Needs Review"
+2026-11-25T00:17:32,6,Students,761,,,,NO_FAMILY_MATCH,"C19 → own Leads item 'Family unknown – Alexander Reed', Needs Review"
+2026-11-25T00:19:23,9,Contacts,6141,,,,API_ERROR,"[{""message"": ""item_name cannot be empty. Item names must be at least 1 character long."", ""locations"": [{""line"": 1, ""column"": 67}], ""path"": [""m""], ""extensions"": {""code"": ""InvalidItemNameException"", ""status_code"": 200, ""error_data"": {""item_name"": """"}}}]"
+2026-11-25T00:19:25,9,Contacts,6142,,,,API_ERROR,"[{""message"": ""item_name cannot be empty. Item names must be at least 1 character long."", ""locations"": [{""line"": 1, ""column"": 67}], ""path"": [""m""], ""extensions"": {""code"": ""InvalidItemNameException"", ""status_code"": 200, ""error_data"": {""item_name"": """"}}}]"
+2026-11-25T00:19:27,9,Contacts,6159,,,,API_ERROR,"[{""message"": ""item_name cannot be empty. Item names must be at least 1 character long."", ""locations"": [{""line"": 1, ""column"": 67}], ""path"": [""m""], ""extensions"": {""code"": ""InvalidItemNameException"", ""status_code"": 200, ""error_data"": {""item_name"": """"}}}]"
+2026-11-25T00:19:30,9,Contacts,6162,,,,API_ERROR,"[{""message"": ""item_name cannot be empty. Item names must be at least 1 character long."", ""locations"": [{""line"": 1, ""column"": 67}], ""path"": [""m""], ""extensions"": {""code"": ""InvalidItemNameException"", ""status_code"": 200, ""error_data"": {""item_name"": """"}}}]"
+2026-11-25T00:30:00,9,Students,1867,2918714260,,,NO_STUDENT_DB,College Planning: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,1517,2918714190,,,NO_STUDENT_DB,Test Scores: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,1517,2918703954,,,NO_STUDENT_DB,College Planning: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,842,2918729053,,,NO_STUDENT_DB,Test Scores: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,842,2918714191,,,NO_STUDENT_DB,College Planning: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,1671,2918729054,,,NO_STUDENT_DB,College Planning: student never enrolled → no link
+2026-11-25T00:30:00,9,Students,2482,2918714352,,,NO_STUDENT_DB,College Planning: student never enrolled → no link
+2026-11-25T00:39:16,7,Contacts,1522,,,,NOTES_NOT_SPLIT,3/4/4/4 parts
+2026-11-25T00:39:16,7,Pipelines,133,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Students,1534,,,,NOTES_NOT_SPLIT,2/4/4/4 parts
+2026-11-25T00:39:16,7,Students,2075,,,,NOTES_NOT_SPLIT,3/4/4/4 parts
+2026-11-25T00:39:16,7,Pipelines,361,,,,NOTES_NOT_SPLIT,2/4/4/4 parts
+2026-11-25T00:39:16,7,Pipelines,354,,,,NOTES_NOT_SPLIT,3/4/4/4 parts
+2026-11-25T00:39:16,7,Students,2082,,,,NOTES_NOT_SPLIT,7/8/8/8 parts
+2026-11-25T00:39:16,7,Students,2092,,,,NOTES_NOT_SPLIT,4/5/5/5 parts
+2026-11-25T00:39:16,7,Pipelines,12,,,,NOTES_NOT_SPLIT,1/2/2/2 parts
+2026-11-25T00:39:16,7,Contacts,405,,,,NOTES_NOT_SPLIT,2/4/4/4 parts
+2026-11-25T00:39:16,7,Pipelines,148,,,,NOTES_NOT_SPLIT,1/2/2/2 parts
+2026-11-25T00:39:16,7,Students,469,,,,NOTES_NOT_SPLIT,2/5/5/5 parts
+2026-11-25T00:39:16,7,Students,1523,,,,NOTES_NOT_SPLIT,3/6/6/6 parts
+2026-11-25T00:39:16,7,Students,2459,,,,NOTES_NOT_SPLIT,8/9/9/9 parts
+2026-11-25T00:39:16,7,Contacts,29,,,,NOTES_NOT_SPLIT,1/2/2/2 parts
+2026-11-25T00:39:16,7,Contacts,777,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Contacts,785,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Students,1404,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Students,2433,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Contacts,1681,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Pipelines,187,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:16,7,Students,1631,,,,NOTES_NOT_SPLIT,3/4/4/4 parts
+2026-11-25T00:39:17,7,Students,676,,,,NOTES_NOT_SPLIT,1/2/2/2 parts
+2026-11-25T00:39:17,7,Students,1729,,,,NOTES_NOT_SPLIT,1/2/2/2 parts
+2026-11-25T00:39:17,7,Contacts,1758,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:17,7,Pipelines,300,,,,NOTES_NOT_SPLIT,3/4/4/4 parts
+2026-11-25T00:39:17,7,Students,1704,,,,NOTES_NOT_SPLIT,2/3/3/3 parts
+2026-11-25T00:39:17,7,Pipelines,1567,,,,NOTES_NOT_SPLIT,1/2/2/2 parts

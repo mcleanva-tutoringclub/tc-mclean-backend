@@ -1,0 +1,26 @@
+{
+  "name": "Student Status (Ontraport)",
+  "what_it_holds": "The Ontraport student status that rule C23 maps.",
+  "source_of_the_list": "rule C23 rows 1–13 (core/stage_map.py)",
+  "checked_columns": [
+    {
+      "file": "Students",
+      "column": "Student Status",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "Leads Pipeline — Subitems · Student Stage (via C23)"
+  ],
+  "values": [
+    "Current Student",
+    "Past Student",
+    "Graduate",
+    "Lost",
+    "Lead",
+    "Gameplan",
+    "Trial or Assessment"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

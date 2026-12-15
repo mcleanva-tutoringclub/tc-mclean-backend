@@ -1,0 +1,31 @@
+{
+  "name": "School District",
+  "what_it_holds": "A school district code (APS, FCPS …), Private, N/A or Other.",
+  "source_of_the_list": "Student Database board labels (guide B2)",
+  "checked_columns": [
+    {
+      "file": "Students",
+      "column": "School District",
+      "mode": "strict"
+    }
+  ],
+  "monday_columns": [
+    "Student Database · School District"
+  ],
+  "values": [
+    "APS",
+    "FCPS",
+    "FCCPS",
+    "ACPS",
+    "DCPS",
+    "MCPS",
+    "PWCS",
+    "LCPS",
+    "CCPS",
+    "Private",
+    "N/A",
+    "Other"
+  ],
+  "aliases": {},
+  "generated": "12/11/2026 20:11 by Data_Migration/tools/build_schema.py"
+}

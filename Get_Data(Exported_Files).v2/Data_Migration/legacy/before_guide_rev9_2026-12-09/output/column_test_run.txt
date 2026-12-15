@@ -1,0 +1,111 @@
+........F.FF.................F........F.........
+======================================================================
+FAIL: test_family_count (__main__.BoardColumnsMatchGuide.test_family_count)
+Family Database: count
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\tests\test_board_columns.py", line 164, in test
+    self.assertEqual(problems, [], f"{board} — {check.upper()}:\n  " + "\n  ".join(problems))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['guide 53 columns, Monday 54'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'guide 53 columns, Monday 54'
+
+- ['guide 53 columns, Monday 54']
++ [] : Family Database — COUNT:
+  guide 53 columns, Monday 54
+
+======================================================================
+FAIL: test_family_extra (__main__.BoardColumnsMatchGuide.test_family_extra)
+Family Database: extra
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\tests\test_board_columns.py", line 164, in test
+    self.assertEqual(problems, [], f"{board} — {check.upper()}:\n  " + "\n  ".join(problems))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ["'Subitems' (type subtasks, id subtasks_mm9d8axv)"] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+"'Subitems' (type subtasks, id subtasks_mm9d8axv)"
+
+- ["'Subitems' (type subtasks, id subtasks_mm9d8axv)"]
++ [] : Family Database — EXTRA:
+  'Subitems' (type subtasks, id subtasks_mm9d8axv)
+
+======================================================================
+FAIL: test_family_hidepanel (__main__.BoardColumnsMatchGuide.test_family_hidepanel)
+Family Database: hidepanel
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\tests\test_board_columns.py", line 164, in test
+    self.assertEqual(problems, [], f"{board} — {check.upper()}:\n  " + "\n  ".join(problems))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['Monday Hide panel shows 55, guide implies 52'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'Monday Hide panel shows 55, guide implies 52'
+
+- ['Monday Hide panel shows 55, guide implies 52']
++ [] : Family Database — HIDEPANEL:
+  Monday Hide panel shows 55, guide implies 52
+
+======================================================================
+FAIL: test_leads_sub_order (__main__.BoardColumnsMatchGuide.test_leads_sub_order)
+Leads Pipeline — Subitems: order
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\tests\test_board_columns.py", line 164, in test
+    self.assertEqual(problems, [], f"{board} — {check.upper()}:\n  " + "\n  ".join(problems))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ["position 5: guide 'Student Database', Monday 'New Forms Needed'"] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+"position 5: guide 'Student Database', Monday 'New Forms Needed'"
+
+- ["position 5: guide 'Student Database', Monday 'New Forms Needed'"]
++ [] : Leads Pipeline — Subitems — ORDER:
+  position 5: guide 'Student Database', Monday 'New Forms Needed'
+
+======================================================================
+FAIL: test_student_order (__main__.BoardColumnsMatchGuide.test_student_order)
+Student Database: order
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\tests\test_board_columns.py", line 164, in test
+    self.assertEqual(problems, [], f"{board} — {check.upper()}:\n  " + "\n  ".join(problems))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ["position 97: guide 'Test Scores', Monday 'Leads Pipeline'"] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+"position 97: guide 'Test Scores', Monday 'Leads Pipeline'"
+
+- ["position 97: guide 'Test Scores', Monday 'Leads Pipeline'"]
++ [] : Student Database — ORDER:
+  position 97: guide 'Test Scores', Monday 'Leads Pipeline'
+
+----------------------------------------------------------------------
+Ran 48 tests in 23.551s
+
+FAILED (failures=5)
+Guide vs Monday — columns per board
+
+OK   Leads Pipeline             guide rows #1–#145 → columns 144 · Monday 144 · hidden/legacy 12 · Hide panel: guide 161 / Monday 161   (not a column: #135 Updates (historical notes))
+FAIL Leads Pipeline — Subitems  guide rows #1–#20  → columns  20 · Monday  20 · hidden/legacy 1
+       ORDER     position 5: guide 'Student Database', Monday 'New Forms Needed'
+FAIL Student Database           guide rows #1–#133 → columns 132 · Monday 132 · hidden/legacy 7 · Hide panel: guide 131 / Monday 131   (not a column: #126 Updates (historical notes))
+       ORDER     position 97: guide 'Test Scores', Monday 'Leads Pipeline'
+FAIL Family Database            guide rows #1–#53  → columns  53 · Monday  54 · hidden/legacy 1 · Hide panel: guide 52 / Monday 55
+       COUNT     guide 53 columns, Monday 54
+       EXTRA     'Subitems' (type subtasks, id subtasks_mm9d8axv)
+       HIDEPANEL Monday Hide panel shows 55, guide implies 52
+OK   Test Scores                guide rows #1–#177 → columns 177 · Monday 177 · hidden/legacy 0 · Hide panel: guide 176 / Monday 176
+OK   College Planning           guide rows #1–#61  → columns  61 · Monday  61 · hidden/legacy 0 · Hide panel: guide 60 / Monday 60
+
+Per-column list (guide # ↔ Monday position) → D:\Proto_Project\TC\Data_Werging_and_Feltering\Get_Data(Exported_Files).v2\Data_Migration\output\column_check.csv
+

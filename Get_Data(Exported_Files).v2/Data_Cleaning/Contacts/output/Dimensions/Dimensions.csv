@@ -1,0 +1,6 @@
+Stage,Before (Rows x Columns),After (Rows x Columns),Dropped Rows,Dropped Columns,Notes
+Stage 1: Filtered Columns,2743 x 233,2743 x 152,0,81,Kept columns listed in contacts.csv | Required: 152 | Found: 152 | Missing (skipped): 0
+Stage 2: Merged Notes,2743 x 152,2474 x 152,269,0,Note-split rows of the same record merged into one row
+Stage 3: Duplicates by Conditions,2474 x 152,2474 x 152,0,0,"4 row(s) flagged as duplicates (detect only, nothing removed)"
+Stage 4: Cleaned Data,2474 x 152,2474 x 152,0,0,113 placeholder(s) flagged (not removed) in 110 cell(s)
+Overall (Raw -> Final),2743 x 233,2474 x 152,269,81,

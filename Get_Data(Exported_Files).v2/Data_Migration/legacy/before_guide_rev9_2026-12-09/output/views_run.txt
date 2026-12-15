@@ -1,0 +1,44 @@
+
+Leads Pipeline (5032645047) — 10 views
+   1. Active Pipeline                        columns  86 · filter [{"column_id": "color_mm9damv7", "compare_value": [15], "operator": "not_any_of"}] · sort [{'column_id': 'date_mm9da6p5', 'direction': 'desc'}] · DEFAULT · exists (59002059)
+   2. Follow-ups Due                         columns  86 · filter [{"column_id": "date_mm9dcpty", "compare_value": ["TODAY"], "operator": "lower_than_or_equal"}, {"column_id": "color_mm9damv7", "compare_value": [15], "operator": "not_any_of"}] · sort [{'column_id': 'date_mm9dcpty', 'direction': 'asc'}] · exists (59002060)
+   3. Evaluations without Results Meeting    columns  86 · filter [{"column_id": "color_mm9damv7", "compare_value": [4], "operator": "any_of"}] · sort [{'column_id': 'date_mm9dtpq6', 'direction': 'asc'}] · exists (59002061)
+   4. Emergency Info                         columns  13 · no filter · CREATED 59002093
+   5. Sales Details                          columns  37 · filter [{"column_id": "color_mm9damv7", "compare_value": [15], "operator": "not_any_of"}] · CREATED 59002094
+   6. Web Inquiries                          columns   6 · filter [{"column_id": "color_mm9damv7", "compare_value": [15], "operator": "not_any_of"}] · CREATED 59002095
+   7. Source Review                          columns   9 · filter [{"column_id": "dropdown_mm9d7d4q", "compare_value": [16, 37], "operator": "any_of"}] · CREATED 59002097
+   8. Needs Review                           columns  86 · filter [{"column_id": "color_mm9damv7", "compare_value": [14], "operator": "any_of"}] · CREATED 59002099
+   9. Partners                               columns  86 · filter [{"column_id": "color_mm9damv7", "compare_value": [15], "operator": "any_of"}] · CREATED 59002100
+  10. Legacy Info                            columns  14 · no filter · CREATED 59002101
+
+Student Database (5032645075) — 8 views
+   1. All Students                           columns  68 · no filter · DEFAULT · CREATED 59002102
+   2. Active Students                        columns  68 · filter [{"column_id": "color_mm9dz4n1", "compare_value": [0], "operator": "any_of"}] · CREATED 59002103
+   3. Watchlist                              columns  68 · filter [{"column_id": "color_mm9d9m9s", "compare_value": [0], "operator": "any_of"}] · CREATED 59002105
+   4. Health & Learning                      columns  15 · no filter · CREATED 59002107
+   5. Enrollment History                     columns  23 · no filter · CREATED 59002108
+   6. Test Prep                              columns  19 · no filter · CREATED 59002109
+   7. College Planning                       columns   5 · no filter · CREATED 59002110
+   8. Legacy Info                            columns   8 · no filter · CREATED 59002111
+
+Family Database (5032645092) — 5 views
+   1. All Families                           columns  41 · no filter · DEFAULT · CREATED 59002112
+   2. Active Families                        columns  41 · filter [{"column_id": "color_mm9dwr0a", "compare_value": [0], "operator": "any_of"}] · CREATED 59002113
+   3. Acknowledgements                       columns   6 · no filter · sort [{'column_id': 'color_mm9dj65f', 'direction': 'asc'}] · CREATED 59002114
+   4. Emergency Info                         columns  12 · no filter · CREATED 59002115
+   5. Legacy Info                            columns   2 · no filter · CREATED 59002116
+
+Test Scores (5032645098) — 4 views
+   1. All Tests                              columns 177 · no filter · DEFAULT · CREATED 59002117
+   2. SAT                                    columns  67 · no filter · CREATED 59002118
+   3. ACT                                    columns  85 · no filter · CREATED 59002119
+   4. PSAT                                   columns  43 · no filter · CREATED 59002120
+
+College Planning (5032645125) — 4 views
+   1. All                                    columns  61 · no filter · DEFAULT · CREATED 59002121
+   2. Colleges Applied To                    columns  39 · no filter · CREATED 59002122
+   3. College Offers                         columns  14 · no filter · CREATED 59002123
+   4. Scholarship Offers                     columns  24 · no filter · CREATED 59002124
+
+28 view(s) created.
+(Relative date filter 'today' = Monday's TODAY, evaluated each time the view opens; today is 2026-11-30.)
